@@ -1336,6 +1336,7 @@ let displayedSites = [];
 
 const $ = id => document.getElementById(id);
 const notebookKey = 'hiddenAtlasSaved02';
+const catalogId = /^(nrhp|ma|loc)-[A-Za-z0-9.-]{1,74}$/;
 const saved = loadNotebook();
 let current = null, tab = 'overview', notebook = false;
 const markers = new Map();
@@ -1359,7 +1360,7 @@ function loadNotebook() {
   try {
     const entries = JSON.parse(stored);
     if (!Array.isArray(entries)) throw new TypeError('Expected a list of saved sites');
-    return new Set(entries.filter(id => sitesById.has(id)));
+    return new Set(entries.filter(id => typeof id === 'string' && (sitesById.has(id) || catalogId.test(id))));
   } catch {
     showNotebookStatus('Saved notebook data could not be read. Your next bookmark starts a new notebook.');
     return new Set();
@@ -1571,7 +1572,7 @@ async function initializeCatalog() {
     refreshCatalogMap();
   }
   render();
-  const archived = [...saved].filter(id => /^(nrhp|ma|loc)-[A-Za-z0-9.-]+$/.test(id));
+  const archived = [...saved].filter(id => catalogId.test(id));
   try {
     for (let i = 0; i < archived.length; i += pageSize) {
       const result = await catalogFetch({ids: archived.slice(i, i + pageSize).join(',')});
@@ -1817,8 +1818,8 @@ for (const [id, step] of [['previous-results', -1], ['next-results', 1]]) {
     current = null;
     $('list').scrollTop = 0;
     render();
-    frameResults();
+    if (!catalogSearch?.loading && (!catalogMeta || $('search').value.trim())) frameResults();
   });
 }
-$('random').addEventListener('click',()=>select(data[Math.floor(Math.random()*data.length)].id));$('saved').addEventListener('click',()=>{notebook=!notebook;resultPage=0;render();refreshCatalogMap()});render();initializeCatalog();
+$('random').addEventListener('click',()=>select(data[Math.floor(Math.random()*data.length)].id));$('saved').addEventListener('click',()=>{catalogSelection?.abort();notebook=!notebook;resultPage=0;render();refreshCatalogMap()});render();initializeCatalog();
 </script></body></html>
