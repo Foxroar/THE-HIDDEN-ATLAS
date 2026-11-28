@@ -81,7 +81,48 @@ main {
   background-size: 48px 48px;
 }
 .map-shell[data-active-layer="street"] .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.79) contrast(.84) sepia(.2) hue-rotate(165deg) saturate(1.6); }
-.map-shell[data-active-layer="antique"] .leaflet-tile-pane { filter: sepia(.82) saturate(.65) brightness(.88) contrast(1.08); }
+.chart-ornaments { display: none; }
+[data-active-layer="antique"] #map { background: #e4cf9e; }
+[data-active-layer="antique"] .leaflet-tile-pane {
+  filter: sepia(.88) saturate(.86) contrast(1.18) brightness(.92);
+}
+[data-active-layer="antique"] .map-grid { display: none; }
+[data-active-layer="antique"] .chart-ornaments {
+  display: block; position: absolute; inset: 0; z-index: 420; pointer-events: none;
+  box-shadow: inset 0 0 35px 4px #4b281466, inset 0 0 5px #4b2814a3;
+  background:
+    radial-gradient(ellipse at 0 0, #89532140, transparent 36%),
+    radial-gradient(ellipse at 100% 100%, #98592439, transparent 33%),
+    repeating-linear-gradient(103deg, #573c210c 0 1px, transparent 1px 5px);
+}
+.chart-ornaments::before {
+  content: ""; position: absolute; inset: 6px;
+  border: 3px double #613d2699;
+}
+.chart-compass {
+  position: absolute; right: 15px; bottom: 24px;
+  width: clamp(58px, 10vw, 96px); aspect-ratio: 1; color: #503320;
+  background: radial-gradient(circle, #f4e3bebd 10%, #f4e3be91 51%, transparent 69%);
+  font: bold 10px Georgia, serif; text-align: center;
+}
+.chart-compass span { position: absolute; }
+.chart-compass .north { inset: 0 0 auto; }
+.chart-compass .south { inset: auto 0 0; }
+.chart-compass .west { inset: 0 auto 0 1%; align-content: center; }
+.chart-compass .east { inset: 0 2% 0 auto; align-content: center; }
+.compass-ring {
+  inset: 15%; border: 3px double currentColor; border-radius: 50%;
+}
+.compass-needle {
+  inset: 8%; background: linear-gradient(90deg, #523321 50%, #ae7950 50%);
+  clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%);
+}
+.compass-needle.diagonal { inset: 16%; transform: rotate(45deg); opacity: .65; }
+[data-active-layer="antique"] .pin { box-shadow: 0 0 0 1px #503320, 0 1px 4px #5033208c; }
+[data-active-layer="antique"] .offline-map .water { fill: #d0b88d; }
+[data-active-layer="antique"] .offline-map .land { fill: #ead7aa; stroke: #896647; }
+[data-active-layer="antique"] .offline-map .gridline { stroke: #896647; }
+[data-active-layer="antique"] .offline-map .atlas-label { fill: #503320; }
 .map-shell[data-active-layer="satellite"] .leaflet-tile-pane { filter: brightness(.76) saturate(.85); }
 .map-shell[data-active-layer="terrain"] .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.9) contrast(.72) sepia(.25); }
 .leaflet-container .leaflet-control-zoom { border: 1px solid #526577; border-radius: 4px; }
@@ -93,6 +134,15 @@ main {
 .leaflet-container .leaflet-control-attribution { background: #0e1a28ed; color: #dbe6ee; }
 .leaflet-container .leaflet-control-attribution a { color: #a2e1ff; }
 .leaflet-container .leaflet-control-scale-line { color: var(--paper); background: #0e1a28ed; border-color: #9aaebf; text-shadow: none; }
+[data-active-layer="antique"] .leaflet-control-zoom a,
+[data-active-layer="antique"] .leaflet-control-scale-line,
+[data-active-layer="antique"] .leaflet-control-attribution {
+  background: #f2e1bb; color: #4c331f; border-color: #8f704b;
+}
+[data-active-layer="antique"] .leaflet-control-zoom a:hover { background: #e6cfa2; }
+[data-active-layer="antique"] .leaflet-control-zoom a.leaflet-disabled { color: #7c6b54; }
+[data-active-layer="antique"] .leaflet-control-attribution a { color: #513722; }
+[data-active-layer="antique"] .leaflet-control-zoom { border-color: #8f704b; }
 .leaflet-tooltip { background: #142333; color: var(--paper); border-color: #526577; }
 .map-status {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px;
@@ -211,12 +261,12 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
   <p id="notebook-status" role="status" hidden></p>
 </header>
 <main>
-  <section class="map-shell" aria-labelledby="map-heading" data-active-layer="street">
+  <section class="map-shell" aria-labelledby="map-heading" data-active-layer="antique">
     <div class="map-controls">
       <h2 id="map-heading">Map layers</h2>
       <div class="map-toolbar" role="group" aria-label="Map layers">
-        <button data-layer="antique" class="layer" aria-pressed="false">Antique</button>
-        <button data-layer="street" class="layer" aria-pressed="true">Street</button>
+        <button data-layer="antique" class="layer" aria-pressed="true">Antique</button>
+        <button data-layer="street" class="layer" aria-pressed="false">Street</button>
         <button data-layer="satellite" class="layer" aria-pressed="false">Satellite</button>
         <button data-layer="terrain" class="layer" aria-pressed="false">Terrain relief</button>
         <button id="hiking-trails" class="layer" type="button" aria-pressed="false" disabled>Hiking trails</button>
@@ -226,9 +276,15 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     <div class="map-frame">
       <div id="map" aria-label="Interactive map of historical American locations"></div>
       <div class="map-grid" aria-hidden="true"></div>
+      <div class="chart-ornaments" aria-hidden="true">
+        <div class="chart-compass">
+          <span class="compass-ring"></span><span class="compass-needle diagonal"></span><span class="compass-needle"></span>
+          <span class="north">N</span><span class="east">E</span><span class="south">S</span><span class="west">W</span>
+        </div>
+      </div>
     </div>
     <div class="map-status">
-      <span class="map-note" id="mapNote" aria-live="polite">OpenStreetMap street basemap.</span>
+      <span class="map-note" id="mapNote" aria-live="polite">18th-century chart styling · Modern OpenStreetMap geography.</span>
       <output id="site-coordinates" aria-label="Approximate selected site coordinates"></output>
       <span class="trail-note" id="trail-note" role="status"></span>
     </div>
@@ -1282,7 +1338,7 @@ let category = null;
 const hikingButton = $('hiking-trails');
 const trailNote = $('trail-note');
 const layerNotes = {
-  antique: 'Stylized modern basemap. Historical overlays are planned.',
+  antique: '18th-century chart styling · Modern OpenStreetMap geography.',
   street: 'OpenStreetMap street basemap.',
   satellite: 'Esri satellite imagery. Dates vary by location.',
   terrain: 'Esri terrain hillshade.'
@@ -1381,7 +1437,7 @@ $('search-toggle').addEventListener('click', () => {
   resultPage = 0;
   render();
 });
-changeLayer('street');
+changeLayer(mapShell.dataset.activeLayer);
 
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function sourceLinks(sources) {
