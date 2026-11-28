@@ -81,7 +81,47 @@ main {
   background-size: 48px 48px;
 }
 .map-shell[data-active-layer="street"] .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.79) contrast(.84) sepia(.2) hue-rotate(165deg) saturate(1.6); }
-.map-shell[data-active-layer="antique"] .leaflet-tile-pane { filter: sepia(.82) saturate(.65) brightness(.88) contrast(1.08); }
+.chart-ornaments { display: none; }
+[data-active-layer="antique"] #map { background: #e4cf9e; }
+[data-active-layer="antique"] .leaflet-tile-pane {
+  filter: sepia(.88) saturate(.86) contrast(1.18) brightness(.92);
+}
+[data-active-layer="antique"] .map-grid { display: none; }
+[data-active-layer="antique"] .chart-ornaments {
+  display: block; position: absolute; inset: 0; z-index: 420; pointer-events: none;
+  box-shadow: inset 0 0 35px 4px #4b281466, inset 0 0 5px #4b2814a3;
+  background:
+    radial-gradient(ellipse at 0 0, #89532140, transparent 36%),
+    radial-gradient(ellipse at 100% 100%, #98592439, transparent 33%),
+    repeating-linear-gradient(103deg, #573c210c 0 1px, transparent 1px 5px);
+}
+.chart-ornaments::before {
+  content: ""; position: absolute; inset: 6px;
+  border: 3px double #613d2699;
+}
+.chart-compass {
+  position: absolute; right: 15px; bottom: 24px;
+  width: clamp(58px, 10vw, 96px); aspect-ratio: 1; color: #503320;
+  background: radial-gradient(circle, #f4e3bebd 10%, #f4e3be91 51%, transparent 69%);
+  font: bold 10px Georgia, serif; text-align: center;
+}
+.chart-compass span { position: absolute; }
+.chart-compass .north { inset: 0 0 auto; }
+.chart-compass .south { inset: auto 0 0; }
+.chart-compass .west { inset: 0 auto 0 1%; align-content: center; }
+.chart-compass .east { inset: 0 2% 0 auto; align-content: center; }
+.compass-ring {
+  inset: 15%; border: 3px double currentColor; border-radius: 50%;
+}
+.compass-needle {
+  inset: 8%; background: linear-gradient(90deg, #523321 50%, #ae7950 50%);
+  clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%);
+}
+.compass-needle.diagonal { inset: 16%; transform: rotate(45deg); opacity: .65; }
+[data-active-layer="antique"] .offline-map .water { fill: #d0b88d; }
+[data-active-layer="antique"] .offline-map .land { fill: #ead7aa; stroke: #896647; }
+[data-active-layer="antique"] .offline-map .gridline { stroke: #896647; }
+[data-active-layer="antique"] .offline-map .atlas-label { fill: #503320; }
 .map-shell[data-active-layer="satellite"] .leaflet-tile-pane { filter: brightness(.76) saturate(.85); }
 .map-shell[data-active-layer="terrain"] .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.9) contrast(.72) sepia(.25); }
 .leaflet-container .leaflet-control-zoom { border: 1px solid #526577; border-radius: 4px; }
@@ -93,6 +133,15 @@ main {
 .leaflet-container .leaflet-control-attribution { background: #0e1a28ed; color: #dbe6ee; }
 .leaflet-container .leaflet-control-attribution a { color: #a2e1ff; }
 .leaflet-container .leaflet-control-scale-line { color: var(--paper); background: #0e1a28ed; border-color: #9aaebf; text-shadow: none; }
+[data-active-layer="antique"] .leaflet-control-zoom a,
+[data-active-layer="antique"] .leaflet-control-scale-line,
+[data-active-layer="antique"] .leaflet-control-attribution {
+  background: #f2e1bb; color: #4c331f; border-color: #8f704b;
+}
+[data-active-layer="antique"] .leaflet-control-zoom a:hover { background: #e6cfa2; }
+[data-active-layer="antique"] .leaflet-control-zoom a.leaflet-disabled { color: #7c6b54; }
+[data-active-layer="antique"] .leaflet-control-attribution a { color: #513722; }
+[data-active-layer="antique"] .leaflet-control-zoom { border-color: #8f704b; }
 .leaflet-tooltip { background: #142333; color: var(--paper); border-color: #526577; }
 .map-status {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px;
@@ -127,13 +176,41 @@ main {
 [data-category="register"] { --category-color: #a7c4ef; }
 [data-category="estate"] { --category-color: #f1b862; }
 .pin {
-  display: block; position: relative; width: 12px; height: 12px; margin: 4px;
+  display: block; position: relative; width: 12px; height: 12px; margin: 6px;
   background: var(--category-color); border: 2px solid #101a26; transform: rotate(45deg);
   box-shadow: 0 0 0 1px var(--category-color), 0 0 10px #0a1019;
 }
 .pin.is-selected::after {
   content: ""; position: absolute; inset: -7px; border: 1px solid var(--category-color);
   border-radius: 45%; box-shadow: 0 0 12px var(--category-color);
+}
+/* Antique markers use small inked seals that stay legible on parchment. */
+.map-symbol, .offline-pin .map-symbol { display: none; }
+[data-active-layer="antique"] [data-category="exposition"] { --marker-ink: #693b22; }
+[data-active-layer="antique"] [data-category="fort"] { --marker-ink: #7a302b; }
+[data-active-layer="antique"] [data-category="mound"] { --marker-ink: #554365; }
+[data-active-layer="antique"] [data-category="civic"] { --marker-ink: #2c574d; }
+[data-active-layer="antique"] [data-category="estate"] { --marker-ink: #694715; }
+[data-active-layer="antique"] [data-category="register"] { --marker-ink: #2e4b64; }
+[data-active-layer="antique"] .pin {
+  box-sizing: border-box; width: 100%; height: 100%; margin: 0;
+  display: grid; place-items: center;
+  transform: none; border: 3px double var(--marker-ink); border-radius: 50%;
+  color: var(--marker-ink); background: #f6e7c2; box-shadow: 0 1px 2px #4a321c77;
+}
+[data-active-layer="antique"] .map-symbol {
+  display: block; font: bold 15px/1 Georgia, serif;
+}
+[data-active-layer="antique"] .pin.is-selected::after {
+  inset: -5px; border: 2px solid var(--marker-ink); border-radius: 50%;
+  box-shadow: 0 0 0 2px #f6e7c2;
+}
+[data-active-layer="antique"] .offline-pin circle {
+  fill: #f6e7c2; stroke: var(--marker-ink);
+}
+[data-active-layer="antique"] .offline-pin.is-selected circle { stroke: #322014; stroke-width: 3; }
+[data-active-layer="antique"] .offline-pin .map-symbol {
+  display: inline; fill: var(--marker-ink); font-size: 10px;
 }
 .offline-map { display: block; width: 100%; height: 100%; }
 .offline-map .land { fill: #303e51; stroke: #849ab1; stroke-width: 2; }
@@ -161,6 +238,16 @@ input {
 .entry strong { font-size: 13px; }
 .entry small { color: var(--muted); }
 .dossier { margin-top: 14px; background: #151f2e; border: 1px solid var(--line); border-radius: 6px; padding: 14px; }
+.dossier-panel { margin: 14px 0 0; }
+.map-shell .dossier-panel { margin: 0; border-top: 1px solid var(--line); }
+.dossier-panel summary {
+  min-height: 44px; padding: 12px 14px; cursor: pointer;
+  font-weight: 650; overflow-wrap: anywhere;
+}
+.dossier-panel summary::marker { color: var(--accent); }
+.dossier-panel .dossier { margin-top: 0; }
+.map-shell .dossier-panel .dossier { margin: 0 12px 12px; }
+
 h2, h3 { font-family: Georgia, serif; font-weight: 500; }
 h2 { margin: 7px 0 5px; font-size: 24px; }
 h3 { font-size: 18px; color: var(--gold); margin: 16px 0 8px; }
@@ -211,12 +298,12 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
   <p id="notebook-status" role="status" hidden></p>
 </header>
 <main>
-  <section class="map-shell" aria-labelledby="map-heading" data-active-layer="street">
+  <section class="map-shell" aria-labelledby="map-heading" data-active-layer="antique">
     <div class="map-controls">
       <h2 id="map-heading">Map layers</h2>
       <div class="map-toolbar" role="group" aria-label="Map layers">
-        <button data-layer="antique" class="layer" aria-pressed="false">Antique</button>
-        <button data-layer="street" class="layer" aria-pressed="true">Street</button>
+        <button data-layer="antique" class="layer" aria-pressed="true">Antique</button>
+        <button data-layer="street" class="layer" aria-pressed="false">Street</button>
         <button data-layer="satellite" class="layer" aria-pressed="false">Satellite</button>
         <button data-layer="terrain" class="layer" aria-pressed="false">Terrain relief</button>
         <button id="hiking-trails" class="layer" type="button" aria-pressed="false" disabled>Hiking trails</button>
@@ -226,9 +313,15 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     <div class="map-frame">
       <div id="map" aria-label="Interactive map of historical American locations"></div>
       <div class="map-grid" aria-hidden="true"></div>
+      <div class="chart-ornaments" aria-hidden="true">
+        <div class="chart-compass">
+          <span class="compass-ring"></span><span class="compass-needle diagonal"></span><span class="compass-needle"></span>
+          <span class="north">N</span><span class="east">E</span><span class="south">S</span><span class="west">W</span>
+        </div>
+      </div>
     </div>
     <div class="map-status">
-      <span class="map-note" id="mapNote" aria-live="polite">OpenStreetMap street basemap.</span>
+      <span class="map-note" id="mapNote" aria-live="polite">18th-century chart styling · Modern OpenStreetMap geography.</span>
       <output id="site-coordinates" aria-label="Approximate selected site coordinates"></output>
       <span class="trail-note" id="trail-note" role="status"></span>
     </div>
@@ -259,7 +352,10 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
         <button class="btn" id="next-results" type="button">Next</button>
       </div>
     </div>
-    <div class="dossier" id="dossier" hidden></div>
+    <details class="dossier-panel" id="dossier-panel" hidden>
+      <summary id="dossier-summary"></summary>
+      <div class="dossier" id="dossier" hidden></div>
+    </details>
   </aside>
 </main>
 <footer>Research prototype. Historical descriptions are orientation summaries, not verified archival dossiers. Archaeological pins indicate approximate public sites, not sensitive feature coordinates. Map pins do not necessarily mark exact former building footprints. Map tiles © OpenStreetMap contributors.</footer>
@@ -1273,7 +1369,13 @@ function persistNotebook() {
 let map, tileLayer;const hasLeaflet=typeof window.L!=='undefined';
 const tiles={antique:{url:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',options:{attribution:'© OpenStreetMap contributors',maxZoom:19}},street:{url:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',options:{attribution:'© OpenStreetMap contributors',maxZoom:19}},satellite:{url:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',options:{attribution:'Imagery © Esri and contributors',maxZoom:18}},terrain:{url:'https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}',options:{attribution:'Hillshade © Esri and contributors; not raw LiDAR',maxZoom:16}}};
 function offlineMap(){const el=$('map');el.innerHTML=`<svg class="offline-map" viewBox="0 0 850 560" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Simplified map of the contiguous United States with selectable historical sites"><rect class="water" width="850" height="560"/><g>${Array.from({length:12},(_,i)=>`<path class="gridline" d="M ${i*80} 0 V 560 M 0 ${i*55} H 850"/>`).join('')}</g><path class="land" d="M 65 105 L 142 118 206 134 274 146 332 151 393 156 447 163 505 160 560 142 601 129 640 115 676 99 718 88 747 107 752 135 735 159 725 186 740 201 714 226 690 249 681 276 668 303 643 318 632 356 604 371 588 416 563 440 536 414 518 380 482 363 451 356 420 355 396 347 370 344 347 342 320 336 295 327 275 319 246 303 216 284 196 259 177 235 155 209 135 182 104 160 83 135 Z"/><text x="320" y="78" class="atlas-label">The American Collection</text><g id="offlinePins"></g></svg>`;renderOfflinePins()}
-function renderOfflinePins(found = data){let g=document.getElementById('offlinePins');if(!g)return;g.innerHTML=found.map(d=>{let x=70+(d.lng+125)/59*660,y=105+(49-d.lat)/25*325;return `<g class="offline-pin ${current?.id===d.id ? 'is-selected' : ''}" data-category="${d.cat}" data-offline-id="${d.id}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="7"/><title>${esc(d.name)}</title></g>`}).join('');g.onclick=e=>{let t=e.target.closest('[data-offline-id]');if(t)select(t.dataset.offlineId)}}
+const markerSymbols = {exposition: '✦', fort: '✚', mound: '∩', civic: 'Ⅱ', estate: '❧', register: '•'};
+const dossierPanel = $('dossier-panel');
+const collectionPanel = dossierPanel.parentElement;
+let mapDossier = false;
+let pendingMapDossier = null;
+
+function renderOfflinePins(found = data){let g=document.getElementById('offlinePins');if(!g)return;g.innerHTML=found.map(d=>{let x=70+(d.lng+125)/59*660,y=105+(49-d.lat)/25*325;return `<g class="offline-pin ${current?.id===d.id ? 'is-selected' : ''}" data-category="${d.cat}" data-offline-id="${d.id}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="7"/><text class="map-symbol" text-anchor="middle" y="3.5" aria-hidden="true">${markerSymbols[d.cat]}</text><title>${esc(d.name)}</title></g>`}).join('');g.onclick=e=>{let t=e.target.closest('[data-offline-id]');if(t)select(t.dataset.offlineId, {fromMap: true})}}
 const mapShell = document.querySelector('.map-shell');
 const layerButtons = document.querySelectorAll('.map-toolbar button[data-layer]');
 const subjectButtons = document.querySelectorAll('.focus-grid button, #browse-all');
@@ -1282,7 +1384,7 @@ let category = null;
 const hikingButton = $('hiking-trails');
 const trailNote = $('trail-note');
 const layerNotes = {
-  antique: 'Stylized modern basemap. Historical overlays are planned.',
+  antique: '18th-century chart styling · Modern OpenStreetMap geography.',
   street: 'OpenStreetMap street basemap.',
   satellite: 'Esri satellite imagery. Dates vary by location.',
   terrain: 'Esri terrain hillshade.'
@@ -1319,14 +1421,14 @@ if (hasLeaflet) {
 function addSiteMarker(site) {
   const icon = L.divIcon({
     className: '',
-    html: `<span class="pin" data-category="${site.cat}"></span>`,
-    iconSize: [20, 20]
+    html: `<span class="pin" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${markerSymbols[site.cat]}</span></span>`,
+    iconSize: [24, 24]
   });
   const marker = L.marker([site.lat, site.lng], {icon, title: site.name}).addTo(map);
   const label = document.createElement('span');
   label.textContent = site.name;
   marker.bindTooltip(label);
-  marker.on('click', () => select(site.id));
+  marker.on('click', () => select(site.id, {fromMap: true}));
   markers.set(site.id, marker);
   return marker;
 }
@@ -1381,7 +1483,7 @@ $('search-toggle').addEventListener('click', () => {
   resultPage = 0;
   render();
 });
-changeLayer('street');
+changeLayer(mapShell.dataset.activeLayer);
 
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function sourceLinks(sources) {
@@ -1393,21 +1495,56 @@ function archive(d){const q = d.terms?.trim() || `${d.name} ${d.place}`;return s
 function connections(d){let matches=data.filter(x=>x.id!==d.id).map(x=>({d:x,shared:x.styles.filter(s=>d.styles.includes(s))})).filter(x=>x.shared.length).sort((a,b)=>b.shared.length-a.shared.length).slice(0,6);return `<p class="meta">Shared descriptors indicate similarity, not proof of a historical relationship.</p><div class="connections">${matches.map(x=>`<button class="connection" data-jump="${x.d.id}"><strong>${esc(x.d.name)}</strong><br><small>${esc(x.shared.join(' · '))}</small></button>`).join('')||'No indexed matches yet.'}</div>`}
 function engineering(d){return `<div class="notice">Experimental scenario calculator, not an AI determination or a historical cost estimate. Default inputs are hypothetical and do not represent measured dimensions, verified staffing or actual construction methods.</div><h3>Construction feasibility sandbox</h3><div class="calc"><label>Built floor area (sq ft)<input id="area" type="number" min="1" value="${d.size}"></label><label>Labor hours per sq ft<input id="hours" type="number" min="0.1" step="0.1" value="12"></label><label>Workers on site<input id="workers" type="number" min="1" value="800"></label><label>Hours / worker / day<input id="shift" type="number" min="1" max="24" value="9"></label><label>Working days / year<input id="days" type="number" min="1" max="366" value="260"></label><label>Material volume per sq ft (cu ft)<input id="material" type="number" min="0" step="0.1" value="3"></label></div><div class="result" id="estimate"></div><p class="meta">This simple model ignores parallel construction, weather, scaffolding, transport, equipment, skilled-trade mix and structural design. For temporary exposition buildings, facade area and structural system matter more than floor area alone.</p>`}
 function estimate(){let n=id=>Number($(id)?.value||0),h=n('area')*n('hours'),w=n('workers'),shift=n('shift'),days=n('days'),years=h/(w*shift*days),vol=n('area')*n('material');$('estimate').innerHTML=`<strong>Scenario results</strong><p>${Math.round(h).toLocaleString()} total labor hours<br>${(h/(w*shift)).toFixed(0)} working days · ${years.toFixed(2)} years<br>${Math.round(vol).toLocaleString()} hypothetical cubic feet of material</p><small>Illustrative arithmetic only; no sourcing or engineering validation.</small>`}
-function select(id) {
-  current = sitesById.get(id);
+function select(id, {fromMap = false} = {}) {
+  const site = sitesById.get(id);
+  if (!site) return;
+  if (pendingMapDossier) {
+    map.off('moveend', pendingMapDossier);
+    pendingMapDossier = null;
+  }
+  current = site;
   tab = 'overview';
   notebook = false;
+  mapDossier = fromMap;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const destination = fromMap ? mapShell : collectionPanel;
+  if (dossierPanel.parentElement !== destination) destination.append(dossierPanel);
+  dossierPanel.open = false;
+
+  function showDossier() {
+    pendingMapDossier = null;
+    if (current !== site) return;
+    dossierPanel.open = true;
+    render();
+    if ($('dossier-summary').getBoundingClientRect().bottom > innerHeight) {
+      $('dossier-summary').scrollIntoView({behavior: reducedMotion ? 'instant' : 'smooth', block: 'nearest'});
+    }
+  }
+
+  if (!hasLeaflet) {
+    showDossier();
+    return;
+  }
+  const center = [site.lat, site.lng];
+  if (!fromMap) {
+    map.flyTo(center, Math.max(map.getZoom(), 7), {duration: .7, animate: !reducedMotion});
+    showDossier();
+    return;
+  }
+
+  // The catalog records points. Give fairgrounds and other large sites more context.
+  const overviewZoom = {exposition: 14, fort: 15, mound: 15, estate: 15};
+  const zoom = Math.min(overviewZoom[site.cat] ?? 17, map.getMaxZoom());
+  map.stop();
+  if (reducedMotion || (map.getZoom() === zoom && map.getCenter().equals(center))) {
+    map.setView(center, zoom, {animate: false});
+    showDossier();
+    return;
+  }
+  pendingMapDossier = showDossier;
   render();
-  if (hasLeaflet) {
-    map.flyTo([current.lat, current.lng], Math.max(map.getZoom(), 7), {
-      duration: .7,
-      animate: !reducedMotion
-    });
-  }
-  if ($('dossier').getBoundingClientRect().top >= innerHeight) {
-    $('dossier').scrollIntoView({behavior: reducedMotion ? 'instant' : 'smooth', block: 'start'});
-  }
+  map.once('moveend', showDossier);
+  map.flyTo(center, zoom, {duration: .7});
 }
 function render() {
   const query = $('search').value.trim().toLowerCase();
@@ -1436,7 +1573,9 @@ function render() {
   $('result-pages').hidden = pageCount === 1;
   $('previous-results').disabled = resultPage === 0;
   $('next-results').disabled = resultPage === pageCount - 1;
+  dossierPanel.hidden = !current || Boolean(pendingMapDossier);
   $('dossier').hidden = !current;
+  if (current) $('dossier-summary').textContent = current.name;
   if (current) {
     const latitude = `${Math.abs(current.lat).toFixed(2)}° ${current.lat >= 0 ? 'N' : 'S'}`;
     const longitude = `${Math.abs(current.lng).toFixed(2)}° ${current.lng >= 0 ? 'E' : 'W'}`;
@@ -1474,8 +1613,8 @@ function render() {
   } else {
     renderOfflinePins(displayedSites.filter(site => site.lat >= 24 && site.lat <= 50 && site.lng >= -125 && site.lng <= -66));
   }
-  if(!current)return;let d=current;let tabs=['overview','archive','investigate','connections'];if(d.cat!=='register' && (d.size != null || !d.sources?.length))tabs.push('engineering');let body=tab==='overview'?`<p>${esc(d.summary)}</p>${sourceLinks(d.sources)}<h3>Historical timeline</h3><ul>${d.timeline.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>People</h3><ul>${(d.people.length?d.people:['People and contributors to be researched']).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>Exhibits & inventions</h3><ul>${d.inventions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:tab==='archive'?archive(d):tab==='investigate'?`<h3>Research questions</h3>${d.questions.map(x=>`<div class="evidence">${esc(x)}</div>`).join('')}<h3>Evidence standard</h3><p>Record documented claims separately from unverified interpretations. Each claim should carry a source, date, confidence level and revision history.</p><div class="notice">No site-specific historical mystery or construction anomaly is asserted by these starter questions.</div>`:tab==='connections'?connections(d):engineering(d);$('dossier').innerHTML=`<div class="eyebrow">${esc(d.cat)} / ${esc(d.year)}</div><h2>${esc(d.name)}</h2><div class="meta">${esc(d.place)} · ${esc(d.styles.join(' · '))}</div><div style="margin-top:12px"><button class="btn" id="bookmark">${saved.has(d.id)?'★ Saved':'☆ Save to notebook'}</button></div><div class="tabs">${tabs.map(t=>`<button class="tab ${tab===t?'active':''}" data-tab="${t}">${({overview:'Story',archive:'Photos & plans',investigate:'Investigate',connections:'Connections',engineering:'Build estimate'})[t]}</button>`).join('')}</div><div class="detail">${body}</div>`;if(tab==='engineering'){['area','hours','workers','shift','days','material'].forEach(id=>$(id).addEventListener('input',estimate));estimate()}}
-$('list').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)select(b.dataset.id)});$('dossier').addEventListener('click',e=>{let t=e.target.closest('[data-tab]'),j=e.target.closest('[data-jump]');if(t){tab=t.dataset.tab;render()}if(j)select(j.dataset.jump);if(e.target.closest('#bookmark')){saved.has(current.id)?saved.delete(current.id):saved.add(current.id);persistNotebook();render()}});$('search').addEventListener('input', () => {
+  if(!current)return;let d=current;let tabs=['overview','archive','investigate','connections'];if(d.cat!=='register' && (d.size != null || !d.sources?.length))tabs.push('engineering');let body=tab==='overview'?`<p>${esc(d.summary)}</p>${sourceLinks(d.sources)}<h3>Historical timeline</h3><ul>${d.timeline.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>People</h3><ul>${(d.people.length?d.people:['People and contributors to be researched']).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>Exhibits & inventions</h3><ul>${d.inventions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:tab==='archive'?archive(d):tab==='investigate'?`<h3>Research questions</h3>${d.questions.map(x=>`<div class="evidence">${esc(x)}</div>`).join('')}<h3>Evidence standard</h3><p>Record documented claims separately from unverified interpretations. Each claim should carry a source, date, confidence level and revision history.</p><div class="notice">No site-specific historical mystery or construction anomaly is asserted by these starter questions.</div>`:tab==='connections'?connections(d):engineering(d);$('dossier').innerHTML=`<div class="eyebrow">${esc(d.cat)} / ${esc(d.year)}</div><h2>${esc(d.name)}</h2><div class="meta">${esc(d.place)} · ${esc(d.styles.join(' · '))}</div><div class="collection-actions">${mapDossier && hasLeaflet ? '<button class="btn" type="button" id="aerial-view">View from above</button>' : ''}<button class="btn" id="bookmark">${saved.has(d.id)?'★ Saved':'☆ Save to notebook'}</button></div><div class="tabs">${tabs.map(t=>`<button class="tab ${tab===t?'active':''}" data-tab="${t}">${({overview:'Story',archive:'Photos & plans',investigate:'Investigate',connections:'Connections',engineering:'Build estimate'})[t]}</button>`).join('')}</div><div class="detail">${body}</div>`;if(tab==='engineering'){['area','hours','workers','shift','days','material'].forEach(id=>$(id).addEventListener('input',estimate));estimate()}}
+$('list').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)select(b.dataset.id)});$('dossier').addEventListener('click',e=>{let t=e.target.closest('[data-tab]'),j=e.target.closest('[data-jump]');if(t){tab=t.dataset.tab;render()}if(j)select(j.dataset.jump, {fromMap: mapDossier});if(e.target.closest('#aerial-view'))changeLayer('satellite');if(e.target.closest('#bookmark')){saved.has(current.id)?saved.delete(current.id):saved.add(current.id);persistNotebook();render()}});$('search').addEventListener('input', () => {
   resultPage = 0;
   current = null;
   $('list').scrollTop = 0;
