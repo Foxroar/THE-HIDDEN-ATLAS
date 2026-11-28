@@ -1,0 +1,24 @@
+# Nationwide catalog
+
+The app serves a versioned, read-only SQLite snapshot through `/api/catalog`. The Antique map requests only the current viewport. At wide zoom levels, the API groups nearby sites, and results are paged independently of the map. The built-in collection stays available if the snapshot or API is unavailable.
+
+## Refresh the snapshot
+
+Install Python 3, GDAL's `ogr2ogr`, and Node.js 24. From the repository root:
+
+```sh
+python3 scripts/import-catalog.py --review .catalog-cache/review.csv
+npm run dev
+```
+
+Open `http://127.0.0.1:4173`. Check `/api/catalog?meta=1` for counts by source and state. Review the CSV for records that may describe the same location. The report contains source IDs and the matching reason. The snapshot is replaced atomically after the source and SQLite integrity checks pass. Commit the updated compressed snapshot on a preview branch for review.
+
+A refresh uses current National Register and Massachusetts releases plus the pinned Library of Congress geocoding export. Use `--loc-live` to try the Library collection API or `--loc-json FILE` to supply an existing public export with known coordinates. `--reuse-cache` downloads missing inputs, and `--offline` rebuilds from cached inputs. By default, a missing source fails the import. `--allow-missing-loc` permits an explicitly labeled import when the Library source is unavailable. The importer does not run during Vercel builds or write to a production database.
+
+## Source rules
+
+- The National Park Service public point inventory supplies listed buildings, structures, objects, and districts in the 50 states and Washington, D.C. A district point represents an approximate area. It does not mark the district boundary. [National Register spatial data](https://www.nps.gov/orgs/1094/nrhp_spatialdata.htm)
+- The Massachusetts Historical Commission inventory supplies buildings and structures, including documented demolitions. It carries recorded construction dates separately from National Register listing dates. [MassGIS historic inventory](https://www.mass.gov/info-details/massgis-data-mhc-historic-inventory)
+- The Library of Congress architecture, engineering, and landscape surveys provide links to archival documentation. The published export is a subset. The importer uses original National Park Service coordinates when the Library's comparison coordinate is within 1 km and its match score is at least 80. It excludes experimental geocodes and links to the original archive items. [Library of Congress geocoding study](https://libraryofcongress.github.io/data-exploration/loc.gov%20JSON%20API/geocoding-hhh/geocoding_with_the_hhh_collection.html)
+- The bulk pipeline excludes archaeological site records, entries with restricted-location indicators, and names that indicate sensitive site types. It does not attempt to recover withheld coordinates. Source coordinates are approximate throughout.
+- The importer preserves stable source IDs and links. Cross-source records can share a pin when the normalized names and addresses agree, property types are compatible, and points are within 75 m. Nearby matches with weaker evidence stay separate and appear in the review report. The source ID lookup also resolves saved IDs for merged records.

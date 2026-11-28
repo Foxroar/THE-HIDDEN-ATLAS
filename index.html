@@ -212,6 +212,14 @@ main {
 [data-active-layer="antique"] .offline-pin .map-symbol {
   display: inline; fill: var(--marker-ink); font-size: 10px;
 }
+.catalog-cluster {
+  display: grid; place-items: center; width: 36px; height: 36px;
+  border: 3px double #3d6481; border-radius: 50%; background: #152b3d; color: #e1f0f9;
+  font: 700 11px var(--mono); box-shadow: 0 2px 6px #0005;
+}
+[data-active-layer="antique"] .catalog-cluster {
+  border-color: #5a3d27; background: #f5e3b9; color: #493220;
+}
 .offline-map { display: block; width: 100%; height: 100%; }
 .offline-map .land { fill: #303e51; stroke: #849ab1; stroke-width: 2; }
 .offline-map .gridline { stroke: #6d879e; opacity: .32; }
@@ -335,7 +343,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
       <button data-category="mound" aria-pressed="false" aria-controls="collection-results"><span>Mounds &amp; earthworks</span><span class="focus-count"></span></button>
       <button data-category="civic" aria-pressed="false" aria-controls="collection-results"><span>Civic &amp; rail</span><span class="focus-count"></span></button>
       <button data-category="estate" aria-pressed="false" aria-controls="collection-results"><span>Estates</span><span class="focus-count"></span></button>
-      <button data-category="register" aria-pressed="false" aria-controls="collection-results"><span>Historic Register</span><span class="focus-count"></span></button>
+      <button data-category="register" aria-pressed="false" aria-controls="collection-results"><span>Nationwide catalog</span><span class="focus-count"></span></button>
     </div>
     <div class="collection-actions">
       <button class="btn" id="browse-all" data-category="all" aria-pressed="false" aria-controls="collection-results">Browse all sites</button>
@@ -344,6 +352,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     <div id="collection-search" hidden>
       <input type="search" id="search" placeholder="Search sites, cities, or subjects…" aria-label="Search collection">
     </div>
+    <p class="meta" id="catalog-note" role="status" hidden></p>
     <div id="collection-results" hidden>
       <div class="meta" id="total" aria-live="polite"></div>
       <div class="list" id="list"></div>
@@ -1327,6 +1336,7 @@ let displayedSites = [];
 
 const $ = id => document.getElementById(id);
 const notebookKey = 'hiddenAtlasSaved02';
+const catalogId = /^(nrhp|ma|loc)-[A-Za-z0-9.-]{1,74}$/;
 const saved = loadNotebook();
 let current = null, tab = 'overview', notebook = false;
 const markers = new Map();
@@ -1350,7 +1360,7 @@ function loadNotebook() {
   try {
     const entries = JSON.parse(stored);
     if (!Array.isArray(entries)) throw new TypeError('Expected a list of saved sites');
-    return new Set(entries.filter(id => sitesById.has(id)));
+    return new Set(entries.filter(id => typeof id === 'string' && (sitesById.has(id) || catalogId.test(id))));
   } catch {
     showNotebookStatus('Saved notebook data could not be read. Your next bookmark starts a new notebook.');
     return new Set();
@@ -1433,6 +1443,150 @@ function addSiteMarker(site) {
   return marker;
 }
 
+let catalogMeta = null;
+let catalogSearch = null;
+let catalogMap = null;
+let catalogMapRequest = null;
+let catalogSelection = null;
+
+async function catalogFetch(params, signal) {
+  const response = await fetch(`/api/catalog?${new URLSearchParams(params)}`, {signal});
+  if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);
+  return response.json();
+}
+
+function rememberCatalogSite(record) {
+  const place = [record.city, record.state].filter(Boolean).join(', ');
+  const year = record.date ? `${record.dateType} ${record.date}` : 'Date unrecorded';
+  const site = {
+    ...record, place, year, cat: 'register', styles: [record.kind, record.status].filter(Boolean),
+    summary: [`Public ${record.kind} record from the nationwide catalog.`,
+      record.status ? `Recorded status: ${record.status}.` : '', 'The mapped location is approximate.'].filter(Boolean).join(' '),
+    timeline: [...new Set((record.events || []).map(event => `${event.type}: ${event.date}`))],
+    people: [], inventions: [], questions: ['What do the original records say about this place?'],
+    sources: record.sources || []
+  };
+  sitesById.set(site.id, site);
+  return site;
+}
+
+function setCatalogNote(message) {
+  const note = $('catalog-note');
+  note.textContent = message;
+  note.hidden = !message;
+}
+
+function loadCatalogResults(query, start, limit) {
+  const key = JSON.stringify([query, start, limit]);
+  if (catalogSearch?.key === key) return catalogSearch;
+  catalogSearch?.controller.abort();
+  clearTimeout(catalogSearch?.timer);
+  const controller = new AbortController();
+  const request = {key, controller, loading: true};
+  catalogSearch = request;
+  request.timer = setTimeout(() => catalogFetch({q: query, offset: start, limit}, controller.signal).then(payload => {
+    if (catalogSearch !== request) return;
+    request.sites = payload.sites.map(rememberCatalogSite);
+    request.total = payload.total;
+    request.loading = false;
+    render();
+    if (query && !current && !notebook && displayedSites.length <= 20) frameResults();
+  }).catch(error => {
+    if (catalogSearch !== request || error.name === 'AbortError') return;
+    request.loading = false;
+    request.failed = true;
+    render();
+  }), query ? 200 : 0);
+  return request;
+}
+
+async function selectCatalogMarker(id) {
+  catalogSelection?.abort();
+  const controller = new AbortController();
+  catalogSelection = controller;
+  try {
+    const result = await catalogFetch({ids: id}, controller.signal);
+    if (catalogSelection !== controller || !result.sites.length) return;
+    catalogSelection = null;
+    select(rememberCatalogSite(result.sites[0]).id, {fromMap: true});
+  } catch (error) {
+    if (error.name !== 'AbortError') setCatalogNote('Could not load this site. Tap its marker to retry.');
+  }
+}
+
+function hideCatalogMap() {
+  catalogMapRequest?.abort();
+  catalogMapRequest = null;
+  catalogMap?.clearLayers();
+}
+
+async function refreshCatalogMap() {
+  if (!catalogMap || !catalogMeta || notebook || $('search').value.trim()
+      || (category && category !== 'all' && category !== 'register')) {
+    hideCatalogMap();
+    return;
+  }
+  catalogMapRequest?.abort();
+  const controller = new AbortController();
+  catalogMapRequest = controller;
+  const bounds = map.getBounds();
+  const bbox = [
+    bounds.getWest(), Math.max(-90, bounds.getSouth()), bounds.getEast(), Math.min(90, bounds.getNorth())
+  ].map(value => value.toFixed(4)).join(',');
+  const wrap = longitude => longitude + 360 * Math.round((map.getCenter().lng - longitude) / 360);
+  try {
+    const result = await catalogFetch({bbox, zoom: map.getZoom()}, controller.signal);
+    if (catalogMapRequest !== controller) return;
+    catalogMap.clearLayers();
+    for (const cluster of result.clusters) {
+      const icon = L.divIcon({className: '', iconSize: [36, 36],
+        html: `<span class="catalog-cluster">${new Intl.NumberFormat('en', {notation: 'compact'}).format(cluster.count)}</span>`});
+      const coordinates = [cluster.lat, wrap(cluster.lng)];
+      L.marker(coordinates, {icon, title: `${cluster.count} historic sites`}).addTo(catalogMap)
+        .on('click', () => map.setView(coordinates, Math.min(map.getZoom() + 2, map.getMaxZoom())));
+    }
+    for (const site of result.sites) {
+      if (markers.has(site.id) || current?.id === site.id) continue;
+      const icon = L.divIcon({className: '', iconSize: [24, 24],
+        html: '<span class="pin" data-category="register"><span class="map-symbol" aria-hidden="true">•</span></span>'});
+      L.marker([site.lat, wrap(site.lng)], {icon, title: site.name}).addTo(catalogMap)
+        .on('click', () => selectCatalogMarker(site.id));
+    }
+  } catch (error) {
+    if (error.name !== 'AbortError' && catalogMapRequest === controller) hideCatalogMap();
+  }
+}
+
+async function initializeCatalog() {
+  try {
+    catalogMeta = await catalogFetch({meta: 1});
+    if (!Number.isInteger(catalogMeta.sites)) throw new Error('Invalid catalog metadata');
+  } catch {
+    catalogMeta = null;
+    setCatalogNote('Nationwide index unavailable. Showing the built-in collection.');
+    return;
+  }
+  if (hasLeaflet) {
+    catalogMap = L.layerGroup().addTo(map);
+    map.on('moveend', refreshCatalogMap);
+    refreshCatalogMap();
+  }
+  render();
+  const archived = [...saved].filter(id => catalogId.test(id));
+  try {
+    for (let i = 0; i < archived.length; i += pageSize) {
+      const result = await catalogFetch({ids: archived.slice(i, i + pageSize).join(',')});
+      for (const record of result.sites) {
+        const site = rememberCatalogSite(record);
+        sitesById.set(record.requestedId, site);
+      }
+    }
+    if (notebook) render();
+  } catch {
+    if (notebook) setCatalogNote('Some saved nationwide locations could not be loaded.');
+  }
+}
+
 function frameResults() {
   if (!hasLeaflet || !displayedSites.length) return;
   const points = displayedSites.map(site => [site.lat, site.lng]);
@@ -1461,16 +1615,18 @@ subjectButtons.forEach(button => {
     category = category === subject ? null : subject;
     notebook = false;
     current = null;
+    catalogSelection?.abort();
     if (subject === 'all') $('search').value = '';
     resultPage = 0;
     $('list').scrollTop = 0;
     render();
     if (hasLeaflet) {
-      if (!category || category === 'all') {
+      if (!category || category === 'all' || (catalogMeta && category === 'register')) {
         map.setView([39, -97], 4);
       } else {
         frameResults();
       }
+      refreshCatalogMap();
     }
   });
 });
@@ -1480,6 +1636,7 @@ $('search-toggle').addEventListener('click', () => {
   $('search-toggle').setAttribute('aria-expanded', String(opening));
   if (opening) $('search').focus();
   else $('search').value = '';
+  refreshCatalogMap();
   resultPage = 0;
   render();
 });
@@ -1498,6 +1655,8 @@ function estimate(){let n=id=>Number($(id)?.value||0),h=n('area')*n('hours'),w=n
 function select(id, {fromMap = false} = {}) {
   const site = sitesById.get(id);
   if (!site) return;
+  catalogSelection?.abort();
+  catalogSelection = null;
   if (pendingMapDossier) {
     map.off('moveend', pendingMapDossier);
     pendingMapDossier = null;
@@ -1534,7 +1693,7 @@ function select(id, {fromMap = false} = {}) {
 
   // The catalog records points. Give fairgrounds and other large sites more context.
   const overviewZoom = {exposition: 14, fort: 15, mound: 15, estate: 15};
-  const zoom = Math.min(overviewZoom[site.cat] ?? 17, map.getMaxZoom());
+  const zoom = Math.min(site.kind === 'district' ? 14 : overviewZoom[site.cat] ?? 17, map.getMaxZoom());
   map.stop();
   if (reducedMotion || (map.getZoom() === zoom && map.getCenter().equals(center))) {
     map.setView(center, zoom, {animate: false});
@@ -1549,28 +1708,56 @@ function select(id, {fromMap = false} = {}) {
 function render() {
   const query = $('search').value.trim().toLowerCase();
   const words = query.split(/\s+/).filter(Boolean);
-  const pool = query || notebook || category ? sites : data;
-  const found = pool.filter(site => {
+  const useCatalog = catalogMeta && !notebook
+    && (category === 'all' || category === 'register' || (!category && query));
+  const pool = notebook ? [...new Map([...saved].map(id => [sitesById.get(id)?.id, sitesById.get(id)])).values()].filter(Boolean)
+    : useCatalog ? data : query || category ? sites : data;
+  const matches = site => {
     if (category && category !== 'all' && site.cat !== category) return false;
-    if (notebook && !saved.has(site.id)) return false;
     const text = [site.name, site.place, site.year, site.summary, ...site.styles, ...site.inventions, ...(site.aliases || [])]
       .join(' ').toLowerCase();
     return words.every(word => text.includes(word));
-  });
+  };
+  let found = pool.filter(matches);
   if (query) {
     const rank = site => site.name.toLowerCase().includes(query) ? 0 : site.cat === 'register' ? 2 : 1;
     found.sort((a, b) => rank(a) - rank(b));
   }
-  const pageCount = Math.max(1, Math.ceil(found.length / pageSize));
-  resultPage = Math.min(resultPage, pageCount - 1);
   const start = resultPage * pageSize;
-  displayedSites = found.slice(start, start + pageSize);
+  let total = found.length;
+  let pending = false;
+  if (useCatalog) {
+    const curatedCount = found.length;
+    const available = pageSize - Math.max(0, curatedCount - start);
+    const result = loadCatalogResults(query, Math.max(0, start - curatedCount), available);
+    pending = result.loading;
+    setCatalogNote(pending ? 'Searching the nationwide catalog…' : result.failed ? 'Nationwide search unavailable. Showing local results.' : '');
+    if (!pending && !result.failed) total += result.total;
+    if (result.failed) {
+      found = sites.filter(matches);
+      total = found.length;
+    }
+    displayedSites = [...found.slice(start, start + pageSize), ...(result.sites || [])];
+  } else {
+    catalogSearch?.controller.abort();
+    clearTimeout(catalogSearch?.timer);
+    catalogSearch = null;
+    if (catalogMeta && $('catalog-note').textContent.startsWith('Searching')) setCatalogNote('');
+    displayedSites = found.slice(start, start + pageSize);
+  }
+  const pageCount = Math.max(1, Math.ceil(total / pageSize));
+  if (!pending && resultPage >= pageCount) {
+    resultPage = pageCount - 1;
+    render();
+    return;
+  }
+  if (catalogMeta) document.querySelector('[data-category="register"] .focus-count').textContent = catalogMeta.sites.toLocaleString();
 
   $('collection-results').hidden = !category && searchPanel.hidden && !notebook;
-  $('total').textContent = pageCount > 1
-    ? `${start + 1}–${start + displayedSites.length} of ${found.length} sites`
-    : `${found.length} ${notebook ? 'saved ' : ''}${found.length === 1 ? 'site' : 'sites'}`;
-  $('result-pages').hidden = pageCount === 1;
+  $('total').textContent = pending ? '' : pageCount > 1
+    ? `${start + 1}–${start + displayedSites.length} of ${total.toLocaleString()} sites`
+    : `${total} ${notebook ? 'saved ' : ''}${total === 1 ? 'site' : 'sites'}`;
+  $('result-pages').hidden = pending || pageCount === 1;
   $('previous-results').disabled = resultPage === 0;
   $('next-results').disabled = resultPage === pageCount - 1;
   dossierPanel.hidden = !current || Boolean(pendingMapDossier);
@@ -1595,10 +1782,12 @@ function render() {
     <button class="entry ${current?.id === site.id ? 'active' : ''}" data-id="${site.id}" data-category="${site.cat}">
       <strong>${esc(site.name)}</strong><small>${esc(site.place)} · ${esc(site.year)}</small>
     </button>`
-  ).join('') || '<p class="meta">No matching locations.</p>';
+  ).join('') || (pending ? '' : '<p class="meta">No matching locations.</p>');
 
   if (hasLeaflet) {
-    const visibleSites = new Map(displayedSites.map(site => [site.id, site]));
+    const mappedResults = catalogMeta && !query && !notebook && (category === 'all' || category === 'register')
+      ? displayedSites.filter(site => site.cat !== 'register') : displayedSites;
+    const visibleSites = new Map(mappedResults.map(site => [site.id, site]));
     if (current) visibleSites.set(current.id, current);
     markers.forEach((marker, id) => {
       if (!visibleSites.has(id)) {
@@ -1613,13 +1802,15 @@ function render() {
   } else {
     renderOfflinePins(displayedSites.filter(site => site.lat >= 24 && site.lat <= 50 && site.lng >= -125 && site.lng <= -66));
   }
-  if(!current)return;let d=current;let tabs=['overview','archive','investigate','connections'];if(d.cat!=='register' && (d.size != null || !d.sources?.length))tabs.push('engineering');let body=tab==='overview'?`<p>${esc(d.summary)}</p>${sourceLinks(d.sources)}<h3>Historical timeline</h3><ul>${d.timeline.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>People</h3><ul>${(d.people.length?d.people:['People and contributors to be researched']).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>Exhibits & inventions</h3><ul>${d.inventions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:tab==='archive'?archive(d):tab==='investigate'?`<h3>Research questions</h3>${d.questions.map(x=>`<div class="evidence">${esc(x)}</div>`).join('')}<h3>Evidence standard</h3><p>Record documented claims separately from unverified interpretations. Each claim should carry a source, date, confidence level and revision history.</p><div class="notice">No site-specific historical mystery or construction anomaly is asserted by these starter questions.</div>`:tab==='connections'?connections(d):engineering(d);$('dossier').innerHTML=`<div class="eyebrow">${esc(d.cat)} / ${esc(d.year)}</div><h2>${esc(d.name)}</h2><div class="meta">${esc(d.place)} · ${esc(d.styles.join(' · '))}</div><div class="collection-actions">${mapDossier && hasLeaflet ? '<button class="btn" type="button" id="aerial-view">View from above</button>' : ''}<button class="btn" id="bookmark">${saved.has(d.id)?'★ Saved':'☆ Save to notebook'}</button></div><div class="tabs">${tabs.map(t=>`<button class="tab ${tab===t?'active':''}" data-tab="${t}">${({overview:'Story',archive:'Photos & plans',investigate:'Investigate',connections:'Connections',engineering:'Build estimate'})[t]}</button>`).join('')}</div><div class="detail">${body}</div>`;if(tab==='engineering'){['area','hours','workers','shift','days','material'].forEach(id=>$(id).addEventListener('input',estimate));estimate()}}
-$('list').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)select(b.dataset.id)});$('dossier').addEventListener('click',e=>{let t=e.target.closest('[data-tab]'),j=e.target.closest('[data-jump]');if(t){tab=t.dataset.tab;render()}if(j)select(j.dataset.jump, {fromMap: mapDossier});if(e.target.closest('#aerial-view'))changeLayer('satellite');if(e.target.closest('#bookmark')){saved.has(current.id)?saved.delete(current.id):saved.add(current.id);persistNotebook();render()}});$('search').addEventListener('input', () => {
+  if(!current)return;let d=current;let tabs=['overview','archive','investigate','connections'];if(d.cat!=='register' && (d.size != null || !d.sources?.length))tabs.push('engineering');let body=tab==='overview'?`<p>${esc(d.summary)}</p>${sourceLinks(d.sources)}<h3>Historical timeline</h3><ul>${d.timeline.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>People</h3><ul>${(d.people.length?d.people:['People and contributors to be researched']).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>Exhibits & inventions</h3><ul>${d.inventions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:tab==='archive'?archive(d):tab==='investigate'?`<h3>Research questions</h3>${d.questions.map(x=>`<div class="evidence">${esc(x)}</div>`).join('')}<h3>Evidence standard</h3><p>Record documented claims separately from unverified interpretations. Each claim should carry a source, date, confidence level and revision history.</p><div class="notice">No site-specific historical mystery or construction anomaly is asserted by these starter questions.</div>`:tab==='connections'?connections(d):engineering(d);$('dossier').innerHTML=`<div class="eyebrow">${esc(d.cat)} / ${esc(d.year)}</div><h2>${esc(d.name)}</h2><div class="meta">${esc(d.place)} · ${esc(d.styles.join(' · '))}</div><div class="collection-actions">${mapDossier && hasLeaflet ? '<button class="btn" type="button" id="aerial-view">View from above</button>' : ''}<button class="btn" id="bookmark">${[...saved].some(id=>sitesById.get(id)?.id===d.id)?'★ Saved':'☆ Save to notebook'}</button></div><div class="tabs">${tabs.map(t=>`<button class="tab ${tab===t?'active':''}" data-tab="${t}">${({overview:'Story',archive:'Photos & plans',investigate:'Investigate',connections:'Connections',engineering:'Build estimate'})[t]}</button>`).join('')}</div><div class="detail">${body}</div>`;if(tab==='engineering'){['area','hours','workers','shift','days','material'].forEach(id=>$(id).addEventListener('input',estimate));estimate()}}
+$('list').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)select(b.dataset.id)});$('dossier').addEventListener('click',e=>{let t=e.target.closest('[data-tab]'),j=e.target.closest('[data-jump]');if(t){tab=t.dataset.tab;render()}if(j)select(j.dataset.jump, {fromMap: mapDossier});if(e.target.closest('#aerial-view'))changeLayer('satellite');if(e.target.closest('#bookmark')){const aliases=[...saved].filter(id=>sitesById.get(id)?.id===current.id);if(aliases.length)aliases.forEach(id=>saved.delete(id));else saved.add(current.id);persistNotebook();render()}});$('search').addEventListener('input', () => {
   resultPage = 0;
   current = null;
   $('list').scrollTop = 0;
   render();
-  if ($('search').value.trim() && displayedSites.length <= 20) frameResults();
+  catalogSelection?.abort();
+  refreshCatalogMap();
+  if ($('search').value.trim() && displayedSites.length <= 20 && !catalogSearch?.loading) frameResults();
 });
 for (const [id, step] of [['previous-results', -1], ['next-results', 1]]) {
   $(id).addEventListener('click', () => {
@@ -1627,8 +1818,8 @@ for (const [id, step] of [['previous-results', -1], ['next-results', 1]]) {
     current = null;
     $('list').scrollTop = 0;
     render();
-    frameResults();
+    if (!catalogSearch?.loading && (!catalogMeta || $('search').value.trim())) frameResults();
   });
 }
-$('random').addEventListener('click',()=>select(data[Math.floor(Math.random()*data.length)].id));$('saved').addEventListener('click',()=>{notebook=!notebook;resultPage=0;render()});render();
+$('random').addEventListener('click',()=>select(data[Math.floor(Math.random()*data.length)].id));$('saved').addEventListener('click',()=>{catalogSelection?.abort();notebook=!notebook;resultPage=0;render();refreshCatalogMap()});render();initializeCatalog();
 </script></body></html>

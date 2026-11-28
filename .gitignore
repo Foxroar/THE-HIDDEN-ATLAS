@@ -1,0 +1,5 @@
+.catalog-cache/
+__pycache__/
+.vercel/
+catalog/*.sqlite
+public/

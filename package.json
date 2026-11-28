@@ -1,0 +1,11 @@
+{
+  "name": "hidden-atlas",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node scripts/serve-catalog.js",
+    "build": "node -e \"require('node:fs').mkdirSync('public', {recursive: true}); require('node:fs').copyFileSync('index.html', 'public/index.html')\""
+  }
+}
