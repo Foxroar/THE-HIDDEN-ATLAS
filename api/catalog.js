@@ -104,7 +104,7 @@ function mapResults(params) {
     const group = /^(\d{1,2}),(\d{1,2})$/.exec(params.get('group'));
     if (!group || Number(group[1]) > columns || Number(group[2]) > rows) return null;
     const condition = `WHERE ${groupX} = ? AND ${groupY} = ?`;
-    const inputs = [...args, ...groupArgs, Number(group[1]), Number(group[2])];
+    const inputs = [...args, start, start, stepX, Number(group[1]), south, stepY, Number(group[2])];
     const {total} = db.prepare(`SELECT count(*) AS total ${scoped} ${condition}`).get(...inputs);
     const offset = integer(params.get('offset'), 0, 0, 500000);
     const limit = params.has('area') ? 12 : 500;
