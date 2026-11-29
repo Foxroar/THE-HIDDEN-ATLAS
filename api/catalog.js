@@ -91,8 +91,10 @@ function mapResults(params) {
     WHERE east >= ? AND west <= ? AND north >= ? AND south <= ?
   `).join(' UNION ALL ');
   const args = windows.flatMap(([left, right]) => [left, right, south, north]);
-  const stepX = Math.max(width / 22, .00005);
-  const stepY = Math.max((north - south) / 15, .00005);
+  const columns = integer(params.get('columns'), 22, 4, 24);
+  const rows = integer(params.get('rows'), 15, 4, 16);
+  const stepX = Math.max(width / columns, .00005);
+  const stepY = Math.max((north - south) / rows, .00005);
   const scoped = `FROM sites s JOIN (${candidates}) r ON s.rowid=r.rowid`;
   if (zoom >= 12) {
     const sites = db.prepare(`SELECT ${FIELDS} ${scoped} LIMIT 151`).all(...args);

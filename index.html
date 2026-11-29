@@ -1448,6 +1448,7 @@ let catalogSearch = null;
 let catalogMap = null;
 let catalogMapRequest = null;
 let catalogSelection = null;
+const clusterCount = new Intl.NumberFormat('en', {notation: 'compact'});
 
 async function catalogFetch(params, signal) {
   const response = await fetch(`/api/catalog?${new URLSearchParams(params)}`, {signal});
@@ -1533,17 +1534,22 @@ async function refreshCatalogMap() {
   const bbox = [
     bounds.getWest(), Math.max(-90, bounds.getSouth()), bounds.getEast(), Math.min(90, bounds.getNorth())
   ].map(value => value.toFixed(4)).join(',');
-  const wrap = longitude => longitude + 360 * Math.round((map.getCenter().lng - longitude) / 360);
+  const center = map.getCenter().lng;
+  const wrap = longitude => longitude + 360 * Math.round((center - longitude) / 360);
+  const size = map.getSize();
   try {
-    const result = await catalogFetch({bbox, zoom: map.getZoom()}, controller.signal);
+    const result = await catalogFetch({bbox, zoom: map.getZoom(),
+      columns: Math.floor(size.x / 48), rows: Math.floor(size.y / 48)}, controller.signal);
     if (catalogMapRequest !== controller) return;
     catalogMap.clearLayers();
     for (const cluster of result.clusters) {
       const icon = L.divIcon({className: '', iconSize: [36, 36],
-        html: `<span class="catalog-cluster">${new Intl.NumberFormat('en', {notation: 'compact'}).format(cluster.count)}</span>`});
+        html: `<span class="catalog-cluster">${clusterCount.format(cluster.count)}</span>`});
       const coordinates = [cluster.lat, wrap(cluster.lng)];
       L.marker(coordinates, {icon, title: `${cluster.count} historic sites`}).addTo(catalogMap)
-        .on('click', () => map.setView(coordinates, Math.min(map.getZoom() + 2, map.getMaxZoom())));
+        .on('click', () => map.setView(coordinates, Math.min(map.getZoom() + 2, map.getMaxZoom()), {
+          animate: !matchMedia('(prefers-reduced-motion: reduce)').matches
+        }));
     }
     for (const site of result.sites) {
       if (markers.has(site.id) || current?.id === site.id) continue;
