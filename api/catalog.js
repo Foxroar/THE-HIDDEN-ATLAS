@@ -96,7 +96,13 @@ function mapResults(params) {
   const stepX = Math.max(width / columns, .00005);
   const stepY = Math.max((north - south) / rows, .00005);
   const scoped = `FROM sites s JOIN (${candidates}) r ON s.rowid=r.rowid`;
-  if (zoom >= 12) {
+  if (params.has('area')) {
+    const offset = integer(params.get('offset'), 0, 0, 500000);
+    const total = db.prepare(`SELECT count(*) AS n ${scoped}`).get(...args).n;
+    const sites = db.prepare(`SELECT ${FIELDS} ${scoped} ORDER BY s.name COLLATE NOCASE, s.id LIMIT 12 OFFSET ?`).all(...args, offset);
+    return {total, sites};
+  }
+  if (zoom >= 12 && !params.has('individual')) {
     const sites = db.prepare(`SELECT ${FIELDS} ${scoped} LIMIT 151`).all(...args);
     if (sites.length <= 150) return {sites, clusters: []};
   }
@@ -109,8 +115,8 @@ function mapResults(params) {
   `).all(start, ...args, start, start, stepX, south, stepY);
   const single = db.prepare(`SELECT ${FIELDS} FROM sites s WHERE rowid=?`);
   return {
-    sites: grouped.filter(row => row.count === 1).map(row => single.get(row.rowid)),
-    clusters: grouped.filter(row => row.count > 1).map(({lat, lng, count}) => ({lat, lng: lng > 180 ? lng - 360 : lng, count}))
+    sites: grouped.filter(row => params.has('individual') || row.count === 1).map(row => single.get(row.rowid)),
+    clusters: params.has('individual') ? [] : grouped.filter(row => row.count > 1).map(({lat, lng, count}) => ({lat, lng: lng > 180 ? lng - 360 : lng, count}))
   };
 }
 
