@@ -352,6 +352,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     </div>
     <details class="area-explorer" id="area-explorer" hidden>
       <summary>Explore this area</summary>
+      <button class="btn" type="button" id="area-exit-group" hidden>Back to regional map</button>
       <button class="btn" type="button" id="area-update" hidden>Use current map view</button>
       <p class="meta" id="area-status" role="status"></p>
       <div class="list" id="area-sites"></div>
@@ -1485,6 +1486,7 @@ const siteZoom = 10;
 let areaBounds;
 let areaPage = 0;
 let areaRequest;
+let selectedGroup;
 
 function currentMapBounds() {
   const bounds = map.getBounds();
@@ -1503,10 +1505,10 @@ async function loadAreaSites() {
   $('area-sites').replaceChildren();
   $('area-pages').hidden = true;
   try {
-    const {sites, total} = await catalogFetch({bbox: areaBounds, area: 1, offset}, controller.signal);
+    const {sites, total} = await catalogFetch({...selectedGroup?.params, bbox: selectedGroup?.params.bbox || areaBounds, area: 1, offset}, controller.signal);
     if (areaRequest !== controller) return;
     $('area-status').textContent = total
-      ? `${offset + 1}–${offset + sites.length} of ${total.toLocaleString()} sites in the selected area`
+      ? `${offset + 1}–${offset + sites.length} of ${total.toLocaleString()} sites in the selected ${selectedGroup ? 'group' : 'area'}`
       : 'No catalog sites in this area. Pan or zoom, then reopen this list.';
     $('area-sites').innerHTML = sites.map(site => `
       <button class="entry" type="button" data-category="register" data-area-site="${esc(site.id)}">
@@ -1528,7 +1530,8 @@ areaExplorer.addEventListener('toggle', () => {
     areaRequest?.abort();
     return;
   }
-  useCurrentArea();
+  if (selectedGroup) loadAreaSites();
+  else useCurrentArea();
 });
 function useCurrentArea() {
   areaBounds = currentMapBounds();
@@ -1609,6 +1612,61 @@ async function selectCatalogMarker(id) {
   }
 }
 
+function drawCatalogSite(site, wrap) {
+  if (markers.has(site.id) || current?.id === site.id) return;
+  const icon = L.divIcon({className: '', iconSize: [24, 24],
+    html: `<span class="pin" data-category="register"><span class="map-symbol" aria-hidden="true">${catalogSymbols.get(site.kind) || '✦'}</span></span>`});
+  L.marker([site.lat, wrap(site.lng)], {icon, title: site.name}).addTo(catalogMap)
+    .on('click', () => selectCatalogMarker(site.id));
+}
+
+function clearSelectedGroup() {
+  selectedGroup?.controller.abort();
+  selectedGroup = null;
+  areaRequest?.abort();
+  $('area-exit-group').hidden = true;
+  areaExplorer.querySelector('summary').textContent = 'Explore this area';
+}
+
+$('area-exit-group').addEventListener('click', () => {
+  const {center, zoom} = selectedGroup;
+  clearSelectedGroup();
+  areaExplorer.open = false;
+  map.setView(center, zoom);
+  refreshCatalogMap();
+});
+
+async function openCatalogGroup(params) {
+  clearSelectedGroup();
+  const controller = new AbortController();
+  const group = {params, controller, center: map.getCenter(), zoom: map.getZoom()};
+  selectedGroup = group;
+  try {
+    const {sites, total, extent} = await catalogFetch(params, controller.signal);
+    if (selectedGroup !== group || !extent) return;
+    hideCatalogMap();
+    const shift = 360 * Math.round((group.center.lng - (extent.west + extent.east) / 2) / 360);
+    const wrap = lng => lng + 360 * Math.round(((extent.west + extent.east) / 2 + shift - lng) / 360);
+    mapShell.dataset.mapDetail = 'sites';
+    for (const site of sites) drawCatalogSite(site, wrap);
+    map.fitBounds([[extent.south, extent.west + shift], [extent.north, extent.east + shift]],
+      {padding: [22, 22], maxZoom: 15, animate: false});
+    $('area-exit-group').hidden = false;
+    $('area-update').hidden = true;
+    areaExplorer.querySelector('summary').textContent = sites.length < total
+      ? `${sites.length} pins shown · Browse all ${total.toLocaleString()} sites`
+      : `Browse all ${total.toLocaleString()} sites in this group`;
+    areaPage = 0;
+    if (areaExplorer.open) loadAreaSites();
+    else areaExplorer.open = true;
+  } catch (error) {
+    if (selectedGroup !== group || error.name === 'AbortError') return;
+    clearSelectedGroup();
+    setCatalogNote('Could not open this group. Tap the count to retry.');
+    refreshCatalogMap();
+  }
+}
+
 function hideCatalogMap() {
   catalogMapRequest?.abort();
   catalogMapRequest = null;
@@ -1618,6 +1676,11 @@ function hideCatalogMap() {
 async function refreshCatalogMap() {
   const available = catalogMap && catalogMeta && !notebook && !$('search').value.trim()
     && (!category || category === 'all' || category === 'register');
+  if (selectedGroup && available) return;
+  if (selectedGroup) {
+    clearSelectedGroup();
+    areaExplorer.open = false;
+  }
   const zoom = hasLeaflet ? map.getZoom() : 0;
   const detail = zoom < regionalZoom ? 'overview' : zoom < siteZoom ? 'regional' : 'sites';
   if (mapShell.dataset.mapDetail !== detail) hideCatalogMap();
@@ -1653,18 +1716,9 @@ async function refreshCatalogMap() {
         html: `<span class="catalog-region-count">${catalogCount.format(cluster.count)}</span>`});
       const nearby = [cluster.lat, wrap(cluster.lng)];
       L.marker(nearby, {icon, title: `Explore ${cluster.count.toLocaleString()} sites`}).addTo(catalogMap)
-        .on('click', () => {
-          map.setView([cluster.siteLat, wrap(cluster.siteLng)], siteZoom,
-            {animate: !matchMedia('(prefers-reduced-motion: reduce)').matches});
-        });
+        .on('click', () => openCatalogGroup({...params, group: cluster.group}));
     }
-    for (const site of result.sites) {
-      if (markers.has(site.id) || current?.id === site.id) continue;
-      const icon = L.divIcon({className: '', iconSize: [24, 24],
-        html: `<span class="pin" data-category="register"><span class="map-symbol" aria-hidden="true">${catalogSymbols.get(site.kind) || '✦'}</span></span>`});
-      L.marker([site.lat, wrap(site.lng)], {icon, title: site.name}).addTo(catalogMap)
-        .on('click', () => selectCatalogMarker(site.id));
-    }
+    for (const site of result.sites) drawCatalogSite(site, wrap);
   } catch (error) {
     if (error.name !== 'AbortError' && catalogMapRequest === controller) hideCatalogMap();
   }
@@ -1683,7 +1737,7 @@ async function initializeCatalog() {
     areaExplorer.hidden = false;
     catalogMap = L.layerGroup().addTo(map);
     map.on('moveend', () => {
-      if (areaExplorer.open) $('area-update').hidden = areaBounds === currentMapBounds();
+      if (areaExplorer.open && !selectedGroup) $('area-update').hidden = areaBounds === currentMapBounds();
       refreshCatalogMap();
     });
     refreshCatalogMap();
