@@ -73,6 +73,16 @@ main {
 .layer:disabled { opacity: .55; cursor: default; }
 .trail-note { color: #aeead8; flex-basis: 100%; }
 .map-frame { position: relative; }
+.site-density {
+  position: absolute; z-index: 500; inset: 10px auto auto 10px;
+  min-height: 40px; border: 1px solid var(--line); border-radius: 4px;
+  background: #142333; color: var(--paper); padding: 7px 11px;
+  font: 700 12px var(--mono); box-shadow: 0 1px 5px #0004;
+}
+[data-active-layer="antique"] .site-density {
+  color: #4c331f; background: #f2e1bb; border-color: #8f704b;
+}
+.site-density[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; }
 #map { height: clamp(380px, 63vh, 740px); background: #182738; }
 .map-grid {
   position: absolute; inset: 0; z-index: 450; pointer-events: none; opacity: .28;
@@ -315,6 +325,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
       </div>
     </div>
     <div class="map-frame">
+      <button class="site-density" id="site-density" type="button" aria-pressed="false" hidden>Show more sites</button>
       <div id="map" aria-label="Interactive map of historical American locations"></div>
       <div class="map-grid" aria-hidden="true"></div>
       <div class="chart-ornaments" aria-hidden="true">
@@ -1458,6 +1469,11 @@ const catalogSymbols = new Map([
   ['building', '⌂'], ['structure', '◇'], ['district', '▦'], ['object', '✧'], ['surveyed property', '✥']
 ]);
 const areaExplorer = $('area-explorer');
+const siteDensity = $('site-density');
+siteDensity.addEventListener('click', () => {
+  siteDensity.setAttribute('aria-pressed', String(siteDensity.getAttribute('aria-pressed') !== 'true'));
+  refreshCatalogMap();
+});
 let areaBounds;
 let areaPage = 0;
 let areaRequest;
@@ -1592,8 +1608,11 @@ function hideCatalogMap() {
 }
 
 async function refreshCatalogMap() {
-  if (!catalogMap || !catalogMeta || map.getZoom() < 8 || notebook || $('search').value.trim()
-      || (category && category !== 'all' && category !== 'register')) {
+  const available = catalogMap && catalogMeta && !notebook && !$('search').value.trim()
+    && (!category || category === 'all' || category === 'register');
+  siteDensity.hidden = !available;
+  const expanded = siteDensity.getAttribute('aria-pressed') === 'true';
+  if (!available || (!expanded && map.getZoom() < 8)) {
     hideCatalogMap();
     return;
   }
@@ -1603,9 +1622,10 @@ async function refreshCatalogMap() {
   const center = map.getCenter().lng;
   const wrap = longitude => longitude + 360 * Math.round((center - longitude) / 360);
   const size = map.getSize();
+  const spacing = expanded ? 60 : 100;
   try {
     const result = await catalogFetch({bbox: currentMapBounds(), individual: 1,
-      columns: Math.floor(size.x / 100), rows: Math.floor(size.y / 100)}, controller.signal);
+      columns: Math.floor(size.x / spacing), rows: Math.floor(size.y / spacing)}, controller.signal);
     if (catalogMapRequest !== controller) return;
     catalogMap.clearLayers();
     for (const site of result.sites) {
