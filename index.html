@@ -212,15 +212,10 @@ main {
 [data-active-layer="antique"] .offline-pin .map-symbol {
   display: inline; fill: var(--marker-ink); font-size: 10px;
 }
-.catalog-cluster-icon { display: grid; place-items: center; }
-.catalog-cluster {
-  display: grid; place-items: center; box-sizing: border-box; width: 28px; height: 28px;
-  border: 1px solid #3d6481; border-radius: 50%; background: #152b3d; color: #e1f0f9;
-  font: 700 10px var(--mono); box-shadow: 0 1px 3px #0005;
-}
-[data-active-layer="antique"] .catalog-cluster {
-  border-color: #5a3d27; background: #f5e3b9; color: #493220;
-}
+.area-explorer { border-top: 1px solid var(--line); padding: 0 12px; }
+.area-explorer summary { cursor: pointer; padding: 12px 0; color: var(--accent); font-weight: 700; }
+.area-explorer .list { margin-bottom: 10px; }
+.area-explorer .collection-actions { margin-bottom: 12px; }
 .offline-map { display: block; width: 100%; height: 100%; }
 .offline-map .land { fill: #303e51; stroke: #849ab1; stroke-width: 2; }
 .offline-map .gridline { stroke: #6d879e; opacity: .32; }
@@ -332,9 +327,18 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     <div class="map-status">
       <span class="map-note" id="mapNote" aria-live="polite">18th-century chart styling · Modern OpenStreetMap geography.</span>
       <output id="site-coordinates" aria-label="Approximate selected site coordinates"></output>
-      <span class="map-note" id="cluster-note" hidden>Numbers count nearby sites. Tap to zoom in.</span>
       <span class="trail-note" id="trail-note" role="status"></span>
     </div>
+    <details class="area-explorer" id="area-explorer" hidden>
+      <summary>Explore this area</summary>
+      <button class="btn" type="button" id="area-update" hidden>Use current map view</button>
+      <p class="meta" id="area-status" role="status"></p>
+      <div class="list" id="area-sites"></div>
+      <div class="collection-actions" id="area-pages" hidden>
+        <button class="btn" type="button" id="area-prev">Previous</button>
+        <button class="btn" type="button" id="area-next">Next</button>
+      </div>
+    </details>
   </section>
   <aside aria-labelledby="collection-heading">
     <h2 class="eyebrow" id="collection-heading">American collection</h2>
@@ -1433,7 +1437,7 @@ if (hasLeaflet) {
 function addSiteMarker(site) {
   const icon = L.divIcon({
     className: '',
-    html: `<span class="pin" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${markerSymbols[site.cat]}</span></span>`,
+    html: `<span class="pin" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${(site.cat === 'register' && catalogSymbols.get(site.kind)) || markerSymbols[site.cat]}</span></span>`,
     iconSize: [24, 24]
   });
   const marker = L.marker([site.lat, site.lng], {icon, title: site.name}).addTo(map);
@@ -1450,7 +1454,71 @@ let catalogSearch = null;
 let catalogMap = null;
 let catalogMapRequest = null;
 let catalogSelection = null;
-const clusterCount = new Intl.NumberFormat('en', {notation: 'compact'});
+const catalogSymbols = new Map([
+  ['building', '⌂'], ['structure', '◇'], ['district', '▦'], ['object', '✧'], ['surveyed property', '✥']
+]);
+const areaExplorer = $('area-explorer');
+let areaBounds;
+let areaPage = 0;
+let areaRequest;
+
+function currentMapBounds() {
+  const bounds = map.getBounds();
+  const west = (bounds.getWest() % 360 + 540) % 360 - 180;
+  const east = west + Math.min(360, bounds.getEast() - bounds.getWest());
+  return [west, Math.max(-90, bounds.getSouth()), east, Math.min(90, bounds.getNorth())]
+    .map(value => value.toFixed(6)).join(',');
+}
+
+async function loadAreaSites() {
+  areaRequest?.abort();
+  const controller = new AbortController();
+  areaRequest = controller;
+  const offset = areaPage * 12;
+  $('area-status').textContent = 'Loading sites in the selected area…';
+  $('area-sites').replaceChildren();
+  $('area-pages').hidden = true;
+  try {
+    const {sites, total} = await catalogFetch({bbox: areaBounds, area: 1, offset}, controller.signal);
+    if (areaRequest !== controller) return;
+    $('area-status').textContent = total
+      ? `${offset + 1}–${offset + sites.length} of ${total.toLocaleString()} sites in the selected area`
+      : 'No catalog sites in this area. Pan or zoom, then reopen this list.';
+    $('area-sites').innerHTML = sites.map(site => `
+      <button class="entry" type="button" data-category="register" data-area-site="${esc(site.id)}">
+        <strong>${catalogSymbols.get(site.kind) || '✦'} ${esc(site.name)}</strong>
+        <small>${esc([site.city, site.state, site.kind].filter(Boolean).join(' · '))}</small>
+      </button>`).join('');
+    $('area-pages').hidden = total <= 12;
+    $('area-prev').disabled = areaPage === 0;
+    $('area-next').disabled = offset + sites.length >= total;
+  } catch (error) {
+    if (areaRequest === controller && error.name !== 'AbortError') {
+      $('area-status').textContent = 'Could not load sites. Close and reopen this list to retry.';
+    }
+  }
+}
+
+areaExplorer.addEventListener('toggle', () => {
+  if (!areaExplorer.open) {
+    areaRequest?.abort();
+    return;
+  }
+  useCurrentArea();
+});
+function useCurrentArea() {
+  areaBounds = currentMapBounds();
+  areaPage = 0;
+  $('area-update').hidden = true;
+  loadAreaSites();
+}
+$('area-update').addEventListener('click', useCurrentArea);
+$('area-prev').addEventListener('click', () => { areaPage--; loadAreaSites(); });
+$('area-next').addEventListener('click', () => { areaPage++; loadAreaSites(); });
+$('area-sites').addEventListener('click', event => {
+  const entry = event.target.closest('[data-area-site]');
+  if (entry) selectCatalogMarker(entry.dataset.areaSite);
+});
 
 async function catalogFetch(params, signal) {
   const response = await fetch(`/api/catalog?${new URLSearchParams(params)}`, {signal});
@@ -1521,11 +1589,10 @@ function hideCatalogMap() {
   catalogMapRequest?.abort();
   catalogMapRequest = null;
   catalogMap?.clearLayers();
-  $('cluster-note').hidden = true;
 }
 
 async function refreshCatalogMap() {
-  if (!catalogMap || !catalogMeta || notebook || $('search').value.trim()
+  if (!catalogMap || !catalogMeta || map.getZoom() < 8 || notebook || $('search').value.trim()
       || (category && category !== 'all' && category !== 'register')) {
     hideCatalogMap();
     return;
@@ -1533,32 +1600,18 @@ async function refreshCatalogMap() {
   catalogMapRequest?.abort();
   const controller = new AbortController();
   catalogMapRequest = controller;
-  const bounds = map.getBounds();
-  const bbox = [
-    bounds.getWest(), Math.max(-90, bounds.getSouth()), bounds.getEast(), Math.min(90, bounds.getNorth())
-  ].map(value => value.toFixed(4)).join(',');
   const center = map.getCenter().lng;
   const wrap = longitude => longitude + 360 * Math.round((center - longitude) / 360);
   const size = map.getSize();
   try {
-    const result = await catalogFetch({bbox, zoom: map.getZoom(),
-      columns: Math.floor(size.x / 64), rows: Math.floor(size.y / 64)}, controller.signal);
+    const result = await catalogFetch({bbox: currentMapBounds(), individual: 1,
+      columns: Math.floor(size.x / 100), rows: Math.floor(size.y / 100)}, controller.signal);
     if (catalogMapRequest !== controller) return;
     catalogMap.clearLayers();
-    $('cluster-note').hidden = !result.clusters.length;
-    for (const cluster of result.clusters) {
-      const icon = L.divIcon({className: 'catalog-cluster-icon', iconSize: [36, 36],
-        html: `<span class="catalog-cluster">${clusterCount.format(cluster.count)}</span>`});
-      const coordinates = [cluster.lat, wrap(cluster.lng)];
-      L.marker(coordinates, {icon, title: `${cluster.count} historic sites`}).addTo(catalogMap)
-        .on('click', () => map.setView(coordinates, Math.min(map.getZoom() + 2, map.getMaxZoom()), {
-          animate: !matchMedia('(prefers-reduced-motion: reduce)').matches
-        }));
-    }
     for (const site of result.sites) {
       if (markers.has(site.id) || current?.id === site.id) continue;
       const icon = L.divIcon({className: '', iconSize: [24, 24],
-        html: '<span class="pin" data-category="register"><span class="map-symbol" aria-hidden="true">•</span></span>'});
+        html: `<span class="pin" data-category="register"><span class="map-symbol" aria-hidden="true">${catalogSymbols.get(site.kind) || '✦'}</span></span>`});
       L.marker([site.lat, wrap(site.lng)], {icon, title: site.name}).addTo(catalogMap)
         .on('click', () => selectCatalogMarker(site.id));
     }
@@ -1577,8 +1630,12 @@ async function initializeCatalog() {
     return;
   }
   if (hasLeaflet) {
+    areaExplorer.hidden = false;
     catalogMap = L.layerGroup().addTo(map);
-    map.on('moveend', refreshCatalogMap);
+    map.on('moveend', () => {
+      if (areaExplorer.open) $('area-update').hidden = areaBounds === currentMapBounds();
+      refreshCatalogMap();
+    });
     refreshCatalogMap();
   }
   render();
