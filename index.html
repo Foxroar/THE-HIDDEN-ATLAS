@@ -193,13 +193,13 @@ main {
 [data-active-layer="antique"] [data-category="estate"] { --marker-ink: #694715; }
 [data-active-layer="antique"] [data-category="register"] { --marker-ink: #2e4b64; }
 [data-active-layer="antique"] .pin {
-  box-sizing: border-box; width: 100%; height: 100%; margin: 0;
+  box-sizing: border-box; width: 18px; height: 18px; margin: 3px;
   display: grid; place-items: center;
-  transform: none; border: 3px double var(--marker-ink); border-radius: 50%;
+  transform: none; border: 1px solid var(--marker-ink); border-radius: 50%;
   color: var(--marker-ink); background: #f6e7c2; box-shadow: 0 1px 2px #4a321c77;
 }
 [data-active-layer="antique"] .map-symbol {
-  display: block; font: bold 15px/1 Georgia, serif;
+  display: block; font: bold 12px/1 Georgia, serif;
 }
 [data-active-layer="antique"] .pin.is-selected::after {
   inset: -5px; border: 2px solid var(--marker-ink); border-radius: 50%;
@@ -212,10 +212,11 @@ main {
 [data-active-layer="antique"] .offline-pin .map-symbol {
   display: inline; fill: var(--marker-ink); font-size: 10px;
 }
+.catalog-cluster-icon { display: grid; place-items: center; }
 .catalog-cluster {
-  display: grid; place-items: center; width: 36px; height: 36px;
-  border: 3px double #3d6481; border-radius: 50%; background: #152b3d; color: #e1f0f9;
-  font: 700 11px var(--mono); box-shadow: 0 2px 6px #0005;
+  display: grid; place-items: center; box-sizing: border-box; width: 28px; height: 28px;
+  border: 1px solid #3d6481; border-radius: 50%; background: #152b3d; color: #e1f0f9;
+  font: 700 10px var(--mono); box-shadow: 0 1px 3px #0005;
 }
 [data-active-layer="antique"] .catalog-cluster {
   border-color: #5a3d27; background: #f5e3b9; color: #493220;
@@ -331,6 +332,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     <div class="map-status">
       <span class="map-note" id="mapNote" aria-live="polite">18th-century chart styling · Modern OpenStreetMap geography.</span>
       <output id="site-coordinates" aria-label="Approximate selected site coordinates"></output>
+      <span class="map-note" id="cluster-note" hidden>Numbers count nearby sites. Tap to zoom in.</span>
       <span class="trail-note" id="trail-note" role="status"></span>
     </div>
   </section>
@@ -1519,6 +1521,7 @@ function hideCatalogMap() {
   catalogMapRequest?.abort();
   catalogMapRequest = null;
   catalogMap?.clearLayers();
+  $('cluster-note').hidden = true;
 }
 
 async function refreshCatalogMap() {
@@ -1539,11 +1542,12 @@ async function refreshCatalogMap() {
   const size = map.getSize();
   try {
     const result = await catalogFetch({bbox, zoom: map.getZoom(),
-      columns: Math.floor(size.x / 48), rows: Math.floor(size.y / 48)}, controller.signal);
+      columns: Math.floor(size.x / 64), rows: Math.floor(size.y / 64)}, controller.signal);
     if (catalogMapRequest !== controller) return;
     catalogMap.clearLayers();
+    $('cluster-note').hidden = !result.clusters.length;
     for (const cluster of result.clusters) {
-      const icon = L.divIcon({className: '', iconSize: [36, 36],
+      const icon = L.divIcon({className: 'catalog-cluster-icon', iconSize: [36, 36],
         html: `<span class="catalog-cluster">${clusterCount.format(cluster.count)}</span>`});
       const coordinates = [cluster.lat, wrap(cluster.lng)];
       L.marker(coordinates, {icon, title: `${cluster.count} historic sites`}).addTo(catalogMap)
