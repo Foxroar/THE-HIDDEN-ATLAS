@@ -116,7 +116,10 @@ function mapResults(params) {
   const single = db.prepare(`SELECT ${FIELDS} FROM sites s WHERE rowid=?`);
   return {
     sites: grouped.filter(row => params.has('individual') || row.count === 1).map(row => single.get(row.rowid)),
-    clusters: params.has('individual') ? [] : grouped.filter(row => row.count > 1).map(({lat, lng, count}) => ({lat, lng: lng > 180 ? lng - 360 : lng, count}))
+    clusters: params.has('individual') ? [] : grouped.filter(row => row.count > 1).map(({rowid, lat, lng, count}) => {
+      const site = single.get(rowid);
+      return {lat, lng: lng > 180 ? lng - 360 : lng, count, siteLat: site.lat, siteLng: site.lng};
+    })
   };
 }
 

@@ -73,16 +73,27 @@ main {
 .layer:disabled { opacity: .55; cursor: default; }
 .trail-note { color: #aeead8; flex-basis: 100%; }
 .map-frame { position: relative; }
-.site-density {
-  position: absolute; z-index: 500; inset: 10px auto auto 10px;
-  min-height: 40px; border: 1px solid var(--line); border-radius: 4px;
-  background: #142333; color: var(--paper); padding: 7px 11px;
-  font: 700 12px var(--mono); box-shadow: 0 1px 5px #0004;
+.catalog-overview-dot {
+  display: block; width: 5px; height: 5px; border-radius: 50%;
+  background: #a2cce5; box-shadow: 0 0 0 1px #102330;
 }
-[data-active-layer="antique"] .site-density {
-  color: #4c331f; background: #f2e1bb; border-color: #8f704b;
+[data-active-layer="antique"] .catalog-overview-dot {
+  background: #745033; box-shadow: 0 0 0 1px #faebc6;
 }
-.site-density[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; }
+[data-map-detail="overview"] .pin:not(.is-selected) {
+  box-sizing: border-box; width: 6px; height: 6px; margin: 9px;
+  border-width: 1px; border-radius: 50%; transform: none;
+}
+[data-map-detail="overview"] .pin:not(.is-selected) .map-symbol { display: none; }
+.catalog-region-icon { display: grid; place-items: center; }
+.catalog-region-count {
+  display: grid; place-items: center; width: 28px; height: 28px;
+  border-radius: 50%; border: 1px solid #6386a3; background: #142333;
+  color: #e1f0f9; font: 700 10px var(--mono);
+}
+[data-active-layer="antique"] .catalog-region-count {
+  border-color: #8f704b; background: #f2e1bb; color: #4c331f;
+}
 #map { height: clamp(380px, 63vh, 740px); background: #182738; }
 .map-grid {
   position: absolute; inset: 0; z-index: 450; pointer-events: none; opacity: .28;
@@ -325,7 +336,6 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
       </div>
     </div>
     <div class="map-frame">
-      <button class="site-density" id="site-density" type="button" aria-pressed="false" hidden>Show more sites</button>
       <div id="map" aria-label="Interactive map of historical American locations"></div>
       <div class="map-grid" aria-hidden="true"></div>
       <div class="chart-ornaments" aria-hidden="true">
@@ -1469,11 +1479,9 @@ const catalogSymbols = new Map([
   ['building', '⌂'], ['structure', '◇'], ['district', '▦'], ['object', '✧'], ['surveyed property', '✥']
 ]);
 const areaExplorer = $('area-explorer');
-const siteDensity = $('site-density');
-siteDensity.addEventListener('click', () => {
-  siteDensity.setAttribute('aria-pressed', String(siteDensity.getAttribute('aria-pressed') !== 'true'));
-  refreshCatalogMap();
-});
+const catalogCount = new Intl.NumberFormat('en', {notation: 'compact'});
+const regionalZoom = 6;
+const siteZoom = 10;
 let areaBounds;
 let areaPage = 0;
 let areaRequest;
@@ -1610,9 +1618,11 @@ function hideCatalogMap() {
 async function refreshCatalogMap() {
   const available = catalogMap && catalogMeta && !notebook && !$('search').value.trim()
     && (!category || category === 'all' || category === 'register');
-  siteDensity.hidden = !available;
-  const expanded = siteDensity.getAttribute('aria-pressed') === 'true';
-  if (!available || (!expanded && map.getZoom() < 8)) {
+  const zoom = hasLeaflet ? map.getZoom() : 0;
+  const detail = zoom < regionalZoom ? 'overview' : zoom < siteZoom ? 'regional' : 'sites';
+  if (mapShell.dataset.mapDetail !== detail) hideCatalogMap();
+  mapShell.dataset.mapDetail = detail;
+  if (!available) {
     hideCatalogMap();
     return;
   }
@@ -1622,12 +1632,32 @@ async function refreshCatalogMap() {
   const center = map.getCenter().lng;
   const wrap = longitude => longitude + 360 * Math.round((center - longitude) / 360);
   const size = map.getSize();
-  const spacing = expanded ? 60 : 100;
+  const spacing = detail === 'regional' ? 84 : 56;
+  const params = {bbox: currentMapBounds(), zoom,
+    columns: Math.floor(size.x / spacing), rows: Math.floor(size.y / spacing)};
+  if (detail === 'sites') params.individual = 1;
   try {
-    const result = await catalogFetch({bbox: currentMapBounds(), individual: 1,
-      columns: Math.floor(size.x / spacing), rows: Math.floor(size.y / spacing)}, controller.signal);
+    const result = await catalogFetch(params, controller.signal);
     if (catalogMapRequest !== controller) return;
     catalogMap.clearLayers();
+    const dot = L.divIcon({className: '', iconSize: [5, 5],
+      html: '<span class="catalog-overview-dot" aria-hidden="true"></span>'});
+    if (detail === 'overview') {
+      for (const point of [...result.clusters, ...result.sites]) {
+        L.marker([point.lat, wrap(point.lng)], {icon: dot, interactive: false, keyboard: false}).addTo(catalogMap);
+      }
+      return;
+    }
+    for (const cluster of result.clusters) {
+      const icon = L.divIcon({className: 'catalog-region-icon', iconSize: [36, 36],
+        html: `<span class="catalog-region-count">${catalogCount.format(cluster.count)}</span>`});
+      const nearby = [cluster.lat, wrap(cluster.lng)];
+      L.marker(nearby, {icon, title: `Explore ${cluster.count.toLocaleString()} sites`}).addTo(catalogMap)
+        .on('click', () => {
+          map.setView([cluster.siteLat, wrap(cluster.siteLng)], siteZoom,
+            {animate: !matchMedia('(prefers-reduced-motion: reduce)').matches});
+        });
+    }
     for (const site of result.sites) {
       if (markers.has(site.id) || current?.id === site.id) continue;
       const icon = L.divIcon({className: '', iconSize: [24, 24],
