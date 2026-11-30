@@ -31,7 +31,7 @@ function hydrate(sites) {
   const marks = sites.map(() => '?').join(',');
   for (const row of db.prepare(`SELECT * FROM sources WHERE site_id IN (${marks}) ORDER BY id`).all(...byId.keys())) {
     const site = byId.get(row.site_id);
-    site.sources.push([LABELS[row.source], row.url]);
+    site.sources.push([metadata().sources?.[row.source]?.label || LABELS[row.source] || row.source, row.url]);
     if (row.date) site.events.push({date: row.date, type: row.date_type});
   }
   return [...byId.values()];
@@ -100,6 +100,9 @@ function mapResults(params) {
   const groupX = `CAST(((${longitude}) - ?) / ? AS INTEGER)`;
   const groupY = 'CAST((s.lat - ?) / ? AS INTEGER)';
   const groupArgs = [start, start, stepX, south, stepY];
+  const areaOrder = params.get('sort') === 'type'
+    ? 's.kind COLLATE NOCASE, s.name COLLATE NOCASE, s.id'
+    : 's.name COLLATE NOCASE, s.id';
   if (params.has('group')) {
     const group = /^(\d{1,2}),(\d{1,2})$/.exec(params.get('group'));
     if (!group || Number(group[1]) > columns || Number(group[2]) > rows) return null;
@@ -110,7 +113,7 @@ function mapResults(params) {
     const limit = params.has('area') ? 12 : 500;
     const sites = db.prepare(`
       SELECT ${FIELDS} ${scoped} ${condition}
-      ORDER BY s.name COLLATE NOCASE, s.id LIMIT ? OFFSET ?
+      ORDER BY ${areaOrder} LIMIT ? OFFSET ?
     `).all(...inputs, limit, offset);
     const extent = params.has('area') || !total ? null : db.prepare(`
       SELECT min(s.lat) AS south,max(s.lat) AS north,min(${longitude}) AS west,max(${longitude}) AS east
@@ -121,7 +124,7 @@ function mapResults(params) {
   if (params.has('area')) {
     const offset = integer(params.get('offset'), 0, 0, 500000);
     const total = db.prepare(`SELECT count(*) AS n ${scoped}`).get(...args).n;
-    const sites = db.prepare(`SELECT ${FIELDS} ${scoped} ORDER BY s.name COLLATE NOCASE, s.id LIMIT 12 OFFSET ?`).all(...args, offset);
+    const sites = db.prepare(`SELECT ${FIELDS} ${scoped} ORDER BY ${areaOrder} LIMIT 12 OFFSET ?`).all(...args, offset);
     return {total, sites};
   }
   if (zoom >= 12 && !params.has('individual')) {

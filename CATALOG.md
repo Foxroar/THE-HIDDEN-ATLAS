@@ -22,3 +22,16 @@ A refresh uses current National Register and Massachusetts releases plus the pin
 - The Library of Congress architecture, engineering, and landscape surveys provide links to archival documentation. The published export is a subset. The importer uses original National Park Service coordinates when the Library's comparison coordinate is within 1 km and its match score is at least 80. It excludes experimental geocodes and links to the original archive items. [Library of Congress geocoding study](https://libraryofcongress.github.io/data-exploration/loc.gov%20JSON%20API/geocoding-hhh/geocoding_with_the_hhh_collection.html)
 - The bulk pipeline excludes archaeological site records, entries with restricted-location indicators, and names that indicate sensitive site types. It does not attempt to recover withheld coordinates. Source coordinates are approximate throughout.
 - The importer preserves stable source IDs and links. Cross-source records can share a pin when the normalized names and addresses agree, property types are compatible, and points are within 75 m. Nearby matches with weaker evidence stay separate and appear in the review report. The source ID lookup also resolves saved IDs for merged records.
+
+
+## State inventory rollout
+
+The federal baseline covers all 50 states and Washington, D.C. The `stateInventories` field at `/api/catalog?meta=1` separately reports the import status and record count of each state's supplemental inventory. A pending state still has federal coverage.
+
+The supplemental importer supports the Massachusetts property inventory and official historical-marker datasets. Marker pins represent the sign location and may be away from the place mentioned in the inscription. Use [the National Park Service's directory of State Historic Preservation Offices](https://www.nps.gov/subjects/nationalregister/state-historic-preservation-offices.htm) to identify additional state and local inventories. Add a source only after verifying public access, jurisdiction, location fields, and a stable record identifier. The importer checks source counts and excludes sensitive and missing-marker records before publishing a new snapshot.
+
+- [Massachusetts Historical Commission Historic Inventory](https://www.mass.gov/info-details/massgis-data-mhc-historic-inventory)
+- [Texas Historical Commission official marker portal](https://xapps.thc.texas.gov/HistoricalMarkers)
+- [Pennsylvania Historical and Museum Commission marker search](https://share.phmc.pa.gov/markers/)
+
+Virginia is pending. Its public highway marker service did not return a complete export during verification. [Virginia highway markers](https://www.dhr.virginia.gov/programs/highway-markers/)
