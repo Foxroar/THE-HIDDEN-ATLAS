@@ -96,6 +96,28 @@ function mapResults(params) {
   const stepX = Math.max(width / columns, .00005);
   const stepY = Math.max((north - south) / rows, .00005);
   const scoped = `FROM sites s JOIN (${candidates}) r ON s.rowid=r.rowid`;
+  const longitude = 'CASE WHEN s.lng < ? THEN s.lng + 360 ELSE s.lng END';
+  const groupX = `CAST(((${longitude}) - ?) / ? AS INTEGER)`;
+  const groupY = 'CAST((s.lat - ?) / ? AS INTEGER)';
+  const groupArgs = [start, start, stepX, south, stepY];
+  if (params.has('group')) {
+    const group = /^(\d{1,2}),(\d{1,2})$/.exec(params.get('group'));
+    if (!group || Number(group[1]) > columns || Number(group[2]) > rows) return null;
+    const condition = `WHERE ${groupX} = ? AND ${groupY} = ?`;
+    const inputs = [...args, start, start, stepX, Number(group[1]), south, stepY, Number(group[2])];
+    const {total} = db.prepare(`SELECT count(*) AS total ${scoped} ${condition}`).get(...inputs);
+    const offset = integer(params.get('offset'), 0, 0, 500000);
+    const limit = params.has('area') ? 12 : 500;
+    const sites = db.prepare(`
+      SELECT ${FIELDS} ${scoped} ${condition}
+      ORDER BY s.name COLLATE NOCASE, s.id LIMIT ? OFFSET ?
+    `).all(...inputs, limit, offset);
+    const extent = params.has('area') || !total ? null : db.prepare(`
+      SELECT min(s.lat) AS south,max(s.lat) AS north,min(${longitude}) AS west,max(${longitude}) AS east
+      ${scoped} ${condition}
+    `).get(start, start, ...inputs);
+    return {total, sites, extent};
+  }
   if (params.has('area')) {
     const offset = integer(params.get('offset'), 0, 0, 500000);
     const total = db.prepare(`SELECT count(*) AS n ${scoped}`).get(...args).n;
@@ -108,18 +130,16 @@ function mapResults(params) {
   }
   const grouped = db.prepare(`
     SELECT min(s.rowid) AS rowid, count(*) AS count, avg(s.lat) AS lat,
-      avg(CASE WHEN s.lng < ? THEN s.lng + 360 ELSE s.lng END) AS lng
+      avg(${longitude}) AS lng, ${groupX} AS cellX, ${groupY} AS cellY
     ${scoped}
-    GROUP BY CAST((CASE WHEN s.lng < ? THEN s.lng + 360 ELSE s.lng END - ?) / ? AS INTEGER),
-             CAST((s.lat - ?) / ? AS INTEGER)
-  `).all(start, ...args, start, start, stepX, south, stepY);
+    GROUP BY cellX, cellY
+  `).all(start, ...groupArgs, ...args);
   const single = db.prepare(`SELECT ${FIELDS} FROM sites s WHERE rowid=?`);
   return {
     sites: grouped.filter(row => params.has('individual') || row.count === 1).map(row => single.get(row.rowid)),
-    clusters: params.has('individual') ? [] : grouped.filter(row => row.count > 1).map(({rowid, lat, lng, count}) => {
-      const site = single.get(rowid);
-      return {lat, lng: lng > 180 ? lng - 360 : lng, count, siteLat: site.lat, siteLng: site.lng};
-    })
+    clusters: params.has('individual') ? [] : grouped.filter(row => row.count > 1)
+      .map(({lat, lng, count, cellX, cellY}) => ({lat, lng: lng > 180 ? lng - 360 : lng, count,
+        group: `${cellX},${cellY}`}))
   };
 }
 
