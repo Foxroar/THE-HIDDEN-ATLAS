@@ -236,7 +236,7 @@ main {
 .area-explorer { border-top: 1px solid var(--line); padding: 0 12px; }
 .area-explorer summary { cursor: pointer; padding: 12px 0; color: var(--accent); font-weight: 700; }
 .area-explorer .list { margin-bottom: 10px; }
-#area-sort { padding: 6px; margin: 0 0 8px 6px; color: var(--paper); background: #142333;
+#area-sort, #discovery-filter { padding: 6px; margin: 0 0 8px 6px; color: var(--paper); background: #142333;
   border: 1px solid var(--line); border-radius: 4px; }
 .area-explorer .collection-actions { margin-bottom: 12px; }
 .offline-map { display: block; width: 100%; height: 100%; }
@@ -385,6 +385,16 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
       <input type="search" id="search" placeholder="Search sites, cities, or subjects…" aria-label="Search collection">
     </div>
     <p class="meta" id="catalog-note" role="status" hidden></p>
+    <div class="collection-actions">
+      <label for="discovery-filter">Discovery</label>
+      <select id="discovery-filter">
+        <option value="">All stories</option>
+        <option value="vanished">Vanished buildings</option>
+        <option value="engineering">Unusual engineering</option>
+        <option value="moved">Moved or rebuilt</option>
+        <option value="fire">Destroyed by a fire</option>
+      </select>
+    </div>
     <div id="collection-results" hidden>
       <div class="meta" id="total" aria-live="polite"></div>
       <div class="list" id="list"></div>
@@ -1343,6 +1353,37 @@ const registerRows = [
   ["90000620","Jackson Lake Ranger Station","Moose, Wyoming",43.87149,-110.57139,"1990-04"],
   ["76001951","Johnson County Courthouse","Buffalo, Wyoming",44.34782,-106.69946,"1976-11"]
 ];
+const discoveryTags = new Map([
+  ['ny-crystal-palace', ['vanished', 'fire']],
+  ['palace-of-fine-arts', ['moved']],
+  ['cape-hatteras-lighthouse', ['moved', 'engineering']],
+  ['fortj', ['engineering']]
+]);
+data.push({
+  id: 'ny-crystal-palace', name: 'New York Crystal Palace (former site)', place: 'New York, New York',
+  year: '1853–1858', cat: 'exposition', lat: 40.7536, lng: -73.9832, styles: ['Glass and iron exhibition hall'],
+  summary: 'The Crystal Palace opened in 1853 at Reservoir Square, now Bryant Park. A fire destroyed the building on October 5, 1858. The pin marks the approximate former site.',
+  timeline: ['1853: Exhibition of the Industry of All Nations opened', 'October 5, 1858: Fire destroyed the building'],
+  people: [], inventions: [], questions: ['What does the contemporary lithograph show about the fire?'],
+  sources: [['Museum of the City of New York: Crystal Palace', 'https://mappingnyc.mcny.org/o/mcny/post/e1cec764-c72e-44f6-9ea0-b3de03e30728'],
+    ['Library of Congress: Burning of the New York Crystal Palace', 'https://loc.gov/pictures/resource/pga.06254/']]
+}, {
+  id: 'palace-of-fine-arts', name: 'Palace of Fine Arts', place: 'San Francisco, California',
+  year: '1915 onward', cat: 'exposition', lat: 37.8029, lng: -122.4484, styles: ['Exposition architecture'],
+  summary: 'Bernard Maybeck designed the original Palace for the 1915 exposition. The current complex reflects reconstruction in the 1960s and 1970s.',
+  timeline: ['1915: Original Palace completed', '1964–1967 and 1973–1974: Reconstruction'],
+  people: ['Bernard Maybeck'], inventions: [], questions: ['Which parts of Maybeck’s original design were reproduced?'],
+  sources: [['San Francisco Recreation and Parks: preservation plan', 'https://sfrecpark.org/DocumentCenter/View/16356/SFMAP_Publish#page=15']]
+}, {
+  id: 'cape-hatteras-lighthouse', name: 'Cape Hatteras Lighthouse', place: 'Buxton, North Carolina',
+  year: '1870 onward', cat: 'civic', lat: 35.2505, lng: -75.5281, styles: ['Masonry lighthouse'],
+  summary: 'The National Park Service moved the lighthouse 2,900 feet inland in 1999 to protect it from coastal erosion. Hydraulic jacks pushed the tower along a track. The pin marks its current location.',
+  timeline: ['1870: Lighthouse completed', '1999: Lighthouse and associated structures relocated'],
+  people: [], inventions: [], questions: ['How did the relocation team keep the masonry tower stable during the move?'],
+  sources: [['National Park Service: moving the lighthouse', 'https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm']]
+});
+const fortJefferson = data.find(site => site.id === 'fortj');
+fortJefferson.sources = [['National Park Service: Fort Jefferson construction', 'https://www.nps.gov/cane/learn/historyculture/from-kentucky-to-the-keys.htm']];
 const registerUrl = 'https://www.nps.gov/orgs/1094/nrhp_spatialdata.htm';
 const registerSites = registerRows.map(([reference, name, place, lat, lng, listed]) => ({
   id: `nrhp-${reference}`,
@@ -1579,21 +1620,21 @@ function setCatalogNote(message) {
   note.hidden = !message;
 }
 
-function loadCatalogResults(query, start, limit) {
-  const key = JSON.stringify([query, start, limit]);
+function loadCatalogResults(query, start, limit, topic) {
+  const key = JSON.stringify([query, start, limit, topic]);
   if (catalogSearch?.key === key) return catalogSearch;
   catalogSearch?.controller.abort();
   clearTimeout(catalogSearch?.timer);
   const controller = new AbortController();
   const request = {key, controller, loading: true};
   catalogSearch = request;
-  request.timer = setTimeout(() => catalogFetch({q: query, offset: start, limit}, controller.signal).then(payload => {
+  request.timer = setTimeout(() => catalogFetch({q: query, offset: start, limit, topic}, controller.signal).then(payload => {
     if (catalogSearch !== request) return;
     request.sites = payload.sites.map(rememberCatalogSite);
     request.total = payload.total;
     request.loading = false;
     render();
-    if (query && !current && !notebook && displayedSites.length <= 20) frameResults();
+    if ((topic || query && displayedSites.length <= 20) && !current && !notebook) frameResults();
   }).catch(error => {
     if (catalogSearch !== request || error.name === 'AbortError') return;
     request.loading = false;
@@ -1679,7 +1720,7 @@ function hideCatalogMap() {
 }
 
 async function refreshCatalogMap() {
-  const available = catalogMap && catalogMeta && !notebook && !$('search').value.trim()
+  const available = catalogMap && catalogMeta && !notebook && !$('discovery-filter').value && !$('search').value.trim()
     && (!category || category === 'all' || category === 'register');
   if (selectedGroup && available) return;
   if (selectedGroup) {
@@ -1789,6 +1830,7 @@ subjectButtons.forEach(button => {
   if (count) count.textContent = sites.filter(site => site.cat === subject).length;
   button.addEventListener('click', () => {
     category = category === subject ? null : subject;
+    $('discovery-filter').value = '';
     notebook = false;
     current = null;
     catalogSelection?.abort();
@@ -1889,12 +1931,15 @@ function render() {
   }
   const query = $('search').value.trim().toLowerCase();
   const words = query.split(/\s+/).filter(Boolean);
-  const useCatalog = catalogMeta && !notebook
-    && (category === 'all' || category === 'register' || (!category && query));
+  const topic = $('discovery-filter').value;
+  const useCatalog = catalogMeta && !notebook && (!topic || topic === 'vanished')
+    && (category === 'all' || category === 'register' || (!category && (query || topic)));
   const pool = notebook ? [...new Map([...saved].map(id => [sitesById.get(id)?.id, sitesById.get(id)])).values()].filter(Boolean)
     : useCatalog ? data : query || category ? sites : data;
   const matches = site => {
     if (category && category !== 'all' && site.cat !== category) return false;
+    if (topic && !discoveryTags.get(site.id)?.includes(topic)
+        && !(topic === 'vanished' && site.kind === 'building' && site.status === 'Demolished')) return false;
     const text = [site.name, site.place, site.year, site.summary, ...site.styles, ...site.inventions, ...(site.aliases || [])]
       .join(' ').toLowerCase();
     return words.every(word => text.includes(word));
@@ -1910,7 +1955,7 @@ function render() {
   if (useCatalog) {
     const curatedCount = found.length;
     const available = pageSize - Math.max(0, curatedCount - start);
-    const result = loadCatalogResults(query, Math.max(0, start - curatedCount), available);
+    const result = loadCatalogResults(query, Math.max(0, start - curatedCount), available, topic);
     pending = result.loading;
     setCatalogNote(pending ? 'Searching the nationwide catalog…' : result.failed ? 'Nationwide search unavailable. Showing local results.' : '');
     if (!pending && !result.failed) total += result.total;
@@ -1934,7 +1979,7 @@ function render() {
   }
   if (catalogMeta) document.querySelector('[data-category="register"] .focus-count').textContent = catalogMeta.sites.toLocaleString();
 
-  $('collection-results').hidden = !category && searchPanel.hidden && !notebook;
+  $('collection-results').hidden = !topic && !category && searchPanel.hidden && !notebook;
   $('total').textContent = pending ? '' : pageCount > 1
     ? `${start + 1}–${start + displayedSites.length} of ${total.toLocaleString()} sites`
     : `${total} ${notebook ? 'saved ' : ''}${total === 1 ? 'site' : 'sites'}`;
@@ -1966,7 +2011,7 @@ function render() {
   ).join('') || (pending ? '' : '<p class="meta">No matching locations.</p>');
 
   if (hasLeaflet) {
-    const mappedResults = catalogMeta && !query && !notebook && (category === 'all' || category === 'register')
+    const mappedResults = catalogMeta && !topic && !query && !notebook && (category === 'all' || category === 'register')
       ? displayedSites.filter(site => site.cat !== 'register') : displayedSites;
     const visibleSites = new Map(mappedResults.map(site => [site.id, site]));
     if (current) visibleSites.set(current.id, current);
@@ -1985,7 +2030,17 @@ function render() {
     renderOfflinePins(displayedSites.filter(site => site.lat >= 24 && site.lat <= 50 && site.lng >= -125 && site.lng <= -66));
   }
   if(!current)return;let d=current;let tabs=['overview','archive','investigate','connections'];if(d.cat!=='register' && (d.size != null || !d.sources?.length))tabs.push('engineering');let body=tab==='overview'?`<p>${esc(d.summary)}</p>${sourceLinks(d.sources)}<h3>Historical timeline</h3><ul>${d.timeline.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>People</h3><ul>${(d.people.length?d.people:['People and contributors to be researched']).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>Exhibits & inventions</h3><ul>${d.inventions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:tab==='archive'?archive(d):tab==='investigate'?`<h3>Research questions</h3>${d.questions.map(x=>`<div class="evidence">${esc(x)}</div>`).join('')}<h3>Evidence standard</h3><p>Record documented claims separately from unverified interpretations. Each claim should carry a source, date, confidence level and revision history.</p><div class="notice">No site-specific historical mystery or construction anomaly is asserted by these starter questions.</div>`:tab==='connections'?connections(d):engineering(d);$('dossier').innerHTML=`<div class="eyebrow">${esc(d.cat)} / ${esc(d.year)}</div><h2>${esc(d.name)}</h2><div class="meta">${esc(d.place)} · ${esc(d.styles.join(' · '))}</div><div class="collection-actions">${mapDossier && hasLeaflet ? '<button class="btn" type="button" id="aerial-view">View from above</button>' : ''}<button class="btn" id="bookmark">${[...saved].some(id=>sitesById.get(id)?.id===d.id)?'★ Saved':'☆ Save to notebook'}</button></div><div class="tabs">${tabs.map(t=>`<button class="tab ${tab===t?'active':''}" data-tab="${t}">${({overview:'Story',archive:'Photos & plans',investigate:'Investigate',connections:'Connections',engineering:'Build estimate'})[t]}</button>`).join('')}</div><div class="detail">${body}</div>`;if(tab==='engineering'){['area','hours','workers','shift','days','material'].forEach(id=>$(id).addEventListener('input',estimate));estimate()}}
-$('list').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)select(b.dataset.id)});$('dossier').addEventListener('click',e=>{let t=e.target.closest('[data-tab]'),j=e.target.closest('[data-jump]');if(t){tab=t.dataset.tab;render()}if(j)select(j.dataset.jump, {fromMap: mapDossier});if(e.target.closest('#aerial-view'))changeLayer('satellite');if(e.target.closest('#bookmark')){const aliases=[...saved].filter(id=>sitesById.get(id)?.id===current.id);if(aliases.length)aliases.forEach(id=>saved.delete(id));else saved.add(current.id);persistNotebook();render()}});$('search').addEventListener('input', () => {
+$('list').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)select(b.dataset.id)});$('dossier').addEventListener('click',e=>{let t=e.target.closest('[data-tab]'),j=e.target.closest('[data-jump]');if(t){tab=t.dataset.tab;render()}if(j)select(j.dataset.jump, {fromMap: mapDossier});if(e.target.closest('#aerial-view'))changeLayer('satellite');if(e.target.closest('#bookmark')){const aliases=[...saved].filter(id=>sitesById.get(id)?.id===current.id);if(aliases.length)aliases.forEach(id=>saved.delete(id));else saved.add(current.id);persistNotebook();render()}});$('discovery-filter').addEventListener('change', () => {
+  category = null;
+  notebook = false;
+  current = null;
+  resultPage = 0;
+  $('list').scrollTop = 0;
+  render();
+  refreshCatalogMap();
+  if ($('discovery-filter').value && !catalogSearch?.loading) frameResults();
+});
+$('search').addEventListener('input', () => {
   resultPage = 0;
   current = null;
   $('list').scrollTop = 0;

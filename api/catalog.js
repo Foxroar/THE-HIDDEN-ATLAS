@@ -57,16 +57,24 @@ function search(params) {
   const tokens = query.slice(0, 160).match(/[\p{L}\p{N}]+/gu) || [];
   const terms = tokens.slice(0, 12).map(token => `"${token}"*`).join(' AND ');
   if (query.trim() && !terms) return {total: 0, sites: []};
+  const vanished = params.get('topic') === 'vanished';
+  const demolished = "s.kind = 'building' AND s.status = 'Demolished'";
+  if (vanished && !terms) {
+    const total = db.prepare(`SELECT count(*) AS n FROM sites s WHERE ${demolished}`).get().n;
+    const rows = db.prepare(`SELECT ${FIELDS} FROM sites s WHERE ${demolished} ORDER BY s.rowid LIMIT ? OFFSET ?`).all(limit, offset);
+    return {total, sites: hydrate(rows)};
+  }
   if (!terms) {
     return {
       total: metadata().sites,
       sites: hydrate(db.prepare(`SELECT ${FIELDS} FROM sites s ORDER BY s.rowid LIMIT ? OFFSET ?`).all(limit, offset))
     };
   }
-  const total = db.prepare('SELECT count(*) AS n FROM search WHERE search MATCH ?').get(terms).n;
+  const scope = `FROM search JOIN sites s ON s.rowid=search.rowid WHERE search MATCH ?${vanished ? ' AND ' + demolished : ''}`;
+  const total = db.prepare(`SELECT count(*) AS n ${scope}`).get(terms).n;
   const rows = db.prepare(`
-    SELECT ${FIELDS} FROM search JOIN sites s ON s.rowid=search.rowid
-    WHERE search MATCH ? ORDER BY bm25(search,8,1),s.id LIMIT ? OFFSET ?
+    SELECT ${FIELDS} ${scope}
+    ORDER BY bm25(search,8,1),s.id LIMIT ? OFFSET ?
   `).all(terms, limit, offset);
   return {total, sites: hydrate(rows)};
 }

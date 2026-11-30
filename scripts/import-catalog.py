@@ -43,6 +43,24 @@ STATE_INVENTORIES = {
                endpoint='https://mapservices.pasda.psu.edu/server/rest/services/pasda/PHMC/MapServer/0',
                key='OBJECTID', fields='Name,County,Location,Missing_,Categories',
                portal='https://share.phmc.pa.gov/markers/'),
+    'WI': dict(source='wi-markers', label='Wisconsin Historical Society',
+               endpoint='https://services7.arcgis.com/mKXQynwUY5ekEuTX/ArcGIS/rest/services/Historic_Markers_from_GDB_Hosted_2/FeatureServer/0',
+               key='OBJECTID', fields='MarkerNumb,MarkerTitl,MarkerLoca,County,Condition,Theme',
+               name='MarkerTitl', ref='MarkerNumb', address='MarkerLoca', subject='Theme', condition='Condition',
+               portal='https://wisconsinhistory.org/connect-with-local-history-outreach/wisconsin-state-historical-markers/'),
+    'DE': dict(source='de-markers', label='Delaware Public Archives',
+               endpoint='https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_HistoricMarkers/FeatureServer/0',
+               key='OBJECTID', fields='MARKER_NUMBER,MARKER_NAME,STREET_ADDRESS,CITY,HISTORICAL_CATEGORY,CONDITION',
+               name='MARKER_NAME', ref='MARKER_NUMBER', address='STREET_ADDRESS', locality='CITY',
+               subject='HISTORICAL_CATEGORY', condition='CONDITION',
+               portal='https://archives.delaware.gov/delaware-historical-markers/'),
+    'NC': dict(source='nc-markers', label='North Carolina Department of Natural and Cultural Resources',
+               endpoint='https://gis2.ncdcr.gov/dncrgis/rest/services/NCHHM_Public/NC_Highway_Historical_Markers/MapServer/0',
+               key='HPOPUB.DBO.NCMarkers.OBJECTID',
+               fields='HPOPUB.DBO.NCMarkers.UniqueKey,HPOPUB.DBO.NCMarkers.MarkerTitle,HPOPUB.DBO.NCHHM_Markers.Location',
+               name='HPOPUB.DBO.NCMarkers.MarkerTitle', ref='HPOPUB.DBO.NCMarkers.UniqueKey',
+               address='HPOPUB.DBO.NCHHM_Markers.Location',
+               portal='https://www.dncr.nc.gov/explore/arts-history/history/division-historical-resources/nc-highway-historical-marker-program'),
 }
 SOURCE_LABELS.update({config['source']: config['label'] for config in STATE_INVENTORIES.values()})
 STATE_CODES = dict(line.split('=', 1) for line in (
@@ -128,23 +146,27 @@ def state_marker_features(config):
 
 
 def state_marker_rows(state, config, rows):
-    bounds = {'TX': (25.5, 37, -107, -93), 'PA': (39.6, 42.6, -81, -74.5)}
+    bounds = {'TX': (25.5, 37, -107, -93), 'PA': (39.6, 42.6, -81, -74.5),
+              'WI': (42.4, 47.4, -93, -86.2), 'DE': (38.4, 39.9, -75.9, -74.9),
+              'NC': (33.7, 36.7, -84.5, -75.3)}
     south, north, west, east = bounds[state]
     for feature in rows:
         a, g = feature['attributes'], feature.get('geometry') or {}
         coords = point(g.get('y'), g.get('x'))
         if not coords or not (south <= coords[0] <= north and west <= coords[1] <= east):
             continue
-        name = text(a.get({'TX': 'NAME', 'PA': 'Name'}[state]))
-        locality = text(a.get('County'))
-        address = text(a.get('Location'))
-        subjects = text(a.get('Categories'))
+        name = text(a.get(config.get('name', 'NAME' if state == 'TX' else 'Name')))
+        locality = text(a.get(config.get('locality', 'County')))
+        address = text(a.get(config.get('address', 'Location')))
+        subjects = text(a.get(config.get('subject', 'Categories')))
         if not name or SENSITIVE.search(f'{name} {address} {subjects}'):
             continue
         if text(a.get('Missing_')).casefold() in {'yes', 'y', 'true'}:
             continue
+        if re.search(r'\b(missing|removed|not installed|not erected)\b', text(a.get(config.get('condition'))), re.I):
+            continue
         url = config['portal']
-        ref = text(a.get('AtlasNum') if state == 'TX' else a.get(config['key']))
+        ref = text(a.get(config.get('ref', 'AtlasNum' if state == 'TX' else config['key'])))
         if state == 'PA':
             ref = hashlib.sha256(key(f'{name} {locality} {address}').encode()).hexdigest()[:20]
         elif state == 'TX' and ref.isdigit():

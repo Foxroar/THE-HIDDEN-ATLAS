@@ -33,5 +33,13 @@ The supplemental importer supports the Massachusetts property inventory and offi
 - [Massachusetts Historical Commission Historic Inventory](https://www.mass.gov/info-details/massgis-data-mhc-historic-inventory)
 - [Texas Historical Commission official marker portal](https://xapps.thc.texas.gov/HistoricalMarkers)
 - [Pennsylvania Historical and Museum Commission marker search](https://share.phmc.pa.gov/markers/)
+- [Delaware Public Archives historical markers](https://archives.delaware.gov/delaware-historical-markers/)
+- [North Carolina Highway Historical Marker Program](https://www.dncr.nc.gov/explore/arts-history/history/division-historical-resources/nc-highway-historical-marker-program)
+- [Wisconsin Historical Society state historical markers](https://wisconsinhistory.org/connect-with-local-history-outreach/wisconsin-state-historical-markers/)
 
 Virginia is pending. Its public highway marker service did not return a complete export during verification. [Virginia highway markers](https://www.dhr.virginia.gov/programs/highway-markers/)
+
+
+## Discovery filters
+
+Vanished buildings includes building records with a documented demolition status and curated former sites. Unusual engineering, Moved or rebuilt, and Destroyed by a fire use reviewed entries with linked evidence. Untagged records remain available in ordinary catalog search. Marker inscriptions and search keywords are not evidence of a destruction event.
