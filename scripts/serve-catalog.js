@@ -13,6 +13,10 @@ createServer((req, res) => {
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     return createReadStream(path.join(root, 'index.html')).pipe(res);
   }
+  if (pathname === '/assets/crystal-palace.jpg') {
+    res.setHeader('Content-Type', 'image/jpeg');
+    return createReadStream(path.join(root, 'assets', 'crystal-palace.jpg')).pipe(res);
+  }
   res.statusCode = 404;
   res.end('Not found');
 }).listen(port, '127.0.0.1', () => console.log(`Hidden Atlas listening at http://127.0.0.1:${port}`));
