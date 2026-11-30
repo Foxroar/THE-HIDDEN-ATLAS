@@ -73,6 +73,12 @@ main {
 .layer:disabled { opacity: .55; cursor: default; }
 .trail-note { color: #aeead8; flex-basis: 100%; }
 .map-frame { position: relative; }
+.map-navigation { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+#return-to-chart { margin-inline-start: auto; }
+#world-subjects[hidden], #us-subjects[hidden] { display: none; }
+[data-category="pyramid"] { --category-color: #f3b46a; --marker-ink: #7a4628; }
+[data-category="ancient"] { --category-color: #93dcc4; --marker-ink: #2d594a; }
+[data-category="report"] { --category-color: #cba9fb; --marker-ink: #593e76; }
 .catalog-overview-dot {
   display: block; width: 5px; height: 5px; border-radius: 50%;
   background: #a2cce5; box-shadow: 0 0 0 1px #102330;
@@ -80,11 +86,11 @@ main {
 [data-active-layer="antique"] .catalog-overview-dot {
   background: #745033; box-shadow: 0 0 0 1px #faebc6;
 }
-[data-map-detail="overview"] .pin:not(.is-selected) {
+[data-geography="us"][data-map-detail="overview"] .pin:not(.is-selected):not(.map-featured) {
   box-sizing: border-box; width: 6px; height: 6px; margin: 9px;
   border-width: 1px; border-radius: 50%; transform: none;
 }
-[data-map-detail="overview"] .pin:not(.is-selected) .map-symbol { display: none; }
+[data-geography="us"][data-map-detail="overview"] .pin:not(.is-selected):not(.map-featured) .map-symbol { display: none; }
 .catalog-region-icon { display: grid; place-items: center; }
 .catalog-region-count {
   display: grid; place-items: center; width: 28px; height: 28px;
@@ -193,7 +199,7 @@ main {
 .map-discover, .map-browse { min-height: 36px; display: inline-flex; align-items: center; }
 .map-discover { color: var(--gold); font-size: 12px; }
 .map-browse { margin-inline-start: auto; }
-.map-browse[hidden] { display: none; }
+.map-browse[hidden], .map-discover[hidden] { display: none; }
 .focus-grid {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px;
 }
@@ -264,6 +270,7 @@ main {
   border: 1px solid var(--line); border-radius: 4px; }
 .area-explorer .collection-actions { margin-bottom: 12px; }
 .offline-map { display: block; width: 100%; height: 100%; }
+[data-geography="world"] .offline-map, [data-geography="world"]:has(.offline-map) #map { display: none; }
 .offline-map .land { fill: #303e51; stroke: #849ab1; stroke-width: 2; }
 .offline-map .gridline { stroke: #6d879e; opacity: .32; }
 .offline-map .water { fill: #142131; }
@@ -349,7 +356,12 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
   <p id="notebook-status" role="status" hidden></p>
 </header>
 <main>
-  <section class="map-shell" aria-labelledby="map-heading" data-active-layer="antique">
+  <section class="map-shell" aria-labelledby="map-heading" data-active-layer="antique" data-geography="us">
+    <div class="map-navigation" role="group" aria-label="Map coverage">
+      <button class="btn" type="button" data-geography-button="us" aria-pressed="true">United States</button>
+      <button class="btn" type="button" data-geography-button="world" aria-pressed="false">World</button>
+      <button class="btn" type="button" id="return-to-chart" hidden>Back to chart</button>
+    </div>
     <div class="map-controls">
       <h2 id="map-heading">Map layers</h2>
       <div class="map-toolbar" role="group" aria-label="Map layers">
@@ -393,7 +405,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     </details>
   </section>
   <aside aria-labelledby="collection-heading">
-    <div class="discovery-panel">
+    <div class="discovery-panel" id="us-discovery">
       <h2 id="discovery-heading" tabindex="-1">Find a story</h2>
       <button type="button" class="featured-story" id="featured-story">
         <img src="/assets/crystal-palace.jpg" alt="" width="640" height="456">
@@ -408,13 +420,18 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
       </div>
     </div>
     <h2 class="eyebrow" id="collection-heading">American collection</h2>
-    <div class="focus-grid" role="group" aria-label="Collection subjects">
+    <div class="focus-grid" id="us-subjects" role="group" aria-label="Collection subjects">
       <button data-category="exposition" aria-pressed="false" aria-controls="collection-results"><span>Expositions &amp; fairs</span><span class="focus-count"></span></button>
       <button data-category="fort" aria-pressed="false" aria-controls="collection-results"><span>Star forts</span><span class="focus-count"></span></button>
       <button data-category="mound" aria-pressed="false" aria-controls="collection-results"><span>Mounds &amp; earthworks</span><span class="focus-count"></span></button>
       <button data-category="civic" aria-pressed="false" aria-controls="collection-results"><span>Civic &amp; rail</span><span class="focus-count"></span></button>
       <button data-category="estate" aria-pressed="false" aria-controls="collection-results"><span>Estates</span><span class="focus-count"></span></button>
       <button data-category="register" aria-pressed="false" aria-controls="collection-results"><span>Nationwide catalog</span><span class="focus-count"></span></button>
+    </div>
+    <div class="collection-actions" id="world-subjects" role="group" aria-label="World subjects" hidden>
+      <button class="btn" type="button" data-world-type="pyramid" aria-pressed="false">Pyramid forms</button>
+      <button class="btn" type="button" data-world-type="ancient" aria-pressed="false">Ancient sites</button>
+      <button class="btn" type="button" data-world-type="report" aria-pressed="false">Reported phenomena</button>
     </div>
     <div class="collection-actions">
       <button class="btn" id="browse-all" data-category="all" aria-pressed="false" aria-controls="collection-results">Browse all sites</button>
@@ -1413,6 +1430,63 @@ data.push({
 });
 const fortJefferson = data.find(site => site.id === 'fortj');
 fortJefferson.sources = [['National Park Service: Fort Jefferson construction', 'https://www.nps.gov/cane/learn/historyculture/from-kentucky-to-the-keys.htm']];
+// Public visitor locations or approximate centers; each record names its supporting source.
+const worldSites = [
+  ['giza', 'Giza Pyramid Complex', 'Giza, Egypt', 29.9787, 31.1335, 15, 'pyramid', 'Old Kingdom',
+    'The pyramids of Khufu, Khafre and Menkaure belong to the royal funerary landscape of ancient Memphis.', '86'],
+  ['saqqara', 'Step Pyramid of Djoser', 'Saqqara, Egypt', 29.8713, 31.2165, 16, 'pyramid', 'Third Dynasty',
+    'Djoser’s stepped monument is part of the Saqqara necropolis. Its profile illustrates an early stage of Egyptian pyramid building.', '86'],
+  ['dahshur-bent', 'Bent Pyramid', 'Dahshur, Egypt', 29.7904, 31.2093, 17, 'pyramid', 'Fourth Dynasty',
+    'The angle of the pyramid changes partway up. The surrounding Dahshur field preserves monuments from multiple periods.', '86'],
+  ['dahshur-red', 'Red Pyramid', 'Dahshur, Egypt', 29.8081, 31.2061, 17, 'pyramid', 'Fourth Dynasty',
+    'The Red Pyramid is part of the Dahshur pyramid field in the necropolis of ancient Memphis.', '86'],
+  ['karnak', 'Karnak Temple Complex', 'Luxor, Egypt', 25.7188, 32.6586, 15, 'ancient', 'Pharaonic Egypt',
+    'Karnak forms part of ancient Thebes. Its temples preserve successive phases of religious construction.', '87'],
+  ['abu-simbel', 'Abu Simbel Temples', 'Aswan Governorate, Egypt', 22.3372, 31.6258, 16, 'ancient', 'New Kingdom',
+    'The rock-cut temples of Ramses II and Nefertari were relocated during the international effort to save Nubian monuments from rising waters.', '88'],
+  ['meroe', 'Royal Pyramids of Meroë', 'Meroë, Sudan', 16.938, 33.749, 15, 'pyramid', 'Kushite period',
+    'The royal cemeteries preserve the steep-sided pyramid tombs of the Kingdom of Kush.', '1336'],
+  ['pumapunku', 'Pumapunku', 'Tiwanaku, Bolivia', -16.5614, -68.6796, 16, 'pyramid', 'Tiwanaku period',
+    'Pumapunku is a monumental platform at Tiwanaku. The archaeological complex preserves different building phases and precisely worked stone.', '567'],
+  ['akapana', 'Akapana Pyramid', 'Tiwanaku, Bolivia', -16.5555, -68.6737, 16, 'pyramid', 'Tiwanaku period',
+    'Akapana is the most prominent pyramid at Tiwanaku, a major pre-Hispanic center in the Andes.', '567'],
+  ['rapa-nui', 'Ahu Tongariki, Rapa Nui', 'Easter Island, Chile', -27.1258, -109.2768, 16, 'ancient', 'Pre-contact',
+    'The monumental platform and moai belong to the architectural and sculptural traditions of the Rapa Nui people.', '715'],
+  ['angkor-wat', 'Angkor Wat', 'Siem Reap, Cambodia', 13.4125, 103.8670, 15, 'ancient', '12th century',
+    'Angkor Wat is a temple in the archaeological landscape of the Khmer capitals.', '668'],
+  ['chola-thanjavur', 'Brihadisvara Temple', 'Thanjavur, India', 10.7828, 79.1318, 17, 'pyramid', '11th century',
+    'The Chola temple’s pyramidal vimana rises over the sanctum. Its form and function differ from those of a funerary pyramid.', '250'],
+  ['ellora', 'Ellora Caves', 'Maharashtra, India', 20.0268, 75.1792, 15, 'ancient', '6th–10th centuries',
+    'Buddhist, Hindu and Jain monuments were excavated into the basalt cliff. The complex includes the rock-cut Kailasa Temple.', '243'],
+  ['borobudur', 'Borobudur', 'Central Java, Indonesia', -7.6079, 110.2038, 16, 'pyramid', '8th–9th centuries',
+    'Borobudur’s square terraces form a pyramidal base below circular platforms and a central stupa.', '592'],
+  ['teotihuacan', 'Pyramids of Teotihuacan', 'State of Mexico, Mexico', 19.6925, -98.8439, 15, 'pyramid', '1st–7th centuries',
+    'The Pyramids of the Sun and Moon are major monuments of the planned city of Teotihuacan.', '414'],
+  ['chichen-itza', 'El Castillo at Chichén Itzá', 'Yucatán, Mexico', 20.6829, -88.5686, 16, 'pyramid', 'Pre-Hispanic',
+    'El Castillo is a stepped temple within the Maya city of Chichén Itzá.', '483'],
+  ['stonehenge', 'Stonehenge', 'Wiltshire, England', 51.1789, -1.8262, 16, 'ancient', 'Neolithic and Bronze Age',
+    'The stone circle is one part of a larger prehistoric ceremonial landscape with monuments from several phases.', '373'],
+  ['great-zimbabwe', 'Great Zimbabwe', 'Masvingo, Zimbabwe', -20.2675, 30.9331, 15, 'ancient', '11th–15th centuries',
+    'The dry-stone enclosures are part of a major historic center built by ancestors of the Shona people.', '364'],
+  ['nan-madol', 'Nan Madol', 'Pohnpei, Micronesia', 6.8443, 158.3300, 15, 'ancient', '12th–16th centuries',
+    'Stone architecture on artificial islets forms this ceremonial and political center off Pohnpei.', '1503'],
+  ['budj-bim', 'Budj Bim Cultural Landscape', 'Victoria, Australia', -38.06, 141.92, 12, 'ancient', 'Long Indigenous history',
+    'The Gunditjmara engineered channels, weirs and traps within a volcanic landscape. The pin indicates the broader cultural landscape.', '1577'],
+  ['alton-barnes', 'Alton Barnes crop-circle reports', 'Wiltshire, England', 51.355, -1.845, 12, 'report', '1990s',
+    'Wiltshire’s community history records the 1990 formation. Historic England catalogs a different nearby formation from the 1990s as man-made. This pin marks the village area. The formations were temporary.',
+    [['Wiltshire Council community history', 'https://apps.wiltshire.gov.uk/communityhistory/Community/Index/5'],
+      ['Historic England photographic record', 'https://historicengland.org.uk/education/schools-resources/educational-images/snowflake-crop-circle-near-alton-barnes-wiltshire-nmr-15761-25']]],
+  ['roswell-reports', 'Roswell incident reports', 'Roswell, New Mexico, United States', 33.3943, -104.5230, 12, 'report', '1947',
+    'The National Archives holds records relating to the reported 1947 incident and the Air Force investigation. This pin is a city reference for the story.',
+    [['U.S. National Archives: Project Blue Book and Roswell', 'https://www.archives.gov/research/military/air-force/ufos']]]
+].map(([id, name, place, lat, lng, aerialZoom, worldType, year, summary, reference]) => ({
+  id: `world-${id}`, name, place, lat, lng, aerialZoom, worldType, year, summary,
+  cat: worldType === 'report' ? 'report' : worldType === 'pyramid' ? 'pyramid' : 'ancient',
+  styles: worldType === 'report' ? ['Reported phenomenon'] : worldType === 'pyramid' ? ['Pyramid forms', 'Ancient and historic sites'] : ['Ancient and historic sites'],
+  questions: [worldType === 'report' ? 'Which claims can be traced to contemporary records?' : 'What does the site evidence show about how people built and used it?'],
+  timeline: [], people: [], inventions: [],
+  sources: Array.isArray(reference) ? reference : [['UNESCO World Heritage Centre', `https://whc.unesco.org/en/list/${reference}/`]]
+}));
 const registerUrl = 'https://www.nps.gov/orgs/1094/nrhp_spatialdata.htm';
 const registerSites = registerRows.map(([reference, name, place, lat, lng, listed]) => ({
   id: `nrhp-${reference}`,
@@ -1431,7 +1505,7 @@ const registerSites = registerRows.map(([reference, name, place, lat, lng, liste
   ]
 }));
 const sites = [...data, ...registerSites];
-const sitesById = new Map(sites.map(site => [site.id, site]));
+const sitesById = new Map([...sites, ...worldSites].map(site => [site.id, site]));
 const pageSize = 48;
 let resultPage = 0;
 let displayedSites = [];
@@ -1481,11 +1555,14 @@ function persistNotebook() {
 let map, tileLayer;const hasLeaflet=typeof window.L!=='undefined';
 const tiles={antique:{url:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',options:{attribution:'© OpenStreetMap contributors',maxZoom:19}},street:{url:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',options:{attribution:'© OpenStreetMap contributors',maxZoom:19}},satellite:{url:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',options:{attribution:'Imagery © Esri and contributors',maxZoom:18}},terrain:{url:'https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}',options:{attribution:'Hillshade © Esri and contributors; not raw LiDAR',maxZoom:16}}};
 function offlineMap(){const el=$('map');el.innerHTML=`<svg class="offline-map" viewBox="0 0 850 560" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Simplified map of the contiguous United States with selectable historical sites"><rect class="water" width="850" height="560"/><g>${Array.from({length:12},(_,i)=>`<path class="gridline" d="M ${i*80} 0 V 560 M 0 ${i*55} H 850"/>`).join('')}</g><path class="land" d="M 65 105 L 142 118 206 134 274 146 332 151 393 156 447 163 505 160 560 142 601 129 640 115 676 99 718 88 747 107 752 135 735 159 725 186 740 201 714 226 690 249 681 276 668 303 643 318 632 356 604 371 588 416 563 440 536 414 518 380 482 363 451 356 420 355 396 347 370 344 347 342 320 336 295 327 275 319 246 303 216 284 196 259 177 235 155 209 135 182 104 160 83 135 Z"/><text x="320" y="78" class="atlas-label">The American Collection</text><g id="offlinePins"></g></svg>`;renderOfflinePins()}
-const markerSymbols = {exposition: '✦', fort: '✚', mound: '∩', civic: 'Ⅱ', estate: '❧', register: '•'};
+const atlasHighlights = new Set(['chicago', 'fortj', 'grand', 'mound0', 'cape-hatteras-lighthouse', 'ny-crystal-palace']);
+const markerSymbols = {pyramid: '△', ancient: '✥', report: '◎', exposition: '✦', fort: '✚', mound: '∩', civic: 'Ⅱ', estate: '❧', register: '•'};
 const dossierPanel = $('dossier-panel');
 const collectionPanel = dossierPanel.parentElement;
 let mapDossier = false;
-let pendingMapDossier = null;
+let geography = 'us';
+let worldType = '';
+let previousAerialLayer;
 
 function renderOfflinePins(found = data){let g=document.getElementById('offlinePins');if(!g)return;g.innerHTML=found.map(d=>{let x=70+(d.lng+125)/59*660,y=105+(49-d.lat)/25*325;return `<g class="offline-pin ${current?.id===d.id ? 'is-selected' : ''}" data-category="${d.cat}" data-offline-id="${d.id}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="7"/><text class="map-symbol" text-anchor="middle" y="3.5" aria-hidden="true">${markerSymbols[d.cat]}</text><title>${esc(d.name)}</title></g>`}).join('');g.onclick=e=>{let t=e.target.closest('[data-offline-id]');if(t)select(t.dataset.offlineId, {fromMap: true})}}
 const mapShell = document.querySelector('.map-shell');
@@ -1535,7 +1612,7 @@ if (hasLeaflet) {
 function addSiteMarker(site) {
   const icon = L.divIcon({
     className: '',
-    html: `<span class="pin" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${(site.cat === 'register' && catalogSymbols.get(site.kind)) || markerSymbols[site.cat]}</span></span>`,
+    html: `<span class="pin${atlasHighlights.has(site.id) ? ' map-featured' : ''}" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${(site.cat === 'register' && catalogSymbols.get(site.kind)) || markerSymbols[site.cat]}</span></span>`,
     iconSize: [24, 24]
   });
   const marker = L.marker([site.lat, site.lng], {icon, title: site.name}).addTo(map);
@@ -1714,6 +1791,7 @@ $('area-exit-group').addEventListener('click', () => {
   const {center, zoom} = selectedGroup;
   clearSelectedGroup();
   areaExplorer.open = false;
+  if (!$('return-to-chart').hidden) $('return-to-chart').click();
   map.setView(center, zoom);
   refreshCatalogMap();
 });
@@ -1756,7 +1834,7 @@ function hideCatalogMap() {
 }
 
 async function refreshCatalogMap() {
-  const available = catalogMap && catalogMeta && !notebook && !discoveryTopic && !$('search').value.trim()
+  const available = geography === 'us' && catalogMap && catalogMeta && !notebook && !discoveryTopic && !$('search').value.trim()
     && (!category || category === 'all' || category === 'register');
   if (selectedGroup && available) return;
   if (selectedGroup) {
@@ -1816,8 +1894,8 @@ async function initializeCatalog() {
     return;
   }
   if (hasLeaflet) {
-    $('map-browse').hidden = false;
-    areaExplorer.hidden = false;
+    $('map-browse').hidden = geography === 'world';
+    areaExplorer.hidden = geography === 'world';
     catalogMap = L.layerGroup().addTo(map);
     map.on('moveend', () => {
       if (areaExplorer.open && !selectedGroup) $('area-update').hidden = areaBounds === currentMapBounds();
@@ -1857,10 +1935,59 @@ function changeLayer(type) {
     if (tileLayer) map.removeLayer(tileLayer);
     tileLayer = L.tileLayer(tiles[type].url, tiles[type].options).addTo(map);
   }
-  $('mapNote').textContent = hasLeaflet ? layerNotes[type] : 'Offline map · detailed imagery is unavailable.';
+  $('mapNote').textContent = hasLeaflet ? layerNotes[type] : geography === 'world'
+    ? 'World map is unavailable offline. Browse the World collection below.'
+    : 'Offline map · detailed imagery is unavailable.';
 }
 
-layerButtons.forEach(button => button.addEventListener('click', () => changeLayer(button.dataset.layer)));
+layerButtons.forEach(button => button.addEventListener('click', () => {
+  $('return-to-chart').hidden = true;
+  changeLayer(button.dataset.layer);
+}));
+$('return-to-chart').addEventListener('click', () => {
+  $('return-to-chart').hidden = true;
+  changeLayer(previousAerialLayer || 'antique');
+});
+const geographyButtons = document.querySelectorAll('[data-geography-button]');
+const worldButtons = document.querySelectorAll('[data-world-type]');
+geographyButtons.forEach(button => button.addEventListener('click', () => {
+  geography = button.dataset.geographyButton;
+  const world = geography === 'world';
+  mapShell.dataset.geography = geography;
+  for (const control of geographyButtons) control.setAttribute('aria-pressed', String(control === button));
+  $('us-discovery').hidden = world;
+  $('us-subjects').hidden = world;
+  $('world-subjects').hidden = !world;
+  $('browse-all').hidden = world;
+  $('map-browse').hidden = world || !catalogMap;
+  areaExplorer.open = false;
+  areaExplorer.hidden = world || !catalogMap;
+  document.querySelector('.map-discover').hidden = world;
+  $('collection-heading').textContent = world ? 'World collection' : 'American collection';
+  current = null;
+  notebook = false;
+  category = null;
+  discoveryTopic = '';
+  worldType = '';
+  for (const control of worldButtons) control.setAttribute('aria-pressed', 'false');
+  resultPage = 0;
+  $('search').value = '';
+  $('return-to-chart').hidden = true;
+  clearSelectedGroup();
+  changeLayer('antique');
+  if (hasLeaflet && world) map.fitBounds([[-56, -166], [70, 168]], {maxZoom: 2, animate: false});
+  else if (hasLeaflet) map.setView([39, -97], 4, {animate: false});
+  render();
+  refreshCatalogMap();
+}));
+worldButtons.forEach(button => button.addEventListener('click', () => {
+  worldType = worldType === button.dataset.worldType ? '' : button.dataset.worldType;
+  for (const control of worldButtons) control.setAttribute('aria-pressed', String(control.dataset.worldType === worldType));
+  notebook = false;
+  current = null;
+  resultPage = 0;
+  render();
+}));
 subjectButtons.forEach(button => {
   const subject = button.dataset.category;
   const count = button.querySelector('.focus-count');
@@ -1912,53 +2039,27 @@ function select(id, {fromMap = false} = {}) {
   if (!site) return;
   catalogSelection?.abort();
   catalogSelection = null;
-  if (pendingMapDossier) {
-    map.off('moveend', pendingMapDossier);
-    pendingMapDossier = null;
-  }
   current = site;
   tab = 'overview';
   notebook = false;
-  mapDossier = fromMap;
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const destination = fromMap ? mapShell : collectionPanel;
+  mapDossier = fromMap || hasLeaflet;
+  const destination = mapDossier ? mapShell : collectionPanel;
   if (dossierPanel.parentElement !== destination) destination.append(dossierPanel);
-  dossierPanel.open = false;
-
-  function showDossier() {
-    pendingMapDossier = null;
-    if (current !== site) return;
-    dossierPanel.open = true;
-    render();
-    if ($('dossier-summary').getBoundingClientRect().bottom > innerHeight) {
-      $('dossier-summary').scrollIntoView({behavior: reducedMotion ? 'instant' : 'smooth', block: 'nearest'});
+  dossierPanel.open = !hasLeaflet;
+  if (hasLeaflet) {
+    if (mapShell.dataset.activeLayer !== 'satellite') {
+      previousAerialLayer = mapShell.dataset.activeLayer;
+      changeLayer('satellite');
+      $('return-to-chart').hidden = false;
     }
+    const overviewZoom = {exposition: 14, fort: 15, mound: 15, estate: 15};
+    const zoom = Math.min(site.aerialZoom ?? (site.kind === 'district' ? 14 : overviewZoom[site.cat] ?? 17), map.getMaxZoom());
+    const longitude = site.lng + 360 * Math.round((map.getCenter().lng - site.lng) / 360);
+    map.stop();
+    map.setView([site.lat, longitude], zoom, {animate: false});
   }
-
-  if (!hasLeaflet) {
-    showDossier();
-    return;
-  }
-  const center = [site.lat, site.lng];
-  if (!fromMap) {
-    map.flyTo(center, Math.max(map.getZoom(), 7), {duration: .7, animate: !reducedMotion});
-    showDossier();
-    return;
-  }
-
-  // The catalog records points. Give fairgrounds and other large sites more context.
-  const overviewZoom = {exposition: 14, fort: 15, mound: 15, estate: 15};
-  const zoom = Math.min(site.kind === 'district' ? 14 : overviewZoom[site.cat] ?? 17, map.getMaxZoom());
-  map.stop();
-  if (reducedMotion || (map.getZoom() === zoom && map.getCenter().equals(center))) {
-    map.setView(center, zoom, {animate: false});
-    showDossier();
-    return;
-  }
-  pendingMapDossier = showDossier;
   render();
-  map.once('moveend', showDossier);
-  map.flyTo(center, zoom, {duration: .7});
+  (hasLeaflet ? $('map') : $('dossier-summary')).scrollIntoView({block: 'nearest'});
 }
 function render() {
   for (const entry of $('area-sites').querySelectorAll('[data-area-site]')) {
@@ -1970,11 +2071,13 @@ function render() {
   const words = query.split(/\s+/).filter(Boolean);
   const topic = discoveryTopic;
   for (const button of topicButtons) button.setAttribute('aria-pressed', String(button.dataset.topic === topic));
-  const useCatalog = catalogMeta && !notebook && (!topic || topic === 'vanished')
+  const useCatalog = geography === 'us' && catalogMeta && !notebook && (!topic || topic === 'vanished')
     && (category === 'all' || category === 'register' || (!category && (query || topic)));
   const pool = notebook ? [...new Map([...saved].map(id => [sitesById.get(id)?.id, sitesById.get(id)])).values()].filter(Boolean)
-    : useCatalog ? data : query || category ? sites : data;
+    : geography === 'world' ? worldSites : useCatalog ? data : query || category ? sites : data;
   const matches = site => {
+    if (!notebook && geography === 'world' && worldType
+        && (worldType === 'ancient' ? site.worldType === 'report' : site.worldType !== worldType)) return false;
     if (category && category !== 'all' && site.cat !== category) return false;
     if (topic && !discoveryTags.get(site.id)?.includes(topic)
         && !(topic === 'vanished' && site.kind === 'building' && site.status === 'Demolished')) return false;
@@ -2017,16 +2120,16 @@ function render() {
   }
   if (catalogMeta) document.querySelector('[data-category="register"] .focus-count').textContent = catalogMeta.sites.toLocaleString();
 
-  $('collection-results').hidden = !topic && !category && searchPanel.hidden && !notebook;
+  $('collection-results').hidden = geography === 'us' && !topic && !category && searchPanel.hidden && !notebook;
   $('total').textContent = pending ? '' : pageCount > 1
     ? `${start + 1}–${start + displayedSites.length} of ${total.toLocaleString()} sites`
     : `${total} ${notebook ? 'saved ' : ''}${total === 1 ? 'site' : 'sites'}`;
   $('result-pages').hidden = pending || pageCount === 1;
   $('previous-results').disabled = resultPage === 0;
   $('next-results').disabled = resultPage === pageCount - 1;
-  dossierPanel.hidden = !current || Boolean(pendingMapDossier);
+  dossierPanel.hidden = !current;
   $('dossier').hidden = !current;
-  if (current) $('dossier-summary').textContent = current.name;
+  if (current) $('dossier-summary').textContent = `Site details · ${current.name}`;
   if (current) {
     const latitude = `${Math.abs(current.lat).toFixed(2)}° ${current.lat >= 0 ? 'N' : 'S'}`;
     const longitude = `${Math.abs(current.lng).toFixed(2)}° ${current.lng >= 0 ? 'E' : 'W'}`;
@@ -2107,5 +2210,5 @@ for (const [id, step] of [['previous-results', -1], ['next-results', 1]]) {
     if (!catalogSearch?.loading && (!catalogMeta || $('search').value.trim())) frameResults();
   });
 }
-$('random').addEventListener('click',()=>select(data[Math.floor(Math.random()*data.length)].id));$('saved').addEventListener('click',()=>{catalogSelection?.abort();notebook=!notebook;resultPage=0;render();refreshCatalogMap()});render();initializeCatalog();
+$('random').addEventListener('click',()=>{const pool=geography==='world'?worldSites:data;select(pool[Math.floor(Math.random()*pool.length)].id)});$('saved').addEventListener('click',()=>{catalogSelection?.abort();notebook=!notebook;resultPage=0;render();refreshCatalogMap()});render();initializeCatalog();
 </script></body></html>
