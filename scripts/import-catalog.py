@@ -5,6 +5,7 @@ import argparse
 import csv
 import datetime as dt
 import gzip
+import hashlib
 import json
 import math
 import os
@@ -34,6 +35,16 @@ LOC_EXPORT = (
 )
 LOC = 'https://www.loc.gov/collections/historic-american-buildings-landscapes-and-engineering-records/'
 SOURCE_LABELS = {'nrhp': 'National Register of Historic Places', 'macris': 'Massachusetts Historical Commission', 'loc': 'Library of Congress architecture and engineering surveys'}
+STATE_INVENTORIES = {
+    'TX': dict(source='tx-markers', label='Texas Historical Commission',
+               endpoint='https://gis.thc.texas.gov/arcgis/rest/services/Historical/FeatureServer/2',
+               key='OBJECTID', fields='AtlasNum,NAME', portal='https://xapps.thc.texas.gov/HistoricalMarkers'),
+    'PA': dict(source='pa-markers', label='Pennsylvania Historical and Museum Commission',
+               endpoint='https://mapservices.pasda.psu.edu/server/rest/services/pasda/PHMC/MapServer/0',
+               key='OBJECTID', fields='Name,County,Location,Missing_,Categories',
+               portal='https://share.phmc.pa.gov/markers/'),
+}
+SOURCE_LABELS.update({config['source']: config['label'] for config in STATE_INVENTORIES.values()})
 STATE_CODES = dict(line.split('=', 1) for line in (
     'AL=Alabama|AK=Alaska|AZ=Arizona|AR=Arkansas|CA=California|CO=Colorado|CT=Connecticut|DE=Delaware|'
     'DC=District of Columbia|FL=Florida|GA=Georgia|HI=Hawaii|ID=Idaho|IL=Illinois|IN=Indiana|IA=Iowa|'
@@ -92,6 +103,57 @@ def arcgis(endpoint, where, fields):
     print(f'{endpoint}: {len(ids):,} source rows', flush=True)
     with ThreadPoolExecutor(max_workers=8) as workers:
         return [row for page in workers.map(fetch_page, (ids[i:i + 350] for i in range(0, len(ids), 350))) for row in page]
+
+
+def state_marker_features(config):
+    endpoint = config['endpoint'] + '/query'
+    field = config['key']
+    expected = fetch_json(endpoint, where='1=1', returnCountOnly='true', f='json')['count']
+    result = []
+    last = -1
+    while len(result) < expected:
+        fields = f'{field},{config["fields"]}'
+        page = fetch_json(endpoint, where=f'{field}>{last}', orderByFields=field,
+                          outFields=fields, resultRecordCount=1000, outSR=4326, f='json')
+        rows = page['features']
+        identifiers = [row['attributes'][field] for row in rows]
+        if not identifiers or identifiers != sorted(set(identifiers)) or identifiers[0] <= last:
+            raise ValueError(f'Incomplete or unordered state inventory: {endpoint}')
+        last = identifiers[-1]
+        result.extend(rows)
+    if not result or len(result) != expected:
+        raise ValueError(f'State inventory changed during retrieval: {endpoint}')
+    print(f'{config["label"]}: {expected:,} source rows')
+    return result
+
+
+def state_marker_rows(state, config, rows):
+    bounds = {'TX': (25.5, 37, -107, -93), 'PA': (39.6, 42.6, -81, -74.5)}
+    south, north, west, east = bounds[state]
+    for feature in rows:
+        a, g = feature['attributes'], feature.get('geometry') or {}
+        coords = point(g.get('y'), g.get('x'))
+        if not coords or not (south <= coords[0] <= north and west <= coords[1] <= east):
+            continue
+        name = text(a.get({'TX': 'NAME', 'PA': 'Name'}[state]))
+        locality = text(a.get('County'))
+        address = text(a.get('Location'))
+        subjects = text(a.get('Categories'))
+        if not name or SENSITIVE.search(f'{name} {address} {subjects}'):
+            continue
+        if text(a.get('Missing_')).casefold() in {'yes', 'y', 'true'}:
+            continue
+        url = config['portal']
+        ref = text(a.get('AtlasNum') if state == 'TX' else a.get(config['key']))
+        if state == 'PA':
+            ref = hashlib.sha256(key(f'{name} {locality} {address}').encode()).hexdigest()[:20]
+        elif state == 'TX' and ref.isdigit():
+            url = f'https://atlas.thc.texas.gov/Details/{ref}'
+        if not re.fullmatch(r'[A-Za-z0-9.-]{1,40}', ref):
+            continue
+        yield dict(id=f'{config["source"]}-{ref}', source=config['source'], name=name, city=locality,
+                   state=state, coords=coords, kind='historical marker', address=address, date='',
+                   dateType='', status='', aliases=[], terms=[subjects], url=url)
 
 
 def point(lat, lng):
@@ -334,8 +396,11 @@ def build(records, output, report_path, source_stats):
                 db.executemany('INSERT INTO sources VALUES (?,?,?,?,?,?,?,?)', [
                     (row['id'], site_id, row['source'], row['url'], row['date'], row['dateType'], row['status'], row['name']) for row in linked])
             counts = Counter(record['source'] for record in assigned.values())
-            metadata = dict(sites=len(groups), sources={name: dict(source_stats[name], imported=counts[name])
+            metadata = dict(sites=len(groups), sources={name: dict(source_stats[name], label=SOURCE_LABELS[name], imported=counts[name])
                 for name in SOURCE_LABELS}, states=dict(sorted(Counter(records[0]['state'] for records in groups.values()).items())),
+                stateInventories={state: {'status': 'imported' if counts[source] else 'pending',
+                    'records': counts[source]} for state in STATE_CODES if state != 'DC'
+                    for source in ['macris' if state == 'MA' else STATE_INVENTORIES.get(state, {}).get('source')]},
                 reviewCandidates=len(review), locationsWithMultipleSources=sum(len(group) > 1 for group in groups.values()))
             db.execute('INSERT INTO metadata VALUES (?)', (json.dumps(metadata, sort_keys=True),))
             db.execute("INSERT INTO search(search) VALUES ('optimize')")
@@ -394,9 +459,23 @@ def main():
         raise ValueError(f'Incomplete snapshot; missing jurisdictions: {sorted(set(STATE_CODES) - coverage)}')
     if not any(row['source'] == 'loc' for row in items) and not args.allow_missing_loc:
         raise ValueError('No Library of Congress records with usable map coordinates')
-    build(items, args.output, args.review, {'nrhp': {'status': 'public point inventory', 'read': len(nps)},
-        'macris': {'status': 'public building and structure inventory', 'read': len(ma)},
-        'loc': {'status': loc_status, 'read': len(surveys)}})
+    stats = {'nrhp': {'status': 'public point inventory', 'read': len(nps)},
+             'macris': {'status': 'public building and structure inventory', 'read': len(ma)},
+             'loc': {'status': loc_status, 'read': len(surveys)}}
+    def load_state(entry):
+        state, config = entry
+        source = config['source']
+        features = cache_or_fetch(args.cache, source, lambda: state_marker_features(config),
+                                  args.offline, args.reuse_cache)
+        imported = list(state_marker_rows(state, config, features))
+        if not imported:
+            raise ValueError(f'No valid public marker locations for {state}')
+        return source, imported, len(features)
+    with ThreadPoolExecutor(max_workers=len(STATE_INVENTORIES)) as workers:
+        for source, imported, read in workers.map(load_state, STATE_INVENTORIES.items()):
+            items.extend(imported)
+            stats[source] = {'status': 'public historical marker inventory', 'read': read}
+    build(items, args.output, args.review, stats)
 
 
 if __name__ == '__main__':

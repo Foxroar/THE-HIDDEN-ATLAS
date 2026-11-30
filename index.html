@@ -236,6 +236,8 @@ main {
 .area-explorer { border-top: 1px solid var(--line); padding: 0 12px; }
 .area-explorer summary { cursor: pointer; padding: 12px 0; color: var(--accent); font-weight: 700; }
 .area-explorer .list { margin-bottom: 10px; }
+#area-sort { padding: 6px; margin: 0 0 8px 6px; color: var(--paper); background: #142333;
+  border: 1px solid var(--line); border-radius: 4px; }
 .area-explorer .collection-actions { margin-bottom: 12px; }
 .offline-map { display: block; width: 100%; height: 100%; }
 .offline-map .land { fill: #303e51; stroke: #849ab1; stroke-width: 2; }
@@ -355,6 +357,8 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
       <button class="btn" type="button" id="area-exit-group" hidden>Back to regional map</button>
       <button class="btn" type="button" id="area-update" hidden>Use current map view</button>
       <p class="meta" id="area-status" role="status"></p>
+      <label class="meta" for="area-sort">Sort by</label>
+      <select id="area-sort"><option value="name">Site name</option><option value="type">Site type</option></select>
       <div class="list" id="area-sites"></div>
       <div class="collection-actions" id="area-pages" hidden>
         <button class="btn" type="button" id="area-prev">Previous</button>
@@ -1364,7 +1368,7 @@ let displayedSites = [];
 
 const $ = id => document.getElementById(id);
 const notebookKey = 'hiddenAtlasSaved02';
-const catalogId = /^(nrhp|ma|loc)-[A-Za-z0-9.-]{1,74}$/;
+const catalogId = /^(?:nrhp|ma|loc|[a-z]{2}-markers)-[A-Za-z0-9.-]{1,74}$/;
 const saved = loadNotebook();
 let current = null, tab = 'overview', notebook = false;
 const markers = new Map();
@@ -1477,7 +1481,7 @@ let catalogMap = null;
 let catalogMapRequest = null;
 let catalogSelection = null;
 const catalogSymbols = new Map([
-  ['building', '⌂'], ['structure', '◇'], ['district', '▦'], ['object', '✧'], ['surveyed property', '✥']
+  ['building', '⌂'], ['structure', '◇'], ['district', '▦'], ['object', '✧'], ['surveyed property', '✥'], ['historical marker', '⚑']
 ]);
 const areaExplorer = $('area-explorer');
 const catalogCount = new Intl.NumberFormat('en', {notation: 'compact'});
@@ -1505,13 +1509,13 @@ async function loadAreaSites() {
   $('area-sites').replaceChildren();
   $('area-pages').hidden = true;
   try {
-    const {sites, total} = await catalogFetch({...selectedGroup?.params, bbox: selectedGroup?.params.bbox || areaBounds, area: 1, offset}, controller.signal);
+    const {sites, total} = await catalogFetch({...selectedGroup?.params, bbox: selectedGroup?.params.bbox || areaBounds, area: 1, offset, sort: $('area-sort').value}, controller.signal);
     if (areaRequest !== controller) return;
     $('area-status').textContent = total
       ? `${offset + 1}–${offset + sites.length} of ${total.toLocaleString()} sites in the selected ${selectedGroup ? 'group' : 'area'}`
       : 'No catalog sites in this area. Pan or zoom, then reopen this list.';
     $('area-sites').innerHTML = sites.map(site => `
-      <button class="entry" type="button" data-category="register" data-area-site="${esc(site.id)}">
+      <button class="entry ${current?.id === site.id ? 'active' : ''}" type="button" data-category="register" data-area-site="${esc(site.id)}" aria-current="${current?.id === site.id ? 'true' : 'false'}">
         <strong>${catalogSymbols.get(site.kind) || '✦'} ${esc(site.name)}</strong>
         <small>${esc([site.city, site.state, site.kind].filter(Boolean).join(' · '))}</small>
       </button>`).join('');
@@ -1540,6 +1544,7 @@ function useCurrentArea() {
   loadAreaSites();
 }
 $('area-update').addEventListener('click', useCurrentArea);
+$('area-sort').addEventListener('change', () => { areaPage = 0; loadAreaSites(); });
 $('area-prev').addEventListener('click', () => { areaPage--; loadAreaSites(); });
 $('area-next').addEventListener('click', () => { areaPage++; loadAreaSites(); });
 $('area-sites').addEventListener('click', event => {
@@ -1877,6 +1882,11 @@ function select(id, {fromMap = false} = {}) {
   map.flyTo(center, zoom, {duration: .7});
 }
 function render() {
+  for (const entry of $('area-sites').querySelectorAll('[data-area-site]')) {
+    const active = entry.dataset.areaSite === current?.id;
+    entry.classList.toggle('active', active);
+    entry.setAttribute('aria-current', String(active));
+  }
   const query = $('search').value.trim().toLowerCase();
   const words = query.split(/\s+/).filter(Boolean);
   const useCatalog = catalogMeta && !notebook
@@ -1969,6 +1979,7 @@ function render() {
     visibleSites.forEach((site, id) => {
       const marker = markers.get(id) || addSiteMarker(site);
       marker.getElement()?.querySelector('.pin')?.classList.toggle('is-selected', id === current?.id);
+      marker.setZIndexOffset(id === current?.id ? 1000 : 0);
     });
   } else {
     renderOfflinePins(displayedSites.filter(site => site.lat >= 24 && site.lat <= 50 && site.lng >= -125 && site.lng <= -66));
