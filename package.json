@@ -6,6 +6,6 @@
   },
   "scripts": {
     "dev": "node scripts/serve-catalog.js",
-    "build": "node -e \"require('node:fs').mkdirSync('public', {recursive: true}); require('node:fs').copyFileSync('index.html', 'public/index.html')\""
+    "build": "node -e \"require('node:fs').mkdirSync('public', {recursive: true}); require('node:fs').copyFileSync('index.html', 'public/index.html'); require('node:fs').cpSync('assets', 'public/assets', {recursive: true})\""
   }
 }

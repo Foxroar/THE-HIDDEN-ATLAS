@@ -170,6 +170,30 @@ main {
 }
 .map-note { color: var(--muted); }
 #site-coordinates { color: var(--accent); white-space: nowrap; }
+.discovery-panel {
+  margin: 0 0 16px; padding: 12px;
+  border: 1px solid #6b5032; border-radius: 8px;
+  background: linear-gradient(145deg, #30261e, #151f2e 68%);
+}
+.discovery-panel h2 { margin: 0 0 10px; color: #f4e4c7; font: 600 24px Georgia, serif; }
+.featured-story {
+  position: relative; isolation: isolate; overflow: hidden; display: grid; align-content: end;
+  gap: 5px; width: 100%; min-height: 176px; padding: 15px; text-align: left;
+  border: 1px solid #92704a; border-radius: 5px; color: #fff1d6; cursor: pointer; background: #493125;
+}
+.featured-story img, .featured-story::before { position: absolute; inset: 0; width: 100%; height: 100%; }
+.featured-story img { z-index: -2; object-fit: cover; object-position: center 42%; }
+.featured-story::before { content: ""; z-index: -1; background: linear-gradient(180deg, #21180d15, #21160ce0 63%, #21160c); }
+.featured-story strong { font: 700 22px/1.15 Georgia, serif; }
+.featured-story small { color: #f0d1a2; }
+.featured-story:hover { border-color: #ffe1a7; }
+.discovery-topics { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
+.discovery-topics button { min-height: 42px; text-align: left; line-height: 1.25; }
+.discovery-topics button[aria-pressed="true"] { color: var(--gold); background: #3a2c1f; border-color: #b78a52; }
+.map-discover, .map-browse { min-height: 36px; display: inline-flex; align-items: center; }
+.map-discover { color: var(--gold); font-size: 12px; }
+.map-browse { margin-inline-start: auto; }
+.map-browse[hidden] { display: none; }
 .focus-grid {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px;
 }
@@ -236,7 +260,7 @@ main {
 .area-explorer { border-top: 1px solid var(--line); padding: 0 12px; }
 .area-explorer summary { cursor: pointer; padding: 12px 0; color: var(--accent); font-weight: 700; }
 .area-explorer .list { margin-bottom: 10px; }
-#area-sort, #discovery-filter { padding: 6px; margin: 0 0 8px 6px; color: var(--paper); background: #142333;
+#area-sort { padding: 6px; margin: 0 0 8px 6px; color: var(--paper); background: #142333;
   border: 1px solid var(--line); border-radius: 4px; }
 .area-explorer .collection-actions { margin-bottom: 12px; }
 .offline-map { display: block; width: 100%; height: 100%; }
@@ -336,6 +360,8 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
         <button id="hiking-trails" class="layer" type="button" aria-pressed="false" disabled>Hiking trails</button>
         <a href="https://apps.nationalmap.gov/viewer/" target="_blank" rel="noopener" class="layer">USGS LiDAR ↗</a>
       </div>
+      <a class="map-discover" href="#discovery-heading">Find a story ↓</a>
+      <button class="btn map-browse" type="button" id="map-browse" aria-controls="area-explorer" hidden>Sites in view</button>
     </div>
     <div class="map-frame">
       <div id="map" aria-label="Interactive map of historical American locations"></div>
@@ -367,8 +393,21 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     </details>
   </section>
   <aside aria-labelledby="collection-heading">
+    <div class="discovery-panel">
+      <h2 id="discovery-heading" tabindex="-1">Find a story</h2>
+      <button type="button" class="featured-story" id="featured-story">
+        <img src="/assets/crystal-palace.jpg" alt="" width="640" height="456">
+        <strong>The night the Crystal Palace burned</strong>
+        <small>Bryant Park, New York · 1858 <span aria-hidden="true">↗</span></small>
+      </button>
+      <div class="discovery-topics" role="group" aria-label="Discovery themes">
+        <button class="btn" type="button" data-topic="vanished" aria-pressed="false" aria-controls="collection-results">Vanished buildings</button>
+        <button class="btn" type="button" data-topic="engineering" aria-pressed="false" aria-controls="collection-results">Unusual engineering</button>
+        <button class="btn" type="button" data-topic="moved" aria-pressed="false" aria-controls="collection-results">Moved or rebuilt</button>
+        <button class="btn" type="button" data-topic="fire" aria-pressed="false" aria-controls="collection-results">Destroyed by a fire</button>
+      </div>
+    </div>
     <h2 class="eyebrow" id="collection-heading">American collection</h2>
-    <p class="intro">Choose a subject to explore its sites on the map.</p>
     <div class="focus-grid" role="group" aria-label="Collection subjects">
       <button data-category="exposition" aria-pressed="false" aria-controls="collection-results"><span>Expositions &amp; fairs</span><span class="focus-count"></span></button>
       <button data-category="fort" aria-pressed="false" aria-controls="collection-results"><span>Star forts</span><span class="focus-count"></span></button>
@@ -385,16 +424,6 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
       <input type="search" id="search" placeholder="Search sites, cities, or subjects…" aria-label="Search collection">
     </div>
     <p class="meta" id="catalog-note" role="status" hidden></p>
-    <div class="collection-actions">
-      <label for="discovery-filter">Discovery</label>
-      <select id="discovery-filter">
-        <option value="">All stories</option>
-        <option value="vanished">Vanished buildings</option>
-        <option value="engineering">Unusual engineering</option>
-        <option value="moved">Moved or rebuilt</option>
-        <option value="fire">Destroyed by a fire</option>
-      </select>
-    </div>
     <div id="collection-results" hidden>
       <div class="meta" id="total" aria-live="polite"></div>
       <div class="list" id="list"></div>
@@ -1462,6 +1491,8 @@ function renderOfflinePins(found = data){let g=document.getElementById('offlineP
 const mapShell = document.querySelector('.map-shell');
 const layerButtons = document.querySelectorAll('.map-toolbar button[data-layer]');
 const subjectButtons = document.querySelectorAll('.focus-grid button, #browse-all');
+const topicButtons = document.querySelectorAll('[data-topic]');
+let discoveryTopic = '';
 const searchPanel = $('collection-search');
 let category = null;
 const hikingButton = $('hiking-trails');
@@ -1584,6 +1615,11 @@ function useCurrentArea() {
   $('area-update').hidden = true;
   loadAreaSites();
 }
+$('map-browse').addEventListener('click', () => {
+  if (areaExplorer.open && !selectedGroup) useCurrentArea();
+  areaExplorer.open = true;
+  areaExplorer.querySelector('summary').focus();
+});
 $('area-update').addEventListener('click', useCurrentArea);
 $('area-sort').addEventListener('change', () => { areaPage = 0; loadAreaSites(); });
 $('area-prev').addEventListener('click', () => { areaPage--; loadAreaSites(); });
@@ -1720,7 +1756,7 @@ function hideCatalogMap() {
 }
 
 async function refreshCatalogMap() {
-  const available = catalogMap && catalogMeta && !notebook && !$('discovery-filter').value && !$('search').value.trim()
+  const available = catalogMap && catalogMeta && !notebook && !discoveryTopic && !$('search').value.trim()
     && (!category || category === 'all' || category === 'register');
   if (selectedGroup && available) return;
   if (selectedGroup) {
@@ -1780,6 +1816,7 @@ async function initializeCatalog() {
     return;
   }
   if (hasLeaflet) {
+    $('map-browse').hidden = false;
     areaExplorer.hidden = false;
     catalogMap = L.layerGroup().addTo(map);
     map.on('moveend', () => {
@@ -1830,7 +1867,7 @@ subjectButtons.forEach(button => {
   if (count) count.textContent = sites.filter(site => site.cat === subject).length;
   button.addEventListener('click', () => {
     category = category === subject ? null : subject;
-    $('discovery-filter').value = '';
+    discoveryTopic = '';
     notebook = false;
     current = null;
     catalogSelection?.abort();
@@ -1931,7 +1968,8 @@ function render() {
   }
   const query = $('search').value.trim().toLowerCase();
   const words = query.split(/\s+/).filter(Boolean);
-  const topic = $('discovery-filter').value;
+  const topic = discoveryTopic;
+  for (const button of topicButtons) button.setAttribute('aria-pressed', String(button.dataset.topic === topic));
   const useCatalog = catalogMeta && !notebook && (!topic || topic === 'vanished')
     && (category === 'all' || category === 'register' || (!category && (query || topic)));
   const pool = notebook ? [...new Map([...saved].map(id => [sitesById.get(id)?.id, sitesById.get(id)])).values()].filter(Boolean)
@@ -2030,7 +2068,8 @@ function render() {
     renderOfflinePins(displayedSites.filter(site => site.lat >= 24 && site.lat <= 50 && site.lng >= -125 && site.lng <= -66));
   }
   if(!current)return;let d=current;let tabs=['overview','archive','investigate','connections'];if(d.cat!=='register' && (d.size != null || !d.sources?.length))tabs.push('engineering');let body=tab==='overview'?`<p>${esc(d.summary)}</p>${sourceLinks(d.sources)}<h3>Historical timeline</h3><ul>${d.timeline.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>People</h3><ul>${(d.people.length?d.people:['People and contributors to be researched']).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3>Exhibits & inventions</h3><ul>${d.inventions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:tab==='archive'?archive(d):tab==='investigate'?`<h3>Research questions</h3>${d.questions.map(x=>`<div class="evidence">${esc(x)}</div>`).join('')}<h3>Evidence standard</h3><p>Record documented claims separately from unverified interpretations. Each claim should carry a source, date, confidence level and revision history.</p><div class="notice">No site-specific historical mystery or construction anomaly is asserted by these starter questions.</div>`:tab==='connections'?connections(d):engineering(d);$('dossier').innerHTML=`<div class="eyebrow">${esc(d.cat)} / ${esc(d.year)}</div><h2>${esc(d.name)}</h2><div class="meta">${esc(d.place)} · ${esc(d.styles.join(' · '))}</div><div class="collection-actions">${mapDossier && hasLeaflet ? '<button class="btn" type="button" id="aerial-view">View from above</button>' : ''}<button class="btn" id="bookmark">${[...saved].some(id=>sitesById.get(id)?.id===d.id)?'★ Saved':'☆ Save to notebook'}</button></div><div class="tabs">${tabs.map(t=>`<button class="tab ${tab===t?'active':''}" data-tab="${t}">${({overview:'Story',archive:'Photos & plans',investigate:'Investigate',connections:'Connections',engineering:'Build estimate'})[t]}</button>`).join('')}</div><div class="detail">${body}</div>`;if(tab==='engineering'){['area','hours','workers','shift','days','material'].forEach(id=>$(id).addEventListener('input',estimate));estimate()}}
-$('list').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)select(b.dataset.id)});$('dossier').addEventListener('click',e=>{let t=e.target.closest('[data-tab]'),j=e.target.closest('[data-jump]');if(t){tab=t.dataset.tab;render()}if(j)select(j.dataset.jump, {fromMap: mapDossier});if(e.target.closest('#aerial-view'))changeLayer('satellite');if(e.target.closest('#bookmark')){const aliases=[...saved].filter(id=>sitesById.get(id)?.id===current.id);if(aliases.length)aliases.forEach(id=>saved.delete(id));else saved.add(current.id);persistNotebook();render()}});$('discovery-filter').addEventListener('change', () => {
+$('list').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)select(b.dataset.id)});$('dossier').addEventListener('click',e=>{let t=e.target.closest('[data-tab]'),j=e.target.closest('[data-jump]');if(t){tab=t.dataset.tab;render()}if(j)select(j.dataset.jump, {fromMap: mapDossier});if(e.target.closest('#aerial-view'))changeLayer('satellite');if(e.target.closest('#bookmark')){const aliases=[...saved].filter(id=>sitesById.get(id)?.id===current.id);if(aliases.length)aliases.forEach(id=>saved.delete(id));else saved.add(current.id);persistNotebook();render()}});topicButtons.forEach(button => button.addEventListener('click', () => {
+  discoveryTopic = discoveryTopic === button.dataset.topic ? '' : button.dataset.topic;
   category = null;
   notebook = false;
   current = null;
@@ -2038,7 +2077,17 @@ $('list').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)
   $('list').scrollTop = 0;
   render();
   refreshCatalogMap();
-  if ($('discovery-filter').value && !catalogSearch?.loading) frameResults();
+  if (discoveryTopic && !catalogSearch?.loading) frameResults();
+  if (discoveryTopic && $('collection-results').getBoundingClientRect().top >= innerHeight) {
+    $('collection-results').scrollIntoView({block: 'nearest'});
+  }
+}));
+$('featured-story').addEventListener('click', () => {
+  if (selectedGroup) {
+    clearSelectedGroup();
+    areaExplorer.open = false;
+  }
+  select('ny-crystal-palace', {fromMap: true});
 });
 $('search').addEventListener('input', () => {
   resultPage = 0;
