@@ -25,6 +25,19 @@ function openCatalog() {
   return new DatabaseSync(snapshotFile, {readOnly: true});
 }
 
+// A registry listing, a survey, or a marker date does not establish a construction date.
+function initializeDiscovery(db) {
+  const cutoff = new Date().getUTCFullYear() - 100;
+  db.function('old_structure', {deterministic: true}, (name, kind, date, type) => {
+    if (!['building', 'structure'].includes(kind) || type !== 'Construction'
+        || /\b(?:church(?:es)?|bridges?|viaducts?|cathedrals?|chapels?)\b/i.test(name)) return 0;
+    const years = (date.match(/\b(?:1[5-9]|20)\d{2}\b/g) || []).map(Number);
+    return Number(years.length > 0 && years.every(year => year <= cutoff));
+  });
+  db.exec(`CREATE TEMP TABLE discovery_sites (rowid INTEGER PRIMARY KEY);
+    INSERT INTO discovery_sites SELECT rowid FROM sites WHERE old_structure(name, kind, date, date_type) = 1;`);
+}
+
 function hydrate(sites) {
   if (!sites.length) return sites;
   const byId = new Map(sites.map(site => [site.id, {...site, sources: [], events: []}]));
@@ -57,20 +70,21 @@ function search(params) {
   const tokens = query.slice(0, 160).match(/[\p{L}\p{N}]+/gu) || [];
   const terms = tokens.slice(0, 12).map(token => `"${token}"*`).join(' AND ');
   if (query.trim() && !terms) return {total: 0, sites: []};
+  const discovery = 'FROM sites s JOIN discovery_sites d ON d.rowid=s.rowid';
   const vanished = params.get('topic') === 'vanished';
   const demolished = "s.kind = 'building' AND s.status = 'Demolished'";
   if (vanished && !terms) {
-    const total = db.prepare(`SELECT count(*) AS n FROM sites s WHERE ${demolished}`).get().n;
-    const rows = db.prepare(`SELECT ${FIELDS} FROM sites s WHERE ${demolished} ORDER BY s.rowid LIMIT ? OFFSET ?`).all(limit, offset);
+    const total = db.prepare(`SELECT count(*) AS n ${discovery} WHERE ${demolished}`).get().n;
+    const rows = db.prepare(`SELECT ${FIELDS} ${discovery} WHERE ${demolished} ORDER BY s.rowid LIMIT ? OFFSET ?`).all(limit, offset);
     return {total, sites: hydrate(rows)};
   }
   if (!terms) {
     return {
-      total: metadata().sites,
-      sites: hydrate(db.prepare(`SELECT ${FIELDS} FROM sites s ORDER BY s.rowid LIMIT ? OFFSET ?`).all(limit, offset))
+      total: metadata().discoverySites,
+      sites: hydrate(db.prepare(`SELECT ${FIELDS} ${discovery} ORDER BY s.rowid LIMIT ? OFFSET ?`).all(limit, offset))
     };
   }
-  const scope = `FROM search JOIN sites s ON s.rowid=search.rowid WHERE search MATCH ?${vanished ? ' AND ' + demolished : ''}`;
+  const scope = `FROM search JOIN sites s ON s.rowid=search.rowid JOIN discovery_sites d ON d.rowid=s.rowid WHERE search MATCH ?${vanished ? ' AND ' + demolished : ''}`;
   const total = db.prepare(`SELECT count(*) AS n ${scope}`).get(terms).n;
   const rows = db.prepare(`
     SELECT ${FIELDS} ${scope}
@@ -103,7 +117,7 @@ function mapResults(params) {
   const rows = integer(params.get('rows'), 15, 4, 16);
   const stepX = Math.max(width / columns, .00005);
   const stepY = Math.max((north - south) / rows, .00005);
-  const scoped = `FROM sites s JOIN (${candidates}) r ON s.rowid=r.rowid`;
+  const scoped = `FROM sites s JOIN (${candidates}) r ON s.rowid=r.rowid JOIN discovery_sites d ON d.rowid=s.rowid`;
   const longitude = 'CASE WHEN s.lng < ? THEN s.lng + 360 ELSE s.lng END';
   const groupX = `CAST(((${longitude}) - ?) / ? AS INTEGER)`;
   const groupY = 'CAST((s.lat - ?) / ? AS INTEGER)';
@@ -156,7 +170,10 @@ function mapResults(params) {
 
 let snapshotMetadata;
 function metadata() {
-  snapshotMetadata ??= JSON.parse(db.prepare('SELECT json FROM metadata').get().json);
+  if (!snapshotMetadata) {
+    snapshotMetadata = JSON.parse(db.prepare('SELECT json FROM metadata').get().json);
+    snapshotMetadata.discoverySites = db.prepare('SELECT count(*) AS n FROM discovery_sites').get().n;
+  }
   return snapshotMetadata;
 }
 
@@ -173,7 +190,11 @@ module.exports = function catalog(req, res) {
   }
   try {
     const params = new URL(req.url, 'http://localhost').searchParams;
-    db ??= openCatalog();
+    if (!db) {
+      const snapshot = openCatalog();
+      initializeDiscovery(snapshot);
+      db = snapshot;
+    }
     if (params.has('bbox')) {
       const result = mapResults(params);
       return result ? respond(200, result) : respond(400, {error: 'Invalid map bounds'});
