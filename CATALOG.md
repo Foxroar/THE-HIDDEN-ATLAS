@@ -43,3 +43,10 @@ Virginia is pending. Its public highway marker service did not return a complete
 ## Discovery filters
 
 Vanished buildings includes building records with a documented demolition status and curated former sites. Unusual engineering, Moved or rebuilt, and Destroyed by a fire use reviewed entries with linked evidence. Untagged records remain available in ordinary catalog search. Marker inscriptions and search keywords are not evidence of a destruction event.
+
+
+## Public discovery scope
+
+Public catalog search, pins, regional group counts, and area browsing include imported buildings and structures whose recorded construction year is at least 100 years old. If a recorded date is a range, its latest year must meet the cutoff. Bulk church, chapel, cathedral, bridge, and viaduct entries are excluded by name. Listing dates and historical-marker locations do not establish the age of a structure. The same reviewed U.S. and World collections are searchable from the landing page. Existing notebook bookmarks can still resolve against the full snapshot.
+
+`/api/catalog?meta=1` reports `discoverySites` for the public imported catalog and `sites` for the archival snapshot. Source and state counts describe the archival snapshot. Because the Massachusetts inventory supplies most normalized construction dates, the public imported catalog is currently concentrated in Massachusetts.

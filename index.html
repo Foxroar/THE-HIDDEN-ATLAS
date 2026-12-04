@@ -218,8 +218,9 @@ main {
 .collection-actions[hidden] { display: none; }
 .collection-actions button:disabled { opacity: .55; cursor: default; }
 .collection-actions button { min-height: 40px; font-size: 12px; }
-#search-toggle[aria-expanded="true"] { color: var(--accent); border-color: var(--accent); }
-#collection-search { margin: 0 0 12px; }
+.landing-search { display: flex; flex: 1 0 100%; align-items: stretch; gap: 8px; max-width: 760px; }
+.landing-search input { min-width: 0; flex: 1; }
+.landing-search .btn { flex: 0 0 auto; }
 [data-category="exposition"] { --category-color: #69d9ff; }
 [data-category="fort"] { --category-color: #ff9e91; }
 [data-category="mound"] { --category-color: #c9a7ff; }
@@ -353,6 +354,10 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     <button class="btn primary" id="random">✦ Surprise me</button>
     <button class="btn" id="saved" aria-pressed="false"><span id="notebook-label">☆ Notebook</span> <span id="count">0</span></button>
   </div>
+  <form class="landing-search" id="landing-search" role="search">
+    <input type="search" id="search" placeholder="Search a structure, city, or country…" aria-label="Search historical structures" aria-controls="collection-results">
+    <button class="btn primary" type="submit">Search</button>
+  </form>
   <p id="notebook-status" role="status" hidden></p>
 </header>
 <main>
@@ -426,22 +431,17 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
       <button data-category="mound" aria-pressed="false" aria-controls="collection-results"><span>Mounds &amp; earthworks</span><span class="focus-count"></span></button>
       <button data-category="civic" aria-pressed="false" aria-controls="collection-results"><span>Civic &amp; rail</span><span class="focus-count"></span></button>
       <button data-category="estate" aria-pressed="false" aria-controls="collection-results"><span>Estates</span><span class="focus-count"></span></button>
-      <button data-category="register" aria-pressed="false" aria-controls="collection-results"><span>Nationwide catalog</span><span class="focus-count"></span></button>
+      <button data-category="register" aria-pressed="false" aria-controls="collection-results"><span>Old structures catalog</span><span class="focus-count"></span></button>
     </div>
     <div class="collection-actions" id="world-subjects" role="group" aria-label="World subjects" hidden>
       <button class="btn" type="button" data-world-type="pyramid" aria-pressed="false">Pyramid forms</button>
       <button class="btn" type="button" data-world-type="ancient" aria-pressed="false">Ancient sites</button>
-      <button class="btn" type="button" data-world-type="report" aria-pressed="false">Reported phenomena</button>
     </div>
     <div class="collection-actions">
       <button class="btn" id="browse-all" data-category="all" aria-pressed="false" aria-controls="collection-results">Browse all sites</button>
-      <button class="btn" id="search-toggle" aria-expanded="false" aria-controls="collection-search">Search collection</button>
-    </div>
-    <div id="collection-search" hidden>
-      <input type="search" id="search" placeholder="Search sites, cities, or subjects…" aria-label="Search collection">
     </div>
     <p class="meta" id="catalog-note" role="status" hidden></p>
-    <div id="collection-results" hidden>
+    <div id="collection-results" tabindex="-1" aria-label="Collection results" hidden>
       <div class="meta" id="total" aria-live="polite"></div>
       <div class="list" id="list"></div>
       <div class="collection-actions" id="result-pages" hidden>
@@ -1504,8 +1504,11 @@ const registerSites = registerRows.map(([reference, name, place, lat, lng, liste
     ['National Park Service spatial dataset', registerUrl]
   ]
 }));
-const sites = [...data, ...registerSites];
-const sitesById = new Map([...sites, ...worldSites].map(site => [site.id, site]));
+const excludedCurated = new Set(['dallas', 'mn', 'indiana', 'ok']);
+const publicUsSites = data.filter(site => !excludedCurated.has(site.id));
+const publicWorldSites = worldSites.filter(site => site.worldType !== 'report');
+const searchableSites = [...publicUsSites, ...publicWorldSites];
+const sitesById = new Map([...data, ...registerSites, ...worldSites].map(site => [site.id, site]));
 const pageSize = 48;
 let resultPage = 0;
 let displayedSites = [];
@@ -1564,13 +1567,12 @@ let geography = 'us';
 let worldType = '';
 let previousAerialLayer;
 
-function renderOfflinePins(found = data){let g=document.getElementById('offlinePins');if(!g)return;g.innerHTML=found.map(d=>{let x=70+(d.lng+125)/59*660,y=105+(49-d.lat)/25*325;return `<g class="offline-pin ${current?.id===d.id ? 'is-selected' : ''}" data-category="${d.cat}" data-offline-id="${d.id}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="7"/><text class="map-symbol" text-anchor="middle" y="3.5" aria-hidden="true">${markerSymbols[d.cat]}</text><title>${esc(d.name)}</title></g>`}).join('');g.onclick=e=>{let t=e.target.closest('[data-offline-id]');if(t)select(t.dataset.offlineId, {fromMap: true})}}
+function renderOfflinePins(found = publicUsSites){let g=document.getElementById('offlinePins');if(!g)return;g.innerHTML=found.map(d=>{let x=70+(d.lng+125)/59*660,y=105+(49-d.lat)/25*325;return `<g class="offline-pin ${current?.id===d.id ? 'is-selected' : ''}" data-category="${d.cat}" data-offline-id="${d.id}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="7"/><text class="map-symbol" text-anchor="middle" y="3.5" aria-hidden="true">${markerSymbols[d.cat]}</text><title>${esc(d.name)}</title></g>`}).join('');g.onclick=e=>{let t=e.target.closest('[data-offline-id]');if(t)select(t.dataset.offlineId, {fromMap: true})}}
 const mapShell = document.querySelector('.map-shell');
 const layerButtons = document.querySelectorAll('.map-toolbar button[data-layer]');
 const subjectButtons = document.querySelectorAll('.focus-grid button, #browse-all');
 const topicButtons = document.querySelectorAll('[data-topic]');
 let discoveryTopic = '';
-const searchPanel = $('collection-search');
 let category = null;
 const hikingButton = $('hiking-trails');
 const trailNote = $('trail-note');
@@ -1887,7 +1889,7 @@ async function refreshCatalogMap() {
 async function initializeCatalog() {
   try {
     catalogMeta = await catalogFetch({meta: 1});
-    if (!Number.isInteger(catalogMeta.sites)) throw new Error('Invalid catalog metadata');
+    if (!Number.isInteger(catalogMeta.discoverySites)) throw new Error('Invalid catalog metadata');
   } catch {
     catalogMeta = null;
     setCatalogNote('Nationwide index unavailable. Showing the built-in collection.');
@@ -1991,7 +1993,7 @@ worldButtons.forEach(button => button.addEventListener('click', () => {
 subjectButtons.forEach(button => {
   const subject = button.dataset.category;
   const count = button.querySelector('.focus-count');
-  if (count) count.textContent = sites.filter(site => site.cat === subject).length;
+  if (count) count.textContent = publicUsSites.filter(site => site.cat === subject).length;
   button.addEventListener('click', () => {
     category = category === subject ? null : subject;
     discoveryTopic = '';
@@ -2012,15 +2014,11 @@ subjectButtons.forEach(button => {
     }
   });
 });
-$('search-toggle').addEventListener('click', () => {
-  const opening = searchPanel.hidden;
-  searchPanel.hidden = !opening;
-  $('search-toggle').setAttribute('aria-expanded', String(opening));
-  if (opening) $('search').focus();
-  else $('search').value = '';
-  refreshCatalogMap();
-  resultPage = 0;
-  render();
+$('landing-search').addEventListener('submit', event => {
+  event.preventDefault();
+  if (!$('search').value.trim()) return;
+  $('collection-results').scrollIntoView({block: 'start'});
+  $('collection-results').focus({preventScroll: true});
 });
 changeLayer(mapShell.dataset.activeLayer);
 
@@ -2031,7 +2029,7 @@ function sourceLinks(sources) {
     `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>`).join('')}</div>`;
 }
 function archive(d){const q = d.terms?.trim() || `${d.name} ${d.place}`;return sourceLinks(d.sources) + `<div class="notice">Archival discovery links are searches, not individually verified records. Confirm dates, captions and reuse rights at the source.</div><div class="links"><a target="_blank" rel="noopener" href="https://www.loc.gov/search/?${new URLSearchParams({q})}">Library of Congress ↗</a><a target="_blank" rel="noopener" href="https://www.google.com/search?${new URLSearchParams({q:q+' historic newspaper headline'})}">Period headlines ↗</a><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/w/index.php?${new URLSearchParams({search:q,title:'Special:MediaSearch',type:'image'})}">Historic photographs ↗</a><a target="_blank" rel="noopener" href="https://www.google.com/search?${new URLSearchParams({q:q+' original site plan architectural blueprint'})}">Plans & blueprints ↗</a><a target="_blank" rel="noopener" href="https://www.google.com/search?${new URLSearchParams({q:q+' virtual tour 360 interior'})}">Virtual tours ↗</a></div><h3>Archive checklist</h3><ul><li>Original photographs of buildings, people and machinery</li><li>Contemporary newspapers and exhibition catalogs</li><li>Site plans, elevations and construction specifications</li><li>Documented restoration, demolition and reuse</li></ul>`}
-function connections(d){let matches=data.filter(x=>x.id!==d.id).map(x=>({d:x,shared:x.styles.filter(s=>d.styles.includes(s))})).filter(x=>x.shared.length).sort((a,b)=>b.shared.length-a.shared.length).slice(0,6);return `<p class="meta">Shared descriptors indicate similarity, not proof of a historical relationship.</p><div class="connections">${matches.map(x=>`<button class="connection" data-jump="${x.d.id}"><strong>${esc(x.d.name)}</strong><br><small>${esc(x.shared.join(' · '))}</small></button>`).join('')||'No indexed matches yet.'}</div>`}
+function connections(d){let matches=searchableSites.filter(x=>x.id!==d.id).map(x=>({d:x,shared:x.styles.filter(s=>d.styles.includes(s))})).filter(x=>x.shared.length).sort((a,b)=>b.shared.length-a.shared.length).slice(0,6);return `<p class="meta">Shared descriptors indicate similarity, not proof of a historical relationship.</p><div class="connections">${matches.map(x=>`<button class="connection" data-jump="${x.d.id}"><strong>${esc(x.d.name)}</strong><br><small>${esc(x.shared.join(' · '))}</small></button>`).join('')||'No indexed matches yet.'}</div>`}
 function engineering(d){return `<div class="notice">Experimental scenario calculator, not an AI determination or a historical cost estimate. Default inputs are hypothetical and do not represent measured dimensions, verified staffing or actual construction methods.</div><h3>Construction feasibility sandbox</h3><div class="calc"><label>Built floor area (sq ft)<input id="area" type="number" min="1" value="${d.size}"></label><label>Labor hours per sq ft<input id="hours" type="number" min="0.1" step="0.1" value="12"></label><label>Workers on site<input id="workers" type="number" min="1" value="800"></label><label>Hours / worker / day<input id="shift" type="number" min="1" max="24" value="9"></label><label>Working days / year<input id="days" type="number" min="1" max="366" value="260"></label><label>Material volume per sq ft (cu ft)<input id="material" type="number" min="0" step="0.1" value="3"></label></div><div class="result" id="estimate"></div><p class="meta">This simple model ignores parallel construction, weather, scaffolding, transport, equipment, skilled-trade mix and structural design. For temporary exposition buildings, facade area and structural system matter more than floor area alone.</p>`}
 function estimate(){let n=id=>Number($(id)?.value||0),h=n('area')*n('hours'),w=n('workers'),shift=n('shift'),days=n('days'),years=h/(w*shift*days),vol=n('area')*n('material');$('estimate').innerHTML=`<strong>Scenario results</strong><p>${Math.round(h).toLocaleString()} total labor hours<br>${(h/(w*shift)).toFixed(0)} working days · ${years.toFixed(2)} years<br>${Math.round(vol).toLocaleString()} hypothetical cubic feet of material</p><small>Illustrative arithmetic only; no sourcing or engineering validation.</small>`}
 function select(id, {fromMap = false} = {}) {
@@ -2071,10 +2069,10 @@ function render() {
   const words = query.split(/\s+/).filter(Boolean);
   const topic = discoveryTopic;
   for (const button of topicButtons) button.setAttribute('aria-pressed', String(button.dataset.topic === topic));
-  const useCatalog = geography === 'us' && catalogMeta && !notebook && (!topic || topic === 'vanished')
+  const useCatalog = (geography === 'us' || query) && catalogMeta && !notebook && (!topic || topic === 'vanished')
     && (category === 'all' || category === 'register' || (!category && (query || topic)));
   const pool = notebook ? [...new Map([...saved].map(id => [sitesById.get(id)?.id, sitesById.get(id)])).values()].filter(Boolean)
-    : geography === 'world' ? worldSites : useCatalog ? data : query || category ? sites : data;
+    : query ? searchableSites : geography === 'world' ? publicWorldSites : publicUsSites;
   const matches = site => {
     if (!notebook && geography === 'world' && worldType
         && (worldType === 'ancient' ? site.worldType === 'report' : site.worldType !== worldType)) return false;
@@ -2101,7 +2099,7 @@ function render() {
     setCatalogNote(pending ? 'Searching the nationwide catalog…' : result.failed ? 'Nationwide search unavailable. Showing local results.' : '');
     if (!pending && !result.failed) total += result.total;
     if (result.failed) {
-      found = sites.filter(matches);
+      found = pool.filter(matches);
       total = found.length;
     }
     displayedSites = [...found.slice(start, start + pageSize), ...(result.sites || [])];
@@ -2118,9 +2116,9 @@ function render() {
     render();
     return;
   }
-  if (catalogMeta) document.querySelector('[data-category="register"] .focus-count').textContent = catalogMeta.sites.toLocaleString();
+  if (catalogMeta) document.querySelector('[data-category="register"] .focus-count').textContent = catalogMeta.discoverySites.toLocaleString();
 
-  $('collection-results').hidden = geography === 'us' && !topic && !category && searchPanel.hidden && !notebook;
+  $('collection-results').hidden = geography === 'us' && !topic && !category && !query && !notebook;
   $('total').textContent = pending ? '' : pageCount > 1
     ? `${start + 1}–${start + displayedSites.length} of ${total.toLocaleString()} sites`
     : `${total} ${notebook ? 'saved ' : ''}${total === 1 ? 'site' : 'sites'}`;
@@ -2193,6 +2191,11 @@ $('featured-story').addEventListener('click', () => {
   select('ny-crystal-palace', {fromMap: true});
 });
 $('search').addEventListener('input', () => {
+  category = null;
+  discoveryTopic = '';
+  worldType = '';
+  document.querySelectorAll('[data-world-type]').forEach(button => button.setAttribute('aria-pressed', 'false'));
+  notebook = false;
   resultPage = 0;
   current = null;
   $('list').scrollTop = 0;
@@ -2210,5 +2213,5 @@ for (const [id, step] of [['previous-results', -1], ['next-results', 1]]) {
     if (!catalogSearch?.loading && (!catalogMeta || $('search').value.trim())) frameResults();
   });
 }
-$('random').addEventListener('click',()=>{const pool=geography==='world'?worldSites:data;select(pool[Math.floor(Math.random()*pool.length)].id)});$('saved').addEventListener('click',()=>{catalogSelection?.abort();notebook=!notebook;resultPage=0;render();refreshCatalogMap()});render();initializeCatalog();
+$('random').addEventListener('click',()=>{const pool=geography==='world'?publicWorldSites:publicUsSites;select(pool[Math.floor(Math.random()*pool.length)].id)});$('saved').addEventListener('click',()=>{catalogSelection?.abort();notebook=!notebook;resultPage=0;render();refreshCatalogMap()});render();initializeCatalog();
 </script></body></html>
