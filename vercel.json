@@ -1,7 +1,4 @@
 {
   "buildCommand": "npm run build",
-  "outputDirectory": "public",
-  "functions": {
-    "api/catalog.js": { "includeFiles": "catalog/snapshot.sqlite.gz" }
-  }
+  "outputDirectory": "public"
 }
