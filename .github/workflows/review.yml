@@ -1,0 +1,29 @@
+name: Foxroar review ZIP
+on:
+  push:
+    branches-ignore: [main]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: node --test scripts/collection.test.js
+      - run: npm run build
+      - name: Verify runnable build and record commit
+        run: |
+          test -s public/index.html
+          test -s public/collection.js
+          cmp collection.js public/collection.js
+          printf '%s\n' "$GITHUB_SHA" > public/COMMIT.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hidden-atlas-${{ github.sha }}
+          path: public/
+          if-no-files-found: error
