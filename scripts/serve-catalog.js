@@ -1,17 +1,22 @@
 const { createServer } = require('node:http');
 const { createReadStream } = require('node:fs');
 const path = require('node:path');
-const catalog = require('../api/catalog');
+const catalog = process.env.ATLAS_RESEARCH_CATALOG === '1'
+  ? require('../catalog/catalog-api') : null;
 
 const root = path.join(__dirname, '..');
 const port = Number(process.env.PORT || 4173);
 
 createServer((req, res) => {
   const {pathname} = new URL(req.url, 'http://localhost');
-  if (pathname === '/api/catalog') return catalog(req, res);
+  if (catalog && pathname === '/api/catalog') return catalog(req, res);
   if (pathname === '/' || pathname === '/index.html') {
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     return createReadStream(path.join(root, 'index.html')).pipe(res);
+  }
+  if (pathname === '/collection.js') {
+    res.setHeader('Content-Type', 'text/javascript; charset=utf-8');
+    return createReadStream(path.join(root, 'collection.js')).pipe(res);
   }
   if (pathname === '/assets/crystal-palace.jpg') {
     res.setHeader('Content-Type', 'image/jpeg');

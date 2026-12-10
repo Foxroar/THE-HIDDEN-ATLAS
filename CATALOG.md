@@ -1,6 +1,20 @@
 # Nationwide catalog
 
-The app serves a versioned, read-only SQLite snapshot through `/api/catalog`. The Antique map requests only the current viewport. At wide zoom levels, the API groups nearby sites, and results are paged independently of the map. The built-in collection stays available if the snapshot or API is unavailable.
+The visitor map, search, and Surprise me use the reviewed records in `collection.js`. The nationwide SQLite snapshot, importer, and legacy records remain available for research. The development server exposes the raw catalog only when explicitly enabled on loopback.
+
+## What earns a pin
+
+Review each candidate against the three public collections. Record the evidence for its original use and present condition, link exposition structures to their fair, and label structures Standing, Altered, Relocated, Rebuilt, Demolished, or Unverified. An unresolved structure needs a specific sourced question about its date, builder, or original use. Missing dates, façade details, and imported tags are insufficient. Ordinary churches and private homes require a documented collection tie. Omit all street addresses and exact coordinates for private homes from the reviewed data, including free-text claims and aliases. A private home with a documented tie can appear as a dossier without a pin. Demolished pins appear when visitors switch to the Then layer. Their dossiers are also available from linked fair records.
+
+## Fairs research queue
+
+The St. Louis dossier is the first published milestone. These candidates remain research leads until their structures, present condition, and location are documented.
+
+1. Fair Park, Dallas. Research the 1936 Texas Centennial Exposition and the Hall of State. [Dallas Historical Society](https://www.dallashistory.org/hall-of-state/)
+2. San Antonio. Research HemisFair ’68 and its surviving exposition buildings. [UTSA Institute of Texan Cultures](https://texancultures.utsa.edu/history)
+3. Exposition Park, Los Angeles. Identify the specific event and structures shown in this separate archival record. [Los Angeles Public Library photograph](https://tessa2.lapl.org/digital/collection/photos/id/96109/)
+4. New Orleans. Research the 1984 Louisiana World Exposition and individual former structures as a separate fair. [Historic New Orleans Collection](https://hnoc.org/publishing/first-draft/stories-behind-16-lost-new-orleans-landmarks)
+5. London, 1908. Keep the Franco-British Exhibition as its own research lead. [Smithsonian archival collection](https://collections.si.edu/search/detail/ead_collection%3Asova-nmah-ac-0519?print=yes)
 
 ## Refresh the snapshot
 
@@ -8,7 +22,7 @@ Install Python 3, GDAL's `ogr2ogr`, and Node.js 24. From the repository root:
 
 ```sh
 python3 scripts/import-catalog.py --review .catalog-cache/review.csv
-npm run dev
+ATLAS_RESEARCH_CATALOG=1 npm run dev
 ```
 
 Open `http://127.0.0.1:4173`. Check `/api/catalog?meta=1` for counts by source and state. Review the CSV for records that may describe the same location. The report contains source IDs and the matching reason. The snapshot is replaced atomically after the source and SQLite integrity checks pass. Commit the updated compressed snapshot on a preview branch for review.
