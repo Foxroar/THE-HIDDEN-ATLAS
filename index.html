@@ -231,7 +231,7 @@ main {
   border-radius: 45%; box-shadow: 0 0 12px var(--category-color);
 }
 /* Antique markers use small inked seals that stay legible on parchment. */
-.map-symbol, .offline-pin .map-symbol { display: none; }
+.map-symbol, .offline-pin .map-symbol { display: inline; }
 [data-active-layer="antique"] [data-category="exposition"] { --marker-ink: #693b22; }
 [data-active-layer="antique"] [data-category="fort"] { --marker-ink: #7a302b; }
 [data-active-layer="antique"] [data-category="mound"] { --marker-ink: #554365; }
@@ -362,6 +362,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
         <button id="hiking-trails" class="layer" type="button" aria-pressed="false" disabled>Hiking trails</button>
         <a href="https://apps.nationalmap.gov/viewer/" target="_blank" rel="noopener" class="layer">USGS LiDAR ↗</a>
       </div>
+      <span class="meta" aria-label="Map legend">★ Capitol · ✦ Exposition building · ⚖ Courthouse · ✉ Post office · ▥ Federal · ▤ Municipal · ? Unresolved</span>
       <a class="map-discover" href="#discovery-heading">Find a story ↓</a>
     </div>
     <div class="map-frame">
@@ -469,7 +470,7 @@ function persistNotebook() {
 let map, tileLayer;const hasLeaflet=typeof window.L!=='undefined';
 const tiles={antique:{url:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',options:{attribution:'© OpenStreetMap contributors',maxZoom:19}},street:{url:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',options:{attribution:'© OpenStreetMap contributors',maxZoom:19}},satellite:{url:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',options:{attribution:'Imagery © Esri and contributors',maxZoom:18}},terrain:{url:'https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}',options:{attribution:'Hillshade © Esri and contributors; not raw LiDAR',maxZoom:16}}};
 function offlineMap(){const el=$('map');el.innerHTML=`<svg class="offline-map" viewBox="0 0 850 560" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Simplified map of the contiguous United States with selectable historical sites"><rect class="water" width="850" height="560"/><g>${Array.from({length:12},(_,i)=>`<path class="gridline" d="M ${i*80} 0 V 560 M 0 ${i*55} H 850"/>`).join('')}</g><path class="land" d="M 65 105 L 142 118 206 134 274 146 332 151 393 156 447 163 505 160 560 142 601 129 640 115 676 99 718 88 747 107 752 135 735 159 725 186 740 201 714 226 690 249 681 276 668 303 643 318 632 356 604 371 588 416 563 440 536 414 518 380 482 363 451 356 420 355 396 347 370 344 347 342 320 336 295 327 275 319 246 303 216 284 196 259 177 235 155 209 135 182 104 160 83 135 Z"/><text x="320" y="78" class="atlas-label">The American Collection</text><g id="offlinePins"></g></svg>`;}
-const markerSymbols = {exposition: '✦', civic: 'Ⅱ', unresolved: '?'};
+
 const dossierPanel = $('dossier-panel');
 const collectionPanel = dossierPanel.parentElement;
 
@@ -482,7 +483,7 @@ function renderOfflinePins(found) {
       data-category="${site.cat}" data-offline-id="${site.id}" role="button" tabindex="0"
       aria-label="${esc(site.name)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})">
       <circle r="7"/><text class="map-symbol" text-anchor="middle" y="3.5"
-        aria-hidden="true">${markerSymbols[site.cat]}</text><title>${esc(site.name)}</title></g>`;
+        aria-hidden="true">${AtlasCollection.symbolFor(site)}</text><title>${esc(site.name)}</title></g>`;
   }).join('');
   pins.onclick = event => {
     const pin = event.target.closest('[data-offline-id]');
@@ -542,7 +543,7 @@ if (hasLeaflet) {
 function addSiteMarker(site) {
   const icon = L.divIcon({
     className: '',
-    html: `<span class="pin" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${markerSymbols[site.cat]}</span></span>`,
+    html: `<span class="pin" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${AtlasCollection.symbolFor(site)}</span></span>`,
     iconSize: [24, 24]
   });
   const marker = L.marker([site.lat, site.lng], {icon, title: site.name}).addTo(map);

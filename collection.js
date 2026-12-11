@@ -45,6 +45,31 @@ const AtlasCollection = (() => {
     }
   ];
 
+  const capitols = [
+    ['ca', 'California', 'Sacramento', 38.5767, -121.4934, '1869', 'https://capitolmuseum.ca.gov/'],
+    ['tx', 'Texas', 'Austin', 30.2747, -97.7404, '1888', 'https://tspb.texas.gov/prop/tc/tc/capitol.html'],
+    ['co', 'Colorado', 'Denver', 39.7393, -104.9849, '1894', 'https://capitol.colorado.gov/'],
+    ['ut', 'Utah', 'Salt Lake City', 40.7774, -111.8882, '1916', 'https://utahstatecapitol.utah.gov/'],
+    ['mn', 'Minnesota', 'Saint Paul', 44.9552, -93.1022, '1905', 'https://www.mnhs.org/capitol'],
+    ['wi', 'Wisconsin', 'Madison', 43.0747, -89.3842, '1917', 'https://capitol.wisconsin.gov/'],
+    ['ia', 'Iowa', 'Des Moines', 41.5912, -93.6039, '1886', 'https://www.legis.iowa.gov/resources/tourCapitol'],
+    ['ks', 'Kansas', 'Topeka', 39.0480, -95.6780, '1903', 'https://www.kshs.org/p/kansas-state-capitol/18603'],
+    ['pa', 'Pennsylvania', 'Harrisburg', 40.2644, -76.8836, '1906', 'https://www.pacapitol.com/'],
+    ['ma', 'Massachusetts', 'Boston', 42.3588, -71.0638, '1798', 'https://www.sec.state.ma.us/divisions/state-house-tours/'],
+    ['va', 'Virginia', 'Richmond', 37.5388, -77.4339, '1788', 'https://virginiacapitol.gov/'],
+    ['wa', 'Washington', 'Olympia', 47.0358, -122.9057, '1928', 'https://des.wa.gov/services/facilities-and-leasing-management/capitol-campus']
+  ];
+  for (const [id, state, city, lat, lng, year, url] of capitols) {
+    const sources = [[state + ' official capitol visitor information', url]];
+    records.push({
+      id: id + '-capitol', kind: 'structure', cat: 'civic', reviewed: true,
+      civicUse: 'capitol', name: state + ' State Capitol', place: city + ', ' + state,
+      year, status: 'Standing', lat, lng,
+      then: {text: 'Built as the seat of ' + state + ' state government.', sources},
+      now: {text: 'The historic capitol remains a state government building with public visitor information provided by its official steward.', sources}
+    });
+  }
+
   const civicUses = new Set(['capitol', 'courthouse', 'post office', 'federal building', 'municipal building']);
   function hasEvidence(claim) {
     return Boolean(claim?.text?.trim() && claim.sources?.some(([label, url]) => label && /^https:\/\//.test(url)));
@@ -84,7 +109,12 @@ const AtlasCollection = (() => {
       && (site.status === 'Demolished') === thenLayer);
   }
 
-  return {sites, byId, randomSites, isEligible, searchSites, mapSites};
+  const structureSymbols = {'capitol': '★', 'courthouse': '⚖', 'post office': '✉', 'federal building': '▥', 'municipal building': '▤'};
+  function symbolFor(site) {
+    return structureSymbols[site.civicUse] || (site.cat === 'exposition' ? '✦' : '?');
+  }
+
+  return {symbolFor, sites, byId, randomSites, isEligible, searchSites, mapSites};
 })();
 
 if (typeof module !== 'undefined') module.exports = AtlasCollection;
