@@ -62,6 +62,7 @@ try:
             break
         time.sleep(1)
     assert js("return document.title.includes('Hidden Atlas') && document.querySelector('#coverage').textContent.includes('reviewed')")
+    assert js("return getComputedStyle(document.querySelector('#expand-view')).display === 'none'")
     Path(mode).write_bytes(base64.b64decode(command(sid+'/screenshot')))
     click('.cluster-count')
     assert js("return document.querySelector('#map-members').open && document.querySelectorAll('[data-member]').length > 1")
