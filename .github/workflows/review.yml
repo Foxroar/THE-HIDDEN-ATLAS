@@ -67,7 +67,9 @@ jobs:
       - name: Compare preview with review ZIP and exercise Safari signed out
         run: |
           sudo safaridriver --enable
-          safaridriver -p 4444 &
+          safaridriver -p 4444 > "$RUNNER_TEMP/safaridriver.log" 2>&1 &
+          driver_pid=$!
+          trap 'kill "$driver_pid" 2>/dev/null || true' EXIT
           python3 scripts/check-safari.py https://the-hidden-atlas-git-feature-regional-discovery-foxroarstudios.vercel.app "$GITHUB_SHA" runnable safari-preview.png
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

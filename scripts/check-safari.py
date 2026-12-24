@@ -68,10 +68,14 @@ try:
     assert js("return document.querySelector('#map-members').open && document.querySelectorAll('[data-member]').length > 1")
     click('[data-member]')
     assert js("return !!document.querySelector('#dossier h2')")
+    card_id = js("return current.id")
     click('#bookmark')
+    assert js("return JSON.parse(localStorage.getItem(notebookKey)).includes(current.id)")
     command(sid+'/refresh', {})
-    click('#saved')
-    assert js("return document.querySelectorAll('#list .entry').length === 1")
+    # SafariDriver can stall on a pointer click immediately after a refresh while
+    # third-party tiles finish loading. Activate the same notebook control in the DOM.
+    js("document.querySelector('#saved').click()")
+    assert js("return document.querySelector('#list .entry')?.dataset.id") == card_id
     print('Safari', session['capabilities'].get('browserVersion'), 'passed cluster, card and saved-notebook checks.')
 finally:
     command(sid, method='DELETE')
