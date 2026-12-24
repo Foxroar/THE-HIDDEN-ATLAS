@@ -317,6 +317,23 @@ p, .detail ul { line-height: 1.6; }
 .calc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .calc label { font-size: 12px; color: var(--muted); }
 .calc input { margin-top: 5px; }
+
+/* A site-specific exhibit; photos retain their full frame and native aspect. */
+.visual-exhibit { margin: 18px 0 6px; }
+.visual-exhibit h3 { margin-bottom: 4px; }
+.visual-exhibit > p { margin: 6px 0 12px; color: var(--muted); font-size: 13px; }
+.visual-pair { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: 12px; }
+.visual-card { min-width: 0; margin: 0; background: #111b28; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.visual-card a.visual-photo { display: block; min-height: 44px; background: #0a1019; }
+.visual-card img { display: block; width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
+.visual-card figcaption { padding: 12px; color: var(--paper); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.visual-date { display: block; color: var(--gold); font: 600 12px/1.5 var(--mono); letter-spacing: .055em; text-transform: uppercase; }
+.visual-view { display: block; color: var(--paper); font: 500 17px/1.35 Georgia, serif; margin: 5px 0; }
+.visual-card p { font-size: 13px; margin: 8px 0; }
+.visual-card .visual-credit { color: var(--muted); font-size: 12px; }
+.visual-card .links { gap: 6px; }
+.visual-card .links a { min-height: 44px; display: flex; align-items: center; overflow-wrap: anywhere; }
+
 footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 11px; border-top: 1px solid var(--line); line-height: 1.55; }
 @media (max-width: 900px), (max-height: 500px) and (orientation: landscape) {
   main { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-top: 12px; }
@@ -620,7 +637,7 @@ function select(id, {fromMap = false} = {}) {
   current = site;
   notebook = false;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const destination = fromMap ? mapShell : collectionPanel;
+  const destination = (fromMap || site.visualExhibit) ? mapShell : collectionPanel;
   if (dossierPanel.parentElement !== destination) destination.append(dossierPanel);
   dossierPanel.open = true;
   render();
@@ -690,6 +707,28 @@ function render() {
   renderDossier();
 }
 
+function renderVisualExhibit(exhibit) {
+  if (!exhibit) return '';
+  return `<section class="visual-exhibit" aria-labelledby="visual-exhibit-heading">
+    <h3 id="visual-exhibit-heading">Then / Now · archival photographs</h3>
+    <p>${esc(exhibit.note)}</p>
+    <div class="visual-pair">${exhibit.cards.map(card => `
+      <figure class="visual-card">
+        <a class="visual-photo" href="${esc(card.src)}" target="_blank" rel="noopener"
+          aria-label="Enlarge ${esc(card.era)} photograph, ${esc(card.date)}">
+          <img src="${esc(card.src)}" alt="${esc(card.alt)}" width="${card.width}" height="${card.height}" decoding="async">
+        </a>
+        <figcaption>
+          <span class="visual-date">${esc(card.era)} · ${esc(card.date)}</span>
+          <strong class="visual-view">${esc(card.view)}</strong>
+          <p>${esc(card.caption)}</p>
+          <p class="visual-credit">${esc(card.credit)} · ${esc(card.treatment)}</p>
+          ${sourceLinks([card.source, card.rights])}
+        </figcaption>
+      </figure>`).join('')}</div>
+  </section>`;
+}
+
 function renderDossier() {
   if (!current) return;
   const site = current;
@@ -701,6 +740,7 @@ function renderDossier() {
     <h2>${esc(site.name)}</h2>
     <p class="meta">${esc(site.place)}</p>
     <button class="btn" id="bookmark" type="button">${saved.has(site.id) ? '★ Saved' : '☆ Save to notebook'}</button>
+    ${renderVisualExhibit(site.visualExhibit)}
     ${claim('Then', site.then)}
     ${claim('Now', site.now)}
     ${site.question ? claim('Open question', site.question) : ''}
