@@ -2,7 +2,7 @@
 
 const AtlasCollection = (() => {
   const timeline = ['Library of Congress fair timeline', 'https://guides.loc.gov/chronicling-america-worlds-fair-st-louis'];
-  const museum = ['Saint Louis Art Museum building history', 'https://www.slam.org/blog/art-in-the-architecture-from-festival-hall-to-the-farrell-auditorium/'];
+  const museum = ['Saint Louis Art Museum architectural history (2024)', 'https://www.slam.org/blog/art-in-the-architecture-more-than-20-medallions-of-influential-artists-adorn-museum-facade/'];
   const plan = ['Library of Congress 1904 fair ground plan', 'https://www.loc.gov/item/2007633932/'];
   const capitol = ['Architect of the Capitol building history', 'https://www.aoc.gov/explore-capitol-campus/buildings-grounds/united-states-capitol'];
   const statuses = new Set(['Standing', 'Altered', 'Relocated', 'Rebuilt', 'Demolished', 'Unverified']);
@@ -26,6 +26,31 @@ const AtlasCollection = (() => {
       then: {text: 'The Palace displayed fine art at the Louisiana Purchase Exposition. A permanent central building was flanked by temporary exhibition wings.', sources: [museum, plan]},
       now: {text: 'The permanent central building survives as the Saint Louis Art Museum. The fair’s temporary wings were removed. The museum’s present additions belong to its later building history.', sources: [museum]},
       archival: [plan],
+      visualExhibit: {
+        note: 'These are real photographs from different viewpoints, not an aligned before/after overlay. Compare the fair-era complex with the later main building. The photographs alone cannot establish which wings were removed; the museum’s architectural history supplies that evidence.',
+        cards: [
+          {
+            era: 'Then', date: '1904', view: 'East view of the completed palace',
+            src: '/assets/stl-palace-1904.jpg', width: 1280, height: 1011,
+            alt: 'Sepia 1904 photograph looking west along the Palace of Fine Arts, with fair visitors and a Ferris wheel in the distance.',
+            caption: 'The Palace during the exposition; the long exhibition complex and distant Ferris wheel appear in the same period view.',
+            credit: 'Official Photographic Company · Missouri History Museum, N25565 / record 147588',
+            source: ['Archival photograph record', "https://commons.wikimedia.org/wiki/File:View_of_the_completed_Palace_of_Fine_Arts_at_the_1904_World%27s_Fair.jpg"],
+            rights: ['Public domain in the U.S. (copyright 1904; Commons rights record)', "https://commons.wikimedia.org/wiki/File:View_of_the_completed_Palace_of_Fine_Arts_at_the_1904_World%27s_Fair.jpg#Licensing"],
+            treatment: 'Wikimedia’s reduced-size copy; no reconstruction or colorization.'
+          },
+          {
+            era: 'Now', date: '21 October 2018', view: 'North façade of Saint Louis Art Museum',
+            src: '/assets/stl-palace-2018.jpg', width: 1200, height: 900,
+            alt: 'Color 2018 photograph of the Saint Louis Art Museum entrance, with its arched upper window, columns, sculptures and temporary work barriers.',
+            caption: 'The surviving central building’s north entrance as photographed in 2018. This is a dated later view, not a live photograph.',
+            credit: 'Perpigfr · Wikimedia Commons',
+            source: ['Photograph and creator record', 'https://commons.wikimedia.org/wiki/File:Saint_Louis_Art_Museum_(SLAM).jpg'],
+            rights: ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'],
+            treatment: 'Original file, unmodified.'
+          }
+        ]
+      },
       structureIds: ['stl-palace-wings']
     },
     {

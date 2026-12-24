@@ -18,9 +18,9 @@ createServer((req, res) => {
     res.setHeader('Content-Type', 'text/javascript; charset=utf-8');
     return createReadStream(path.join(root, 'collection.js')).pipe(res);
   }
-  if (pathname === '/assets/crystal-palace.jpg') {
+  if (['/assets/crystal-palace.jpg', '/assets/stl-palace-1904.jpg', '/assets/stl-palace-2018.jpg'].includes(pathname)) {
     res.setHeader('Content-Type', 'image/jpeg');
-    return createReadStream(path.join(root, 'assets', 'crystal-palace.jpg')).pipe(res);
+    return createReadStream(path.join(root, 'assets', path.basename(pathname))).pipe(res);
   }
   res.statusCode = 404;
   res.end('Not found');
