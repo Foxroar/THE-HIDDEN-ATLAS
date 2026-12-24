@@ -734,13 +734,13 @@ function renderVisualExhibit(exhibit) {
 }
 
 function renderDiscoveryPath(site) {
-  const stops = ['stlouis', 'stl-palace', 'stl-palace-wings'];
+  const stops = AtlasCollection.discoveryPath;
   const position = stops.indexOf(site.id);
   if (position < 0) return '';
   const questions = [
-    'Start with the dated fair record: distinguish the 1903 dedication from the 1904 public opening, then follow the ground plan to the Palace.',
-    'Compare the permanent center with the temporary exhibition wings. Use the museum history for the survival claim; the 1904 and 2018 photographs show different viewpoints.',
-    'Separate the removed wings from the surviving center. The marker locates the Palace complex, not a surveyed outline of either wing.'
+    'Begin at the surviving Palace. Compare its permanent center with the temporary exhibition wings using the museum history.',
+    'Follow the documented wings into the fairground record. The marker locates the Palace complex, not a surveyed wing footprint.',
+    'Read the 1904 ground plan alongside the fair chronology: the 1903 dedication and 1904 public opening describe the same exposition.'
   ];
   return `<section class="discovery-path" aria-labelledby="discovery-heading">
     <h3 id="discovery-heading">Discovery path · What survived the 1904 fair?</h3>
@@ -748,9 +748,13 @@ function renderDiscoveryPath(site) {
     <p>${questions[position]}</p>
     <nav class="connections" aria-label="St. Louis discovery stops">${stops.map((id, i) =>
       `<button class="connection" data-jump="${id}" ${id === site.id ? 'aria-current="step"' : ''}>${i + 1}. ${esc(sitesById.get(id).name)}</button>`).join('')}</nav>
-    <details><summary>Evidence and open questions</summary>
+    ${AtlasCollection.relationsFor(site.id).map(relation => `<p><strong>${esc(relation.type)}</strong> · 1904<br>${esc(relation.text)}</p>${sourceLinks(relation.sources)}`).join('')}
+    <details><summary>Evidence ledger and open questions</summary>
+      <p><strong>Observed:</strong> the dated photographs present different viewpoints; no dimensions or aligned footprint have been measured here.</p>
+      <p><strong>Documented:</strong> the relationships above come from the museum steward’s account and the archival fair plan (Library of Congress item 2007633932). Repeating that account is not independent corroboration.</p>
+      <p><strong>Interpretation:</strong> this path groups records to help investigate survival and change; it makes no claim of shared architectural lineage.</p>
       <p>The claims below cite the Library of Congress fair chronology, the 1904 ground plan, and the museum’s 2024 architectural history. The later photograph is dated 21 October 2018; it is not a current condition survey.</p>
-      <p>Unknown here: exact wing removal dates and surveyed wing footprints. A similar dome or geometric form would be a resemblance only, not evidence of shared origins or influence. No second-structure connection is established by this path.</p>
+      <p>Unknown: exact wing removal dates and surveyed wing footprints. A similar dome or geometric form would be a resemblance only, not evidence of shared origins or influence. No second-structure connection is established by this path.</p>
     </details>
   </section>`;
 }

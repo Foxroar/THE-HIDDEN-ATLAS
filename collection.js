@@ -139,7 +139,15 @@ const AtlasCollection = (() => {
     return structureSymbols[site.civicUse] || (site.cat === 'exposition' ? '✦' : '?');
   }
 
-  return {symbolFor, sites, byId, randomSites, isEligible, searchSites, mapSites};
+  const discoveryPath = ['stl-palace', 'stl-palace-wings', 'stlouis'];
+  const relations = [
+    {from: 'stl-palace', to: 'stl-palace-wings', type: 'Documented architectural relationship', text: 'In 1904, temporary wings flanked the permanent central building and together formed the Palace of Fine Arts.', sources: [museum]},
+    {from: 'stl-palace-wings', to: 'stlouis', type: 'Documented shared event', text: 'The Palace complex provided fine-art exhibition space at the 1904 Louisiana Purchase Exposition.', sources: [museum, plan]}
+  ];
+  function relationsFor(id) {
+    return relations.filter(relation => relation.from === id || relation.to === id);
+  }
+  return {discoveryPath, relationsFor, symbolFor, sites, byId, randomSites, isEligible, searchSites, mapSites};
 })();
 
 if (typeof module !== 'undefined') module.exports = AtlasCollection;
