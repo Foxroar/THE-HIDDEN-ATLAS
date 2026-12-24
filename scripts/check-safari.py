@@ -2,14 +2,13 @@
 import base64
 import hashlib
 import json
-import os
 from pathlib import Path
 import sys
 import time
 import urllib.request
 from urllib.error import URLError
 
-preview, sha, artifact, screenshot = sys.argv[1:]
+preview, sha, artifact, mode = sys.argv[1:]
 if not preview.startswith('https://the-hidden-atlas-') or not preview.endswith('-foxroarstudios.vercel.app'):
     raise ValueError('Expected the Atlas review deployment')
 
@@ -36,6 +35,9 @@ for path in files:
         raise ValueError('Preview differs from ZIP at ' + str(path.relative_to(root)))
 print(f'Anonymous preview matches {len(files)} ZIP files at {sha}', flush=True)
 
+if mode == '--verify-only':
+    sys.exit(0)
+
 driver = 'http://127.0.0.1:4444'
 def command(path, data=None, method=None):
     request = urllib.request.Request(driver + path, method=method,
@@ -60,7 +62,7 @@ try:
             break
         time.sleep(1)
     assert js("return document.title.includes('Hidden Atlas') && document.querySelector('#coverage').textContent.includes('reviewed')")
-    Path(screenshot).write_bytes(base64.b64decode(command(sid+'/screenshot')))
+    Path(mode).write_bytes(base64.b64decode(command(sid+'/screenshot')))
     click('.cluster-count')
     assert js("return document.querySelector('#map-members').open && document.querySelectorAll('[data-member]').length > 1")
     click('[data-member]')
