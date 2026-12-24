@@ -83,3 +83,21 @@ test('one documented visual exhibit is attached to the Palace without changing t
   assert.match(html, /alt="\$\{esc\(card.alt\)\}"/);
   assert.match(html, /sourceLinks\(\[card.source, card.rights\]\)/);
 });
+
+test('shared geometry never creates a documented relationship or a public home pin', () => {
+  const {relationsFor, discoveryPath} = require('../collection');
+  const capitol = {...byId.get('us-capitol'), geometry: 'dome'};
+  const california = {...byId.get('ca-capitol'), geometry: 'dome'};
+  assert.ok(capitol.then.sources.length && california.then.sources.length);
+  assert.deepEqual(relationsFor(capitol.id), []);
+  assert.deepEqual(relationsFor(california.id), []);
+  assert.deepEqual(discoveryPath, ['stl-palace', 'stl-palace-wings', 'stlouis']);
+  for (const id of discoveryPath) {
+    for (const relation of relationsFor(id)) {
+      assert.ok(relation.sources.length);
+      assert.match(relation.type, /^Documented (architectural relationship|shared event)$/);
+    }
+  }
+  assert.deepEqual(mapSites([{...capitol, privateHome: true}], false), []);
+  assert.ok(mapSites(sites, false).every(site => !site.privateHome));
+});

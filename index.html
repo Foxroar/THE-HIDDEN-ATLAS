@@ -318,6 +318,10 @@ p, .detail ul { line-height: 1.6; }
 .calc label { font-size: 12px; color: var(--muted); }
 .calc input { margin-top: 5px; }
 
+.discovery-path { margin: 18px 0; padding: 16px; border: 1px solid var(--gold); border-radius: 12px; }
+.discovery-path [aria-current="step"] { border: 2px solid var(--gold); }
+.discovery-path summary { cursor: pointer; margin-top: 14px; }
+
 /* A site-specific exhibit; photos retain their full frame and native aspect. */
 .visual-exhibit { margin: 18px 0 6px; }
 .visual-exhibit h3 { margin-bottom: 4px; }
@@ -729,6 +733,32 @@ function renderVisualExhibit(exhibit) {
   </section>`;
 }
 
+function renderDiscoveryPath(site) {
+  const stops = AtlasCollection.discoveryPath;
+  const position = stops.indexOf(site.id);
+  if (position < 0) return '';
+  const questions = [
+    'Begin at the surviving Palace. Compare its permanent center with the temporary exhibition wings using the museum history.',
+    'Follow the documented wings into the fairground record. The marker locates the Palace complex, not a surveyed wing footprint.',
+    'Read the 1904 ground plan alongside the fair chronology: the 1903 dedication and 1904 public opening describe the same exposition.'
+  ];
+  return `<section class="discovery-path" aria-labelledby="discovery-heading">
+    <h3 id="discovery-heading">Discovery path · What survived the 1904 fair?</h3>
+    <p class="meta">Stop ${position + 1} of 3 · St. Louis</p>
+    <p>${questions[position]}</p>
+    <nav class="connections" aria-label="St. Louis discovery stops">${stops.map((id, i) =>
+      `<button class="connection" data-jump="${id}" ${id === site.id ? 'aria-current="step"' : ''}>${i + 1}. ${esc(sitesById.get(id).name)}</button>`).join('')}</nav>
+    ${AtlasCollection.relationsFor(site.id).map(relation => `<p><strong>${esc(relation.type)}</strong> · 1904<br>${esc(relation.text)}</p>${sourceLinks(relation.sources)}`).join('')}
+    <details><summary>Evidence ledger and open questions</summary>
+      <p><strong>Observed:</strong> the dated photographs present different viewpoints; no dimensions or aligned footprint have been measured here.</p>
+      <p><strong>Documented:</strong> the relationships above come from the museum steward’s account and the archival fair plan (Library of Congress item 2007633932). Repeating that account is not independent corroboration.</p>
+      <p><strong>Interpretation:</strong> this path groups records to help investigate survival and change; it makes no claim of shared architectural lineage.</p>
+      <p>The claims below cite the Library of Congress fair chronology, the 1904 ground plan, and the museum’s 2024 architectural history. The later photograph is dated 21 October 2018; it is not a current condition survey.</p>
+      <p>Unknown: exact wing removal dates and surveyed wing footprints. A similar dome or geometric form would be a resemblance only, not evidence of shared origins or influence. No second-structure connection is established by this path.</p>
+    </details>
+  </section>`;
+}
+
 function renderDossier() {
   if (!current) return;
   const site = current;
@@ -740,6 +770,7 @@ function renderDossier() {
     <h2>${esc(site.name)}</h2>
     <p class="meta">${esc(site.place)}</p>
     <button class="btn" id="bookmark" type="button">${saved.has(site.id) ? '★ Saved' : '☆ Save to notebook'}</button>
+    ${renderDiscoveryPath(site)}
     ${renderVisualExhibit(site.visualExhibit)}
     ${claim('Then', site.then)}
     ${claim('Now', site.now)}
