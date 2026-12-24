@@ -95,7 +95,9 @@ const AtlasCollection = (() => {
     });
   }
 
-  const civicUses = new Set(['capitol', 'courthouse', 'post office', 'federal building', 'municipal building']);
+  records.push(...(typeof module === 'undefined' ? regionalCards : require('./regional/cards').loadCards()));
+
+  const civicUses = new Set(['capitol', 'courthouse', 'post office', 'federal building', 'municipal building', 'school', 'public park building', 'museum', 'library', 'station', 'engineering', 'cultural hall']);
   function hasEvidence(claim) {
     return Boolean(claim?.text?.trim() && claim.sources?.some(([label, url]) => label && /^https:\/\//.test(url)));
   }
@@ -134,7 +136,7 @@ const AtlasCollection = (() => {
       && (site.status === 'Demolished') === thenLayer);
   }
 
-  const structureSymbols = {'capitol': '★', 'courthouse': '⚖', 'post office': '✉', 'federal building': '▥', 'municipal building': '▤'};
+  const structureSymbols = {'capitol': '★', 'courthouse': '⚖', 'post office': '✉', 'federal building': '▥', 'municipal building': '▤', school: '✎', 'public park building': '❧', museum: '▧', library: '▣', station: '⇄', engineering: '⌁', 'cultural hall': '♧'};
   function symbolFor(site) {
     return structureSymbols[site.civicUse] || (site.cat === 'exposition' ? '✦' : '?');
   }
