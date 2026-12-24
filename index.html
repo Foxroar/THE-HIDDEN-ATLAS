@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Hidden Atlas · Field Edition 0.4</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Hidden Atlas · Field Edition 0.4</title><link rel="stylesheet" href="/assets/leaflet/leaflet.css"><style>
 :root {
   color-scheme: dark;
   --bg: #0a1019;
@@ -353,6 +353,11 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
   aside { padding: 12px; }
   .focus-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.map-coverage { padding: 10px 16px; font-size: 14px; }
+.map-coverage [hidden] { display: none; }
+.map-coverage summary { cursor: pointer; padding: 8px 0; }
+.cluster-count { display: grid; place-items: center; width: 34px; height: 34px; border: 2px solid #fbebbd; border-radius: 50%; background: #58412d; color: white; font: bold 14px/1 sans-serif; box-shadow: 0 1px 5px #382e28; }
+.offline-count { fill: white; font: bold 9px sans-serif; }
 </style>
 </head>
 <body>
@@ -383,7 +388,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
         <button id="hiking-trails" class="layer" type="button" aria-pressed="false" disabled>Hiking trails</button>
         <a href="https://apps.nationalmap.gov/viewer/" target="_blank" rel="noopener" class="layer">USGS LiDAR ↗</a>
       </div>
-      <span class="meta" aria-label="Map legend">★ Capitol · ✦ Exposition building · ⚖ Courthouse · ✉ Post office · ▥ Federal · ▤ Municipal · ? Unresolved</span>
+      <span class="meta" aria-label="Map legend">★ Capitol · ✦ Exposition building · ⚖ Courthouse · ✉ Post office · ▥ Federal · ▤ Municipal · ▣ Library · ⇄ Station · ⌁ Engineering · ✎ School · ❧ Park building · ▧ Museum · ♧ Cultural hall · ? Unresolved</span>
       <a class="map-discover" href="#discovery-heading">Find a story ↓</a>
     </div>
     <div class="map-frame">
@@ -395,6 +400,11 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
           <span class="north">N</span><span class="east">E</span><span class="south">S</span><span class="west">W</span>
         </div>
       </div>
+    </div>
+    <div class="map-coverage">
+      <output id="coverage" aria-live="polite"></output>
+      <button class="layer" type="button" id="expand-view" hidden>Expand map area</button>
+      <details id="map-members"><summary>Locations in view</summary><div class="list" id="member-list"></div></details>
     </div>
     <div class="map-status">
       <span class="map-note" id="mapNote" aria-live="polite">18th-century chart styling · Modern OpenStreetMap geography.</span>
@@ -438,7 +448,8 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
   </aside>
 </main>
 <footer>Map pins indicate approximate locations. Sources are linked in each dossier. Map tiles © OpenStreetMap contributors.</footer>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/assets/leaflet/leaflet.js"></script>
+<script src="/regional.js"></script>
 <script src="/collection.js"></script>
 <script>
 const {sites, byId: sitesById, searchSites, mapSites} = AtlasCollection;
@@ -446,6 +457,7 @@ let thenLayer = false;
 const pageSize = 48;
 let resultPage = 0;
 let displayedSites = [];
+let mapCandidates = [];
 
 const $ = id => document.getElementById(id);
 const notebookKey = 'hiddenAtlasSaved02';
@@ -495,28 +507,28 @@ function offlineMap(){const el=$('map');el.innerHTML=`<svg class="offline-map" v
 const dossierPanel = $('dossier-panel');
 const collectionPanel = dossierPanel.parentElement;
 
-function renderOfflinePins(found) {
+function renderOfflinePins(groups) {
   const pins = $('offlinePins');
-  pins.innerHTML = found.map(site => {
+  pins.innerHTML = groups.map((members, index) => {
+    const site = members[0];
     const x = 70 + (site.lng + 125) / 59 * 660;
     const y = 105 + (49 - site.lat) / 25 * 325;
-    return `<g class="offline-pin ${current?.id === site.id ? 'is-selected' : ''}"
-      data-category="${site.cat}" data-offline-id="${site.id}" role="button" tabindex="0"
-      aria-label="${esc(site.name)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})">
-      <circle r="7"/><text class="map-symbol" text-anchor="middle" y="3.5"
-        aria-hidden="true">${AtlasCollection.symbolFor(site)}</text><title>${esc(site.name)}</title></g>`;
+    const label = members.length > 1 ? members.length + ' reviewed locations' : site.name;
+    return `<g class="offline-pin" data-category="${site.cat}" data-group="${index}" role="button"
+      tabindex="0" aria-label="${esc(label)}" transform="translate(${x} ${y})">
+      <circle r="${members.length > 1 ? 11 : 7}"/><text class="map-symbol" text-anchor="middle" y="3.5"
+      aria-hidden="true">${members.length > 1 ? members.length : AtlasCollection.symbolFor(site)}</text><title>${esc(label)}</title></g>`;
   }).join('');
-  pins.onclick = event => {
-    const pin = event.target.closest('[data-offline-id]');
-    if (pin) select(pin.dataset.offlineId, {fromMap: true});
+  const activate = event => {
+    const pin = event.target.closest('[data-group]');
+    if (!pin) return;
+    const members = groups[Number(pin.dataset.group)];
+    if (members.length === 1) select(members[0].id, {fromMap: true});
+    else showMembers(members, true);
   };
+  pins.onclick = activate;
   pins.onkeydown = event => {
-    const pin = event.target.closest('[data-offline-id]');
-    if (pin && (event.key === 'Enter' || event.key === ' ')) {
-      event.preventDefault();
-      select(pin.dataset.offlineId, {fromMap: true});
-      $('dossier-summary').focus();
-    }
+    if (['Enter', ' '].includes(event.key)) { event.preventDefault(); activate(event); }
   };
 }
 const mapShell = document.querySelector('.map-shell');
@@ -533,7 +545,7 @@ const layerNotes = {
   terrain: 'Esri terrain hillshade.'
 };
 if (hasLeaflet) {
-  map = L.map('map', {zoomControl: false}).setView([39, -97], 4);
+  map = L.map('map', {zoomControl: false}).fitBounds([[38.06, -95], [42.01, -87.53]], {padding: [32, 32], maxZoom: 6});
   L.control.zoom({position: 'topright'}).addTo(map);
   L.control.scale().addTo(map);
   const trailsPane = map.createPane('hikingTrails');
@@ -573,12 +585,13 @@ function addSiteMarker(site) {
   marker.bindTooltip(label);
   marker.on('click', () => select(site.id, {fromMap: true}));
   markers.set(site.id, marker);
+  marker.getElement()?.querySelector('.pin')?.classList.toggle('is-selected', current?.id === site.id);
   return marker;
 }
 
 function frameResults() {
   if (!hasLeaflet || !displayedSites.length) return;
-  const points = mapSites(displayedSites, thenLayer).map(site => [site.lat, site.lng]);
+  const points = mapCandidates.map(site => [site.lat, site.lng]);
   if (!points.length) return;
   map.fitBounds(points, {padding: [28, 28], maxZoom: 7});
 }
@@ -691,25 +704,57 @@ function render() {
     </button>`
   ).join('') || '<p class="meta">No matching locations.</p>';
 
-  const candidates = query || category || notebook ? [...found, ...(current ? [current] : [])] : sites;
-  const visibleSites = new Map(mapSites(candidates, thenLayer).map(site => [site.id, site]));
-  if (hasLeaflet) {
-    markers.forEach((marker, id) => {
-      if (!visibleSites.has(id)) {
-        map.removeLayer(marker);
-        markers.delete(id);
-      }
-    });
-    visibleSites.forEach((site, id) => {
-      const marker = markers.get(id) || addSiteMarker(site);
-      marker.getElement()?.querySelector('.pin')?.classList.toggle('is-selected', id === current?.id);
-      marker.setZIndexOffset(id === current?.id ? 1000 : 0);
-    });
-  } else {
-    renderOfflinePins([...visibleSites.values()].filter(site => site.lat >= 24 && site.lat <= 50 && site.lng >= -125 && site.lng <= -66));
-  }
+  mapCandidates = mapSites(found, thenLayer);
+  drawLocations();
   renderDossier();
 }
+
+function showMembers(members, cluster = false) {
+  const panel = $('map-members');
+  panel.hidden = !members.length;
+  panel.querySelector('summary').textContent = cluster
+    ? `Cluster · ${members.length} locations` : `Locations in view (${members.length})`;
+  $('member-list').innerHTML = (cluster && hasLeaflet ? '<button class="btn" id="zoom-group">Zoom to these locations</button>' : '')
+    + members.map(site => `<button type="button" class="entry" data-member="${site.id}">
+      <strong>${esc(site.name)}</strong><small>${esc(site.place)} · ${esc(site.year)}</small></button>`).join('');
+  if (cluster) {
+    panel.open = true;
+    if (hasLeaflet) $('zoom-group').onclick = () => map.fitBounds(members.map(s => [s.lat, s.lng]), {padding: [36,36], maxZoom: 18});
+    panel.querySelector('summary').focus({preventScroll: true});
+    panel.scrollIntoView({block: 'nearest'});
+  }
+}
+
+function drawLocations() {
+  const bounds = hasLeaflet && map.getBounds();
+  const groups = visibleGroups(regionalIndex, mapCandidates, hasLeaflet ? map.getZoom() : 4,
+    site => hasLeaflet ? bounds.contains([site.lat, site.lng]) : true);
+  const members = groups.flat();
+  $('coverage').textContent = members.length
+    ? `${members.length} reviewed ${members.length === 1 ? 'location' : 'locations'} on this map`
+    : 'No reviewed locations here yet';
+  $('expand-view').hidden = members.length > 0 || !hasLeaflet || !mapCandidates.length;
+  showMembers(members);
+  if (!hasLeaflet) return renderOfflinePins(groups);
+  markers.forEach(marker => map.removeLayer(marker));
+  markers.clear();
+  for (const group of groups) {
+    if (group.length === 1) { addSiteMarker(group[0]); continue; }
+    const count = group.length;
+    const title = count + ' reviewed locations';
+    const center = L.latLngBounds(group.map(site => [site.lat, site.lng])).getCenter();
+    const icon = L.divIcon({className: '', html: `<span class="cluster-count">${count}</span>`, iconSize: [34,34]});
+    const marker = L.marker(center, {icon, title, alt: title}).addTo(map);
+    marker.on('click', () => showMembers(group, true));
+    markers.set('cluster-' + group[0].id, marker);
+  }
+}
+$('member-list').addEventListener('click', event => {
+  const entry = event.target.closest('[data-member]');
+  if (entry) select(entry.dataset.member, {fromMap: true});
+});
+$('expand-view').onclick = () => map.fitBounds(mapCandidates.map(s => [s.lat,s.lng]), {padding: [28,28], maxZoom: 10});
+if (hasLeaflet) map.on('moveend', drawLocations);
 
 function renderVisualExhibit(exhibit) {
   if (!exhibit) return '';
@@ -766,12 +811,13 @@ function renderDossier() {
     .map(id => sitesById.get(id)).filter(Boolean);
   const claim = (heading, entry) => `<h3>${heading}</h3><p>${esc(entry.text)}</p>${sourceLinks(entry.sources)}`;
   $('dossier').innerHTML = `
-    <div class="eyebrow">${esc(site.status || 'Fair')} · ${esc(site.year)}</div>
+    <div class="eyebrow">${site.tier ? esc(site.tier) + ' · ' : ''}${esc(site.status || 'Fair')} · ${esc(site.year)}</div>
     <h2>${esc(site.name)}</h2>
     <p class="meta">${esc(site.place)}</p>
     <button class="btn" id="bookmark" type="button">${saved.has(site.id) ? '★ Saved' : '☆ Save to notebook'}</button>
     ${renderDiscoveryPath(site)}
     ${renderVisualExhibit(site.visualExhibit)}
+    ${site.tier ? `<p class="meta">${esc(site.civicUse)} · Approximate property location. Visitor access is unverified.</p>` : ''}
     ${claim('Then', site.then)}
     ${claim('Now', site.now)}
     ${site.question ? claim('Open question', site.question) : ''}

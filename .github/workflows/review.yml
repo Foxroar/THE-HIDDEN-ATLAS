@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '24'
-      - run: node --test scripts/collection.test.js
+      - run: node --test scripts/*.test.js
       - run: npm run build
       - name: Verify runnable build and record commit
         run: |
@@ -27,3 +27,51 @@ jobs:
           name: hidden-atlas-${{ github.sha }}
           path: public/
           if-no-files-found: error
+  anonymous-preview:
+    if: github.ref == 'refs/heads/feature/regional-discovery'
+    needs: review
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      PREVIEW: https://the-hidden-atlas-git-feature-regional-discovery-foxroarstudios.vercel.app
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: hidden-atlas-${{ github.sha }}
+          path: runnable
+      - name: Compare signed-out deployment and downloaded ZIP
+        run: python3 scripts/check-safari.py "$PREVIEW" "$GITHUB_SHA" runnable --verify-only
+      - name: Capture the running review
+        run: google-chrome --headless --no-sandbox --hide-scrollbars --window-size=1280,960 --virtual-time-budget=8000 --screenshot=atlas-preview.png "$PREVIEW"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: atlas-preview-${{ github.sha }}
+          path: atlas-preview.png
+          if-no-files-found: error
+  safari:
+    if: github.ref == 'refs/heads/feature/regional-discovery'
+    needs: review
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: hidden-atlas-${{ github.sha }}
+          path: runnable
+      - name: Compare preview with review ZIP and exercise Safari signed out
+        run: |
+          sudo safaridriver --enable
+          safaridriver -p 4444 > "$RUNNER_TEMP/safaridriver.log" 2>&1 &
+          driver_pid=$!
+          trap 'kill "$driver_pid" 2>/dev/null || true' EXIT
+          python3 scripts/check-safari.py https://the-hidden-atlas-git-feature-regional-discovery-foxroarstudios.vercel.app "$GITHUB_SHA" runnable safari-preview.png
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: safari-preview-${{ github.sha }}
+          path: safari-preview.png

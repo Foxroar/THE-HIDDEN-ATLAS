@@ -1,0 +1,16 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const {sites, mapSites} = require('../collection');
+const {buildIndex} = require('../regional/index');
+const review = sites.filter(site => site.tier === 'Location card');
+const root = path.join(__dirname, '..');
+const out = path.join(root, 'public');
+fs.mkdirSync(out, {recursive: true});
+for (const name of ['collection.js', 'index.html']) fs.copyFileSync(path.join(root, name), path.join(out, name));
+fs.cpSync(path.join(root, 'assets'), path.join(out, 'assets'), {recursive: true});
+const index = buildIndex([...mapSites(sites, false), ...mapSites(sites, true)]);
+const asset = 'const regionalCards = ' + JSON.stringify(review) + ';\nconst regionalIndex = ' + JSON.stringify(index) + ';\n';
+fs.writeFileSync(path.join(out, 'regional.js'), asset + fs.readFileSync(path.join(root, 'regional/index.js'), 'utf8'));
+const sha = process.env.VERCEL_GIT_COMMIT_SHA || process.env.GITHUB_SHA;
+if (sha && /^[\da-f]{40}$/.test(sha)) fs.writeFileSync(path.join(out, 'COMMIT.txt'), sha + '\n');

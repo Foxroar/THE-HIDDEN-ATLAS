@@ -74,9 +74,9 @@ test('one documented visual exhibit is attached to the Palace without changing t
     assert.equal(bytes.readUInt16BE(0), 0xffd8);
     assert.ok(bytes.length > 10000);
   }
-  assert.equal(mapSites(sites, false).length, 14);
+  assert.equal(mapSites(sites.filter(site => !site.tier), false).length, 14);
   assert.deepEqual(mapSites(sites, true).map(site => site.id), ['stl-palace-wings']);
-  assert.equal(sites.length, 16);
+  assert.equal(sites.filter(site => !site.tier).length, 16);
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
   assert.match(html, /renderVisualExhibit\(site.visualExhibit\)/);
   assert.match(html, /\(fromMap \|\| site.visualExhibit\) \? mapShell : collectionPanel/);
