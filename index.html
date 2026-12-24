@@ -637,7 +637,7 @@ function select(id, {fromMap = false} = {}) {
   current = site;
   notebook = false;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const destination = fromMap ? mapShell : collectionPanel;
+  const destination = (fromMap || site.visualExhibit) ? mapShell : collectionPanel;
   if (dossierPanel.parentElement !== destination) destination.append(dossierPanel);
   dossierPanel.open = true;
   render();

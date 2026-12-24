@@ -79,6 +79,7 @@ test('one documented visual exhibit is attached to the Palace without changing t
   assert.equal(sites.length, 16);
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
   assert.match(html, /renderVisualExhibit\(site.visualExhibit\)/);
+  assert.match(html, /\(fromMap \|\| site.visualExhibit\) \? mapShell : collectionPanel/);
   assert.match(html, /alt="\$\{esc\(card.alt\)\}"/);
   assert.match(html, /sourceLinks\(\[card.source, card.rights\]\)/);
 });
