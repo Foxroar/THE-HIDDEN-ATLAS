@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Hidden Atlas · Field Edition 0.4</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Hidden Atlas · Field Edition 0.4</title><link rel="stylesheet" href="/assets/leaflet/leaflet.css"><style>
 :root {
   color-scheme: dark;
   --bg: #0a1019;
@@ -231,7 +231,7 @@ main {
   border-radius: 45%; box-shadow: 0 0 12px var(--category-color);
 }
 /* Antique markers use small inked seals that stay legible on parchment. */
-.map-symbol, .offline-pin .map-symbol { display: none; }
+.map-symbol, .offline-pin .map-symbol { display: inline; }
 [data-active-layer="antique"] [data-category="exposition"] { --marker-ink: #693b22; }
 [data-active-layer="antique"] [data-category="fort"] { --marker-ink: #7a302b; }
 [data-active-layer="antique"] [data-category="mound"] { --marker-ink: #554365; }
@@ -317,6 +317,27 @@ p, .detail ul { line-height: 1.6; }
 .calc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .calc label { font-size: 12px; color: var(--muted); }
 .calc input { margin-top: 5px; }
+
+.discovery-path { margin: 18px 0; padding: 16px; border: 1px solid var(--gold); border-radius: 12px; }
+.discovery-path [aria-current="step"] { border: 2px solid var(--gold); }
+.discovery-path summary { cursor: pointer; margin-top: 14px; }
+
+/* A site-specific exhibit; photos retain their full frame and native aspect. */
+.visual-exhibit { margin: 18px 0 6px; }
+.visual-exhibit h3 { margin-bottom: 4px; }
+.visual-exhibit > p { margin: 6px 0 12px; color: var(--muted); font-size: 13px; }
+.visual-pair { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: 12px; }
+.visual-card { min-width: 0; margin: 0; background: #111b28; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.visual-card a.visual-photo { display: block; min-height: 44px; background: #0a1019; }
+.visual-card img { display: block; width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
+.visual-card figcaption { padding: 12px; color: var(--paper); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.visual-date { display: block; color: var(--gold); font: 600 12px/1.5 var(--mono); letter-spacing: .055em; text-transform: uppercase; }
+.visual-view { display: block; color: var(--paper); font: 500 17px/1.35 Georgia, serif; margin: 5px 0; }
+.visual-card p { font-size: 13px; margin: 8px 0; }
+.visual-card .visual-credit { color: var(--muted); font-size: 12px; }
+.visual-card .links { gap: 6px; }
+.visual-card .links a { min-height: 44px; display: flex; align-items: center; overflow-wrap: anywhere; }
+
 footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 11px; border-top: 1px solid var(--line); line-height: 1.55; }
 @media (max-width: 900px), (max-height: 500px) and (orientation: landscape) {
   main { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-top: 12px; }
@@ -332,6 +353,11 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
   aside { padding: 12px; }
   .focus-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.map-coverage { padding: 10px 16px; font-size: 14px; }
+.map-coverage [hidden] { display: none; }
+.map-coverage summary { cursor: pointer; padding: 8px 0; }
+.cluster-count { display: grid; place-items: center; width: 34px; height: 34px; border: 2px solid #fbebbd; border-radius: 50%; background: #58412d; color: white; font: bold 14px/1 sans-serif; box-shadow: 0 1px 5px #382e28; }
+.offline-count { fill: white; font: bold 9px sans-serif; }
 </style>
 </head>
 <body>
@@ -362,6 +388,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
         <button id="hiking-trails" class="layer" type="button" aria-pressed="false" disabled>Hiking trails</button>
         <a href="https://apps.nationalmap.gov/viewer/" target="_blank" rel="noopener" class="layer">USGS LiDAR ↗</a>
       </div>
+      <span class="meta" aria-label="Map legend">★ Capitol · ✦ Exposition building · ⚖ Courthouse · ✉ Post office · ▥ Federal · ▤ Municipal · ▣ Library · ⇄ Station · ⌁ Engineering · ✎ School · ❧ Park building · ▧ Museum · ♧ Cultural hall · ? Unresolved</span>
       <a class="map-discover" href="#discovery-heading">Find a story ↓</a>
     </div>
     <div class="map-frame">
@@ -373,6 +400,11 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
           <span class="north">N</span><span class="east">E</span><span class="south">S</span><span class="west">W</span>
         </div>
       </div>
+    </div>
+    <div class="map-coverage">
+      <output id="coverage" aria-live="polite"></output>
+      <button class="layer" type="button" id="expand-view" hidden>Expand map area</button>
+      <details id="map-members"><summary>Locations in view</summary><div class="list" id="member-list"></div></details>
     </div>
     <div class="map-status">
       <span class="map-note" id="mapNote" aria-live="polite">18th-century chart styling · Modern OpenStreetMap geography.</span>
@@ -416,7 +448,8 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
   </aside>
 </main>
 <footer>Map pins indicate approximate locations. Sources are linked in each dossier. Map tiles © OpenStreetMap contributors.</footer>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/assets/leaflet/leaflet.js"></script>
+<script src="/regional.js"></script>
 <script src="/collection.js"></script>
 <script>
 const {sites, byId: sitesById, searchSites, mapSites} = AtlasCollection;
@@ -424,6 +457,7 @@ let thenLayer = false;
 const pageSize = 48;
 let resultPage = 0;
 let displayedSites = [];
+let mapCandidates = [];
 
 const $ = id => document.getElementById(id);
 const notebookKey = 'hiddenAtlasSaved02';
@@ -469,32 +503,32 @@ function persistNotebook() {
 let map, tileLayer;const hasLeaflet=typeof window.L!=='undefined';
 const tiles={antique:{url:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',options:{attribution:'© OpenStreetMap contributors',maxZoom:19}},street:{url:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',options:{attribution:'© OpenStreetMap contributors',maxZoom:19}},satellite:{url:'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',options:{attribution:'Imagery © Esri and contributors',maxZoom:18}},terrain:{url:'https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}',options:{attribution:'Hillshade © Esri and contributors; not raw LiDAR',maxZoom:16}}};
 function offlineMap(){const el=$('map');el.innerHTML=`<svg class="offline-map" viewBox="0 0 850 560" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Simplified map of the contiguous United States with selectable historical sites"><rect class="water" width="850" height="560"/><g>${Array.from({length:12},(_,i)=>`<path class="gridline" d="M ${i*80} 0 V 560 M 0 ${i*55} H 850"/>`).join('')}</g><path class="land" d="M 65 105 L 142 118 206 134 274 146 332 151 393 156 447 163 505 160 560 142 601 129 640 115 676 99 718 88 747 107 752 135 735 159 725 186 740 201 714 226 690 249 681 276 668 303 643 318 632 356 604 371 588 416 563 440 536 414 518 380 482 363 451 356 420 355 396 347 370 344 347 342 320 336 295 327 275 319 246 303 216 284 196 259 177 235 155 209 135 182 104 160 83 135 Z"/><text x="320" y="78" class="atlas-label">The American Collection</text><g id="offlinePins"></g></svg>`;}
-const markerSymbols = {exposition: '✦', civic: 'Ⅱ', unresolved: '?'};
+
 const dossierPanel = $('dossier-panel');
 const collectionPanel = dossierPanel.parentElement;
 
-function renderOfflinePins(found) {
+function renderOfflinePins(groups) {
   const pins = $('offlinePins');
-  pins.innerHTML = found.map(site => {
+  pins.innerHTML = groups.map((members, index) => {
+    const site = members[0];
     const x = 70 + (site.lng + 125) / 59 * 660;
     const y = 105 + (49 - site.lat) / 25 * 325;
-    return `<g class="offline-pin ${current?.id === site.id ? 'is-selected' : ''}"
-      data-category="${site.cat}" data-offline-id="${site.id}" role="button" tabindex="0"
-      aria-label="${esc(site.name)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})">
-      <circle r="7"/><text class="map-symbol" text-anchor="middle" y="3.5"
-        aria-hidden="true">${markerSymbols[site.cat]}</text><title>${esc(site.name)}</title></g>`;
+    const label = members.length > 1 ? members.length + ' reviewed locations' : site.name;
+    return `<g class="offline-pin" data-category="${site.cat}" data-group="${index}" role="button"
+      tabindex="0" aria-label="${esc(label)}" transform="translate(${x} ${y})">
+      <circle r="${members.length > 1 ? 11 : 7}"/><text class="map-symbol" text-anchor="middle" y="3.5"
+      aria-hidden="true">${members.length > 1 ? members.length : AtlasCollection.symbolFor(site)}</text><title>${esc(label)}</title></g>`;
   }).join('');
-  pins.onclick = event => {
-    const pin = event.target.closest('[data-offline-id]');
-    if (pin) select(pin.dataset.offlineId, {fromMap: true});
+  const activate = event => {
+    const pin = event.target.closest('[data-group]');
+    if (!pin) return;
+    const members = groups[Number(pin.dataset.group)];
+    if (members.length === 1) select(members[0].id, {fromMap: true});
+    else showMembers(members, true);
   };
+  pins.onclick = activate;
   pins.onkeydown = event => {
-    const pin = event.target.closest('[data-offline-id]');
-    if (pin && (event.key === 'Enter' || event.key === ' ')) {
-      event.preventDefault();
-      select(pin.dataset.offlineId, {fromMap: true});
-      $('dossier-summary').focus();
-    }
+    if (['Enter', ' '].includes(event.key)) { event.preventDefault(); activate(event); }
   };
 }
 const mapShell = document.querySelector('.map-shell');
@@ -511,7 +545,7 @@ const layerNotes = {
   terrain: 'Esri terrain hillshade.'
 };
 if (hasLeaflet) {
-  map = L.map('map', {zoomControl: false}).setView([39, -97], 4);
+  map = L.map('map', {zoomControl: false}).fitBounds([[38.06, -95], [42.01, -87.53]], {padding: [32, 32], maxZoom: 6});
   L.control.zoom({position: 'topright'}).addTo(map);
   L.control.scale().addTo(map);
   const trailsPane = map.createPane('hikingTrails');
@@ -542,7 +576,7 @@ if (hasLeaflet) {
 function addSiteMarker(site) {
   const icon = L.divIcon({
     className: '',
-    html: `<span class="pin" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${markerSymbols[site.cat]}</span></span>`,
+    html: `<span class="pin" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${AtlasCollection.symbolFor(site)}</span></span>`,
     iconSize: [24, 24]
   });
   const marker = L.marker([site.lat, site.lng], {icon, title: site.name}).addTo(map);
@@ -551,12 +585,13 @@ function addSiteMarker(site) {
   marker.bindTooltip(label);
   marker.on('click', () => select(site.id, {fromMap: true}));
   markers.set(site.id, marker);
+  marker.getElement()?.querySelector('.pin')?.classList.toggle('is-selected', current?.id === site.id);
   return marker;
 }
 
 function frameResults() {
   if (!hasLeaflet || !displayedSites.length) return;
-  const points = mapSites(displayedSites, thenLayer).map(site => [site.lat, site.lng]);
+  const points = mapCandidates.map(site => [site.lat, site.lng]);
   if (!points.length) return;
   map.fitBounds(points, {padding: [28, 28], maxZoom: 7});
 }
@@ -619,7 +654,7 @@ function select(id, {fromMap = false} = {}) {
   current = site;
   notebook = false;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const destination = fromMap ? mapShell : collectionPanel;
+  const destination = (fromMap || site.visualExhibit) ? mapShell : collectionPanel;
   if (dossierPanel.parentElement !== destination) destination.append(dossierPanel);
   dossierPanel.open = true;
   render();
@@ -669,24 +704,104 @@ function render() {
     </button>`
   ).join('') || '<p class="meta">No matching locations.</p>';
 
-  const candidates = query || category || notebook ? [...found, ...(current ? [current] : [])] : sites;
-  const visibleSites = new Map(mapSites(candidates, thenLayer).map(site => [site.id, site]));
-  if (hasLeaflet) {
-    markers.forEach((marker, id) => {
-      if (!visibleSites.has(id)) {
-        map.removeLayer(marker);
-        markers.delete(id);
-      }
-    });
-    visibleSites.forEach((site, id) => {
-      const marker = markers.get(id) || addSiteMarker(site);
-      marker.getElement()?.querySelector('.pin')?.classList.toggle('is-selected', id === current?.id);
-      marker.setZIndexOffset(id === current?.id ? 1000 : 0);
-    });
-  } else {
-    renderOfflinePins([...visibleSites.values()].filter(site => site.lat >= 24 && site.lat <= 50 && site.lng >= -125 && site.lng <= -66));
-  }
+  mapCandidates = mapSites(found, thenLayer);
+  drawLocations();
   renderDossier();
+}
+
+function showMembers(members, cluster = false) {
+  const panel = $('map-members');
+  panel.hidden = !members.length;
+  panel.querySelector('summary').textContent = cluster
+    ? `Cluster · ${members.length} locations` : `Locations in view (${members.length})`;
+  $('member-list').innerHTML = (cluster && hasLeaflet ? '<button class="btn" id="zoom-group">Zoom to these locations</button>' : '')
+    + members.map(site => `<button type="button" class="entry" data-member="${site.id}">
+      <strong>${esc(site.name)}</strong><small>${esc(site.place)} · ${esc(site.year)}</small></button>`).join('');
+  if (cluster) {
+    panel.open = true;
+    if (hasLeaflet) $('zoom-group').onclick = () => map.fitBounds(members.map(s => [s.lat, s.lng]), {padding: [36,36], maxZoom: 18});
+    panel.querySelector('summary').focus({preventScroll: true});
+    panel.scrollIntoView({block: 'nearest'});
+  }
+}
+
+function drawLocations() {
+  const bounds = hasLeaflet && map.getBounds();
+  const groups = visibleGroups(regionalIndex, mapCandidates, hasLeaflet ? map.getZoom() : 4,
+    site => hasLeaflet ? bounds.contains([site.lat, site.lng]) : true);
+  const members = groups.flat();
+  $('coverage').textContent = members.length
+    ? `${members.length} reviewed ${members.length === 1 ? 'location' : 'locations'} on this map`
+    : 'No reviewed locations here yet';
+  $('expand-view').hidden = members.length > 0 || !hasLeaflet || !mapCandidates.length;
+  showMembers(members);
+  if (!hasLeaflet) return renderOfflinePins(groups);
+  markers.forEach(marker => map.removeLayer(marker));
+  markers.clear();
+  for (const group of groups) {
+    if (group.length === 1) { addSiteMarker(group[0]); continue; }
+    const count = group.length;
+    const title = count + ' reviewed locations';
+    const center = L.latLngBounds(group.map(site => [site.lat, site.lng])).getCenter();
+    const icon = L.divIcon({className: '', html: `<span class="cluster-count">${count}</span>`, iconSize: [34,34]});
+    const marker = L.marker(center, {icon, title, alt: title}).addTo(map);
+    marker.on('click', () => showMembers(group, true));
+    markers.set('cluster-' + group[0].id, marker);
+  }
+}
+$('member-list').addEventListener('click', event => {
+  const entry = event.target.closest('[data-member]');
+  if (entry) select(entry.dataset.member, {fromMap: true});
+});
+$('expand-view').onclick = () => map.fitBounds(mapCandidates.map(s => [s.lat,s.lng]), {padding: [28,28], maxZoom: 10});
+if (hasLeaflet) map.on('moveend', drawLocations);
+
+function renderVisualExhibit(exhibit) {
+  if (!exhibit) return '';
+  return `<section class="visual-exhibit" aria-labelledby="visual-exhibit-heading">
+    <h3 id="visual-exhibit-heading">Then / Now · archival photographs</h3>
+    <p>${esc(exhibit.note)}</p>
+    <div class="visual-pair">${exhibit.cards.map(card => `
+      <figure class="visual-card">
+        <a class="visual-photo" href="${esc(card.src)}" target="_blank" rel="noopener"
+          aria-label="Enlarge ${esc(card.era)} photograph, ${esc(card.date)}">
+          <img src="${esc(card.src)}" alt="${esc(card.alt)}" width="${card.width}" height="${card.height}" decoding="async">
+        </a>
+        <figcaption>
+          <span class="visual-date">${esc(card.era)} · ${esc(card.date)}</span>
+          <strong class="visual-view">${esc(card.view)}</strong>
+          <p>${esc(card.caption)}</p>
+          <p class="visual-credit">${esc(card.credit)} · ${esc(card.treatment)}</p>
+          ${sourceLinks([card.source, card.rights])}
+        </figcaption>
+      </figure>`).join('')}</div>
+  </section>`;
+}
+
+function renderDiscoveryPath(site) {
+  const stops = AtlasCollection.discoveryPath;
+  const position = stops.indexOf(site.id);
+  if (position < 0) return '';
+  const questions = [
+    'Begin at the surviving Palace. Compare its permanent center with the temporary exhibition wings using the museum history.',
+    'Follow the documented wings into the fairground record. The marker locates the Palace complex, not a surveyed wing footprint.',
+    'Read the 1904 ground plan alongside the fair chronology: the 1903 dedication and 1904 public opening describe the same exposition.'
+  ];
+  return `<section class="discovery-path" aria-labelledby="discovery-heading">
+    <h3 id="discovery-heading">Discovery path · What survived the 1904 fair?</h3>
+    <p class="meta">Stop ${position + 1} of 3 · St. Louis</p>
+    <p>${questions[position]}</p>
+    <nav class="connections" aria-label="St. Louis discovery stops">${stops.map((id, i) =>
+      `<button class="connection" data-jump="${id}" ${id === site.id ? 'aria-current="step"' : ''}>${i + 1}. ${esc(sitesById.get(id).name)}</button>`).join('')}</nav>
+    ${AtlasCollection.relationsFor(site.id).map(relation => `<p><strong>${esc(relation.type)}</strong> · 1904<br>${esc(relation.text)}</p>${sourceLinks(relation.sources)}`).join('')}
+    <details><summary>Evidence ledger and open questions</summary>
+      <p><strong>Observed:</strong> the dated photographs present different viewpoints; no dimensions or aligned footprint have been measured here.</p>
+      <p><strong>Documented:</strong> the relationships above come from the museum steward’s account and the archival fair plan (Library of Congress item 2007633932). Repeating that account is not independent corroboration.</p>
+      <p><strong>Interpretation:</strong> this path groups records to help investigate survival and change; it makes no claim of shared architectural lineage.</p>
+      <p>The claims below cite the Library of Congress fair chronology, the 1904 ground plan, and the museum’s 2024 architectural history. The later photograph is dated 21 October 2018; it is not a current condition survey.</p>
+      <p>Unknown: exact wing removal dates and surveyed wing footprints. A similar dome or geometric form would be a resemblance only, not evidence of shared origins or influence. No second-structure connection is established by this path.</p>
+    </details>
+  </section>`;
 }
 
 function renderDossier() {
@@ -696,10 +811,13 @@ function renderDossier() {
     .map(id => sitesById.get(id)).filter(Boolean);
   const claim = (heading, entry) => `<h3>${heading}</h3><p>${esc(entry.text)}</p>${sourceLinks(entry.sources)}`;
   $('dossier').innerHTML = `
-    <div class="eyebrow">${esc(site.status || 'Fair')} · ${esc(site.year)}</div>
+    <div class="eyebrow">${site.tier ? esc(site.tier) + ' · ' : ''}${esc(site.status || 'Fair')} · ${esc(site.year)}</div>
     <h2>${esc(site.name)}</h2>
     <p class="meta">${esc(site.place)}</p>
     <button class="btn" id="bookmark" type="button">${saved.has(site.id) ? '★ Saved' : '☆ Save to notebook'}</button>
+    ${renderDiscoveryPath(site)}
+    ${renderVisualExhibit(site.visualExhibit)}
+    ${site.tier ? `<p class="meta">${esc(site.civicUse)} · Approximate property location. Visitor access is unverified.</p>` : ''}
     ${claim('Then', site.then)}
     ${claim('Now', site.now)}
     ${site.question ? claim('Open question', site.question) : ''}
