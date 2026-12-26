@@ -1,4 +1,5 @@
 {
   "buildCommand": "npm run build",
-  "outputDirectory": "public"
+  "outputDirectory": "public",
+  "git": { "deploymentEnabled": { "feature/phase-1-architecture": false } }
 }

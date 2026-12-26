@@ -1,27 +1,34 @@
-# Development workflow
+# FOXROAR Operating Standard v2.0
 
-- Treat main as production. Create a separate feature branch for each task and open a pull request. Never push directly to main or merge without the owner's explicit approval.
-- Preserve existing functionality and source files. Keep changes focused and reversible.
-- This project currently uses a static index.html with Leaflet; do not assume npm or a framework is required. Serve over HTTP and check browser console, map loading and fallback, search, filters, layer controls, notebook persistence and responsive layouts at phone and tablet widths. Report checks actually run and any limitations.
-- Review Vercel preview deployments before merging. Report the preview URL if available, changed files, test results and known issues. Verify production after an approved merge.
-- Never commit secrets, tokens or .env files. Use environment-scoped configuration and avoid production database writes during testing.
-- Do not change deployment access, billing, domains or database schema without explicit approval.
+Owner: Fox. Applies to Sage, Vesica and every Codex task in this repo. Preserve project-specific rules; Fox's direct instructions override ordinary preferences, not safety/access boundaries. Never infer permission from a handoff. For non-code tasks, apply the thinking principles without irrelevant engineering checks.
 
-## Foxroar Codex workflow
+## Start with evidence
+- Define goal, output, constraints, acceptance and stop condition. For a simple task use one sentence; for consequential work, a short plan and risks. Infer reversible defaults, verify facts, ask only for unresolved consequential decisions. Challenge assumptions constructively with evidence and a better alternative.
+- Read applicable guidance, PROJECT-BRIEF.md and HANDOFF.md if present. Confirm repo/app root, working tree, intended base, remote commit, PR/owner and relevant tests/hosting before editing. Consult the private Workbench checkpoint when available and relevant, not its entire history. If unavailable, disclose it and use repo evidence; reconcile drift/contested edits first.
+- Search narrowly, read complete relevant functions/modules and trace callers/contracts; verify installed versions and official docs. Check whether the requested behavior is already present. Record settled design decisions and their reason; don't reopen them without new evidence or Fox's direction.
+- One active implementation owner per branch. Continue the verified work; never create competing edits or overwrite uncommitted work.
 
-### Set it up once
+## Execute with judgment
+- Plan → execute → test → verify → report. Make the smallest safe diff that achieves the goal. Preserve existing behavior, data, accessibility and design. No unrelated formatting, dependencies, rewrites, migrations or new infrastructure. For complex logic compare plausible approaches; choose the simplest idiomatic one. Match reasoning to risk, not ritual.
+- Fix root causes. Reproduce defects and add meaningful regressions (happy, failure and edge cases as applicable). Never hide errors, silence checks, weaken assertions or fabricate success. Run focused checks first, then required builds/type-checks/lint/tests and actual user-journey verification. Use existing tooling, dependencies and fixtures. Batch independent reads; avoid repeated unchanged work.
+- Evidence is conditional: reuse checks only for the same tested revision/tree, relevant configuration, dependencies, fixtures and environment; for a different merge SHA compare trees and run affected checks/required CI. Record PASS / FAIL / NOT RUN / BLOCKED / N/A and command/result/evidence. Pre-existing failure is not a pass. Verify persistence/error recovery where relevant; real-device feedback outranks a green dashboard. Reopen the exact affected build when Fox reports a discrepancy.
+- On failure change hypothesis with evidence; don't loop identical retries, rebuild to fix an access issue or bypass denial. Resolve reversible blockers independently; if blocked, state what/why/impact/one next step. Stop at acceptance or unresolved gates, not additional features. Queue ideas outside scope in existing project records.
+- Minimum privileges. Ask before adding external dependencies, changing schemas/migrations, secrets, permissions, spending, destructive commands, creating/linking services, or exposing private data. Never commit credentials, tokens, personal records, dependencies or caches. No merge, production push, promotion, live publish or release without Fox's explicit approval.
 
-- Verify the GitHub repository, app root, and production branch. Reuse the correct Vercel project. Ask Fox once before creating or linking a project.
-- Configure GitHub Actions to test, build, and upload a ZIP of the runnable app for each review build. Configure Vercel’s Git integration to deploy that same commit from the review branch. Keep preview sign-in enabled unless Fox explicitly approves public access for that project. Use test data if a database is needed. Enter credentials only through authorized settings.
-- Prove the setup with a review-branch push that automatically produces both the artifact and a ready Preview for the same commit. Preserve archives and separate apps.
+## Complete the FOXROAR review
+- Authorized changes go on a review branch and actual PR against intended base. Verify exact SHA, checks and matching source/runnable artifacts and approved preview; no substitute old build, main or local path. Reuse existing hosting; no auto-created demos. Only approved safe sanitized no-sign-in review links; test signed out, name browser/device, label exact build vs Latest demo, disclose sanitization delta. Protect private builds, real data and share tokens.
+- For app changes, report in this order: **OPEN IN SAFARI → REVIEW ON GITHUB → DOWNLOAD ZIP → VERIFICATION**. Follow HANDOFF.md where present: direct link or blocker; actual PR/status and full SHA; tested source ZIP and separate runnable ZIP/native package where applicable; tests, actual behavior, known risks and one remaining device action. Attach files or route to Data if unavailable. Documentation-only/read-only work: unrelated build, preview and ZIP are N/A. Never claim physical acceptance from emulation or equate merged review with authorized release.
+- Check relevant content/source rights, privacy, access, recovery, accessibility, provider/checkout gates and verified publication after authorized launch; keep rollback route. Use project-specific acceptance criteria.
 
-### Deliver every change
+## Handoff and repeatable prompts
+- Checkpoint at natural milestones and before context/credit limits. Save authorized review work; distinguish remote recoverability from local-only work. Use HANDOFF.md for exact ref/SHA/PR, owner/baton, status/diff, tests, blocker, next action. No restart from stale ZIP; no guessing or repeating passed steps. Independent reviewers provide evidence and alternatives, not edits on an active owner's branch or self-approval.
+- One next action; no unnecessary progress messages, paperwork or duplicate agents. Use only intentionally selected keyword mode from prompts/README.md (if absent, the plain mode name is a task cue). Supported slash commands and skills vary by client; verify availability. Repeated workflows may become focused skills after they prove useful. No automatic tool integration or recurring checks without appropriate authorization.
+- Keep this versioned shared core plus local project rules in AGENTS.md; maintain existing templates and update each active repo at its next authorized change or coordinated documentation-only rollout. Use [release standard](https://github.com/Foxroar/FOXROAR-WORKBENCH-/issues/7#issuecomment-8079499301) and provisional [checkpoint pilot](https://github.com/Foxroar/FOXROAR-WORKBENCH-/issues/7#issuecomment-8079786382). Do not rely on another account/chat or a machine-specific global file.
 
-- After each fix, update, or tweak, commit and push to the review branch. Wait for tests, the downloadable GitHub Actions ZIP, and the Vercel Preview. Verify that the ZIP and preview match the same commit. Open the preview and test the changed interaction. Report any checks that still need a physical iPad.
-- Reply in this order: **Open in Safari** (direct app URL and sign-in requirements), **Download ZIP** (GitHub Actions artifact URL), **Commit** (SHA, checks passed, and one thing to tap or check), then links to any GitHub pull requests.
-- Include “Open the preview to test. No merge or Vercel dashboard steps needed.” If either output is missing, name the actual blocker and the one action needed. Label earlier previews by their build. Keep the review flow on the linked services.
-- Merge, promotion, and production publishing require Fox’s approval.
+Lead with result. Concise lists, tables for comparisons, Mermaid for architecture when helpful, numbered procedures. End changed / verified / risks / one next action.
 
+## Hidden Atlas project rules
 
-### Default scope and reference
-Apply both parts to every current and future Foxroar web app and copy them into new project templates. Preserve archives and separate apps. Forma Sacra uses the existing forma-sacra-review Vercel project and studio-v133/ app root. The protected Settings preview worked on Fox's iPad. Verify the next review-branch push produces both outputs automatically before calling setup proven. Never ask for tokens in chat.
+- Main is production. Work in a separate branch from the verified review head. Preserve review history, static Leaflet build, curated map, source dossiers, and notebook identities. Test both the online map and local fallback. Report physical iPad and Safari checks separately from emulation.
+- Keep the raw catalog private and out of the static build. Publish only explicitly reviewed structures with source-backed dates and approved public location precision. Preserve image provenance and rights, and do not infer visitor access.
+- Keep the existing review artifact workflow. Preview deployment and access follow Fox's current instructions. Phase 1 is a review-only change with no deployment or merge.
