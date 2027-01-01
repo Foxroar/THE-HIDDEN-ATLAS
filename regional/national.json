@@ -1514,5 +1514,1216 @@
     "aliases": [
       "Pioneer U.S. Courthouse"
     ]
+  },
+  {
+    "id": "landmark-frank-johnson-courthouse",
+    "name": "Frank M. Johnson Jr. U.S. Courthouse",
+    "place": "Montgomery, Alabama",
+    "region": "South",
+    "point": [
+      32.37505,
+      -86.30951
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1932–1933",
+    "construction": {
+      "start": 1932,
+      "completion": 1933
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 15 Lee St, Montgomery, Alabama, 36104",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/frank-m-johnson-jr-federal-building-and-courthouse"
+    ],
+    "reason": "Look for the formal limestone colonnade on the historic building.",
+    "then": "The Renaissance Revival courthouse and post office was completed in 1933. Judge Frank M. Johnson Jr. issued rulings from this court that helped end segregated bus seating and cleared the way for the Selma to Montgomery march.",
+    "now": "The courthouse survives with a later annex completed in 2002.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/frank-m-johnson-jr-federal-building-and-courthouse"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/frank-m-johnson-jr-federal-building-and-courthouse"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/frank-m-johnson-jr-federal-building-and-courthouse"
+      ]
+    ],
+    "aliases": [
+      "Montgomery Post Office and Courthouse"
+    ]
+  },
+  {
+    "id": "landmark-ketchikan-federal",
+    "name": "Ketchikan Federal Building",
+    "place": "Ketchikan, Alaska",
+    "region": "West",
+    "point": [
+      55.3414,
+      -131.64191
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1937–1938",
+    "construction": {
+      "start": 1937,
+      "completion": 1938
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "National Register · 648 Mission Street",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/05000897"
+    ],
+    "reason": "Compare the narrow tower with its lower later addition and look for the proportions of the original windows.",
+    "then": "This six-story tower consolidated federal services in one building. It opened in March 1938, a year and a day after breaking ground.",
+    "now": "GSA documents a later low wing and replacement wood windows. It also records murals in a former jail area with limited viewing.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-ketchikan-ak"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-ketchikan-ak"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-ketchikan-ak"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-wilmington-grand",
+    "name": "Grand Opera House",
+    "place": "Wilmington, Delaware",
+    "region": "South",
+    "point": [
+      39.74374,
+      -75.54849
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1871",
+    "construction": {
+      "completion": 1871
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "The Grand Opera House",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 818 N Market St, Wilmington, Delaware, 19801",
+      "https://www.thegrandwilmington.org/about/history/"
+    ],
+    "reason": "Read the Masonic emblems in the ornate cast-iron façade.",
+    "then": "The Grand opened in 1871 as a home for the Grand Lodge of the Masons and as a performance hall.",
+    "now": "The performing arts venue was rededicated in 1973 following restoration.",
+    "sources": [
+      [
+        "The Grand Opera House · Building history",
+        "https://www.thegrandwilmington.org/about/history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "The Grand Opera House · Building history",
+        "https://www.thegrandwilmington.org/about/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "The Grand Opera House · Building history",
+        "https://www.thegrandwilmington.org/about/history/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-elbert-tuttle-courthouse",
+    "name": "Elbert P. Tuttle U.S. Court of Appeals Building",
+    "place": "Atlanta, Georgia",
+    "region": "South",
+    "point": [
+      33.75644,
+      -84.39026
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1906–1910",
+    "construction": {
+      "start": 1906,
+      "completion": 1910
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 56 Forsyth St NW, Atlanta, Georgia, 30303",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/elbert-p-tuttle-us-court-of-appeals-building-atlanta-ga"
+    ],
+    "reason": "Compare the exterior’s classical detail with the vaulted lobby documented by GSA.",
+    "then": "The former Atlanta post office was built from 1906 to 1910. James Knox Taylor’s design used granite and Renaissance Revival ornament.",
+    "now": "The building houses the Eleventh Circuit Court of Appeals and was designated a National Historic Landmark in 2015.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/elbert-p-tuttle-us-court-of-appeals-building-atlanta-ga"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/elbert-p-tuttle-us-court-of-appeals-building-atlanta-ga"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/elbert-p-tuttle-us-court-of-appeals-building-atlanta-ga"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-hilo-federal",
+    "name": "Hilo Federal Building",
+    "place": "Hilo, Hawaii",
+    "region": "West",
+    "point": [
+      19.72584,
+      -155.08907
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1915–1917",
+    "construction": {
+      "start": 1915,
+      "completion": 1917
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · Hilo, Hawaii",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-courthouse-hilo-hi"
+    ],
+    "reason": "Look for the two-story Tuscan colonnade and the courtyard.",
+    "then": "The post office and courthouse was built in concrete in the Mediterranean Renaissance Revival style.",
+    "now": "Three-story wings from 1936–38 flank the original section. The main post office and the Third Circuit Court left in the late 1970s.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-courthouse-hilo-hi"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-courthouse-hilo-hi"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-courthouse-hilo-hi"
+      ]
+    ],
+    "aliases": [
+      "Hilo Post Office and Courthouse"
+    ]
+  },
+  {
+    "id": "landmark-idaho-capitol",
+    "name": "Idaho State Capitol",
+    "place": "Boise, Idaho",
+    "region": "West",
+    "point": [
+      43.61779,
+      -116.19984
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1905–1920",
+    "construction": {
+      "start": 1905,
+      "completion": 1920
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Idaho Capitol Commission",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · Idaho State Capitol",
+      "https://capitolcommission.idaho.gov/education/history-of-the-idaho-capitol-building/"
+    ],
+    "reason": "Compare the wings and central block. The same local Table Rock sandstone ties the two phases together.",
+    "then": "Work began in 1905. The central rotunda and dome were finished in 1912 and the east and west wings followed in 1920.",
+    "now": "The state’s Capitol Commission documents the standing building and its later preservation work.",
+    "sources": [
+      [
+        "Idaho Capitol Commission · Building history",
+        "https://capitolcommission.idaho.gov/education/history-of-the-idaho-capitol-building/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Idaho Capitol Commission · Building history",
+        "https://capitolcommission.idaho.gov/education/history-of-the-idaho-capitol-building/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Idaho Capitol Commission · Building history",
+        "https://capitolcommission.idaho.gov/education/history-of-the-idaho-capitol-building/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-birch-bayh-courthouse",
+    "name": "Birch Bayh Federal Building and U.S. Courthouse",
+    "place": "Indianapolis, Indiana",
+    "region": "Midwest",
+    "point": [
+      39.77075,
+      -86.15706
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1902–1905",
+    "construction": {
+      "start": 1902,
+      "completion": 1905
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 46 E Ohio St, Indianapolis, Indiana, 46204",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/birch-bayh-federal-building-and-us-courthouse"
+    ],
+    "reason": "Look for the limestone exterior and GSA’s account of the interior mosaics.",
+    "then": "John Hall Rankin and Thomas Kellogg designed the Classical Revival courthouse with Indiana limestone over a steel and concrete structure.",
+    "now": "The 1938 north wing expanded the building. It was renamed for Senator Birch Bayh in 2003 and is a National Historic Landmark.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/birch-bayh-federal-building-and-us-courthouse"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/birch-bayh-federal-building-and-us-courthouse"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/birch-bayh-federal-building-and-us-courthouse"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-gene-snyder-courthouse",
+    "name": "Gene Snyder U.S. Courthouse and Custom House",
+    "place": "Louisville, Kentucky",
+    "region": "South",
+    "point": [
+      38.24703,
+      -85.76247
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1931–1932",
+    "construction": {
+      "start": 1931,
+      "completion": 1932
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 601 W Broadway, Louisville, Kentucky, 40202",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/gene-snyder-us-courthouse-and-custom-house-louisville-ky"
+    ],
+    "reason": "Compare the monumental pavilions and colonnade with the later upper floor.",
+    "then": "The courthouse and custom house opened with a Corinthian colonnade and Bedford limestone over concrete and steel.",
+    "now": "A sixth floor was added in 1936. The post office later moved out and historic interiors were restored during modernization.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/gene-snyder-us-courthouse-and-custom-house-louisville-ky"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/gene-snyder-us-courthouse-and-custom-house-louisville-ky"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/gene-snyder-us-courthouse-and-custom-house-louisville-ky"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-theodore-levin-courthouse",
+    "name": "Theodore Levin U.S. Courthouse",
+    "place": "Detroit, Michigan",
+    "region": "Midwest",
+    "point": [
+      42.33037,
+      -83.04962
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1932–1934",
+    "construction": {
+      "start": 1932,
+      "completion": 1934
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 231 W Lafayette Blvd, Detroit, Michigan, 48226",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/theodore-levin-us-courthouse-detroit-mi"
+    ],
+    "reason": "Follow the courtroom’s unusual survival across two generations of federal architecture.",
+    "then": "The post office and courthouse opened in March 1934. The marble and mahogany courtroom from the previous federal building was dismantled and incorporated into the new one.",
+    "now": "Offices and courtrooms were remodeled after the post office left. The courthouse took Theodore Levin’s name in 1995.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/theodore-levin-us-courthouse-detroit-mi"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/theodore-levin-us-courthouse-detroit-mi"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/theodore-levin-us-courthouse-detroit-mi"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-natchez-institute-hall",
+    "name": "Institute Hall (U.S. Courthouse)",
+    "place": "Natchez, Mississippi",
+    "region": "South",
+    "point": [
+      31.55941,
+      -91.40393
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1851–1853",
+    "construction": {
+      "start": 1851,
+      "completion": 1853
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 111 S Pearl St, Natchez, Mississippi, 39120",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-natchez-ms"
+    ],
+    "reason": "Trace the conversion of the two-story school auditorium into a courtroom.",
+    "then": "Institute Hall opened on July 4, 1853 as an auditorium and classroom building for the adjoining school.",
+    "now": "Preservationists intervened after a ceiling collapse. A federal rehabilitation adapted the building for court use, which began in 2007.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-natchez-ms"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-natchez-ms"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-natchez-ms"
+      ]
+    ],
+    "aliases": [
+      "Natchez U.S. Courthouse"
+    ]
+  },
+  {
+    "id": "landmark-missoula-federal",
+    "name": "Missoula Federal Building",
+    "place": "Missoula, Montana",
+    "region": "West",
+    "point": [
+      46.87225,
+      -113.9915
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1911–1913",
+    "construction": {
+      "start": 1911,
+      "completion": 1913
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · Missoula, Montana",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-courthouse-missoula-mt"
+    ],
+    "reason": "Look for the classical limestone façade and the three tall arched courtroom windows.",
+    "then": "The original Italian Renaissance Revival building housed postal and federal services. Later annexes were completed in 1929 and 1937.",
+    "now": "Most postal functions left in 1974. GSA records a standing courtroom with original surrounds and mullions on its north windows.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-courthouse-missoula-mt"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-courthouse-missoula-mt"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-courthouse-missoula-mt"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-nebraska-capitol",
+    "name": "Nebraska State Capitol",
+    "place": "Lincoln, Nebraska",
+    "region": "Midwest",
+    "point": [
+      40.80806,
+      -96.69974
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1922–1932",
+    "construction": {
+      "start": 1922,
+      "completion": 1932
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Nebraska Capitol Commission",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · Nebraska State Capitol",
+      "https://capitol.nebraska.gov/building/history/"
+    ],
+    "reason": "Find the bronze Sower above the dome at the top of the 400-foot tower.",
+    "then": "Bertram Grosvenor Goodhue designed an office tower above a low base. The state built the capitol in four phases between 1922 and 1932.",
+    "now": "The state provides visitor information for the standing capitol. Check current restrictions for access.",
+    "sources": [
+      [
+        "Nebraska Capitol Commission · Building history",
+        "https://capitol.nebraska.gov/building/history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Nebraska Capitol Commission · Building history",
+        "https://capitol.nebraska.gov/building/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Official Capitol visitor information",
+        "https://capitol.nebraska.gov/visit/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-nh-historical-society",
+    "name": "New Hampshire Historical Society Headquarters",
+    "place": "Concord, New Hampshire",
+    "region": "East",
+    "point": [
+      43.20728,
+      -71.53951
+    ],
+    "architectureType": "museum",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1911",
+    "construction": {
+      "completion": 1911
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "New Hampshire Historical Society",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · Concord, New Hampshire",
+      "https://www.nhhistory.org/Visit"
+    ],
+    "reason": "Use the society’s building tour to explore the headquarters as part of Concord’s civic center.",
+    "then": "The historical society dates its Park Street headquarters to 1911.",
+    "now": "It remains the society’s home and serves as an exhibition venue. The society offers a tour of the historic building.",
+    "sources": [
+      [
+        "New Hampshire Historical Society · Building history",
+        "https://www.nhhistory.org/Visit"
+      ]
+    ],
+    "thenSources": [
+      [
+        "New Hampshire Historical Society · Building history",
+        "https://www.nhhistory.org/Visit"
+      ]
+    ],
+    "nowSources": [
+      [
+        "New Hampshire Historical Society · Building history",
+        "https://www.nhhistory.org/Visit"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-clarkson-fisher-courthouse",
+    "name": "Clarkson S. Fisher U.S. Courthouse",
+    "place": "Trenton, New Jersey",
+    "region": "East",
+    "point": [
+      40.22146,
+      -74.7574
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1931–1932",
+    "construction": {
+      "start": 1931,
+      "completion": 1932
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 402 E State St, Trenton, New Jersey, 08608",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/clarkson-s-fisher-us-courthouse-trenton-nj"
+    ],
+    "reason": "Compare the exterior’s civic scale with the original arrangement of corridors and courtrooms.",
+    "then": "James A. Wetmore designed the building as a post office and federal courthouse.",
+    "now": "GSA reports that the principal corridors, courtrooms and judges’ chambers survive.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/clarkson-s-fisher-us-courthouse-trenton-nj"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/clarkson-s-fisher-us-courthouse-trenton-nj"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/clarkson-s-fisher-us-courthouse-trenton-nj"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-raleigh-century-station",
+    "name": "Century Station Federal Building",
+    "place": "Raleigh, North Carolina",
+    "region": "South",
+    "point": [
+      35.77719,
+      -78.64445
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1878",
+    "construction": {
+      "completion": 1878
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "U.S. Bankruptcy Court · 300 Fayetteville Street",
+      "https://www.nceb.uscourts.gov/court-info/court-locations/raleigh"
+    ],
+    "reason": "Look for the contrast between the original building and the scale created by its later additions.",
+    "then": "Alfred B. Mullett designed the 1878 federal building. Later additions enlarged it to more than 90,000 square feet.",
+    "now": "A restoration completed in 2007 recovered historic features obscured by earlier interior changes.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/century-station-federal-building-and-us-post-off"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/century-station-federal-building-and-us-post-off"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/century-station-federal-building-and-us-post-off"
+      ]
+    ],
+    "aliases": [
+      "Century Postal Station",
+      "Raleigh Post Office"
+    ]
+  },
+  {
+    "id": "landmark-sioux-falls-federal",
+    "name": "U.S. Courthouse",
+    "place": "Sioux Falls, South Dakota",
+    "region": "Midwest",
+    "point": [
+      43.54322,
+      -96.72623
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1892–1895",
+    "construction": {
+      "start": 1892,
+      "completion": 1895
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 400 S Phillips Ave, Sioux Falls, South Dakota, 57104",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-sioux-falls-sd"
+    ],
+    "reason": "Compare the arched openings and quartzite on the original exterior with the sympathetic later masonry.",
+    "then": "W.J. Edbrooke designed the Romanesque courthouse in rose-colored quartzite brought by rail from nearby Jasper, Minnesota.",
+    "now": "Later additions included a third story and rear wing. The post office left in 1968.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-sioux-falls-sd"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-sioux-falls-sd"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-sioux-falls-sd"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-st-albans-post-office",
+    "name": "U.S. Post Office and Custom House",
+    "place": "St. Albans, Vermont",
+    "region": "East",
+    "point": [
+      44.80937,
+      -73.08455
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1937–1938",
+    "construction": {
+      "start": 1937,
+      "completion": 1938
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 56 S Main St, Saint Albans, Vermont, 05478",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-custom-house-st-albans-vt"
+    ],
+    "reason": "Look for the ways the later federal wing repeats details of the original building.",
+    "then": "The Colonial Revival building consolidated customs and postal functions in the late 1930s.",
+    "now": "GSA records a 1966 addition and surviving Treasury-commissioned murals depicting rural Vermont life.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-custom-house-st-albans-vt"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-custom-house-st-albans-vt"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-us-post-office-and-custom-house-st-albans-vt"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-wheeling-federal",
+    "name": "Federal Building and U.S. Courthouse",
+    "place": "Wheeling, West Virginia",
+    "region": "South",
+    "point": [
+      40.06801,
+      -80.72182
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1905–1907",
+    "construction": {
+      "start": 1905,
+      "completion": 1907
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 1125 Chapline St, Wheeling, West Virginia, 26003",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-and-us-courthouse-wheeling-wv"
+    ],
+    "reason": "Compare the historic civic façade and later glass addition. The older custom house is a different building.",
+    "then": "The Beaux-Arts federal building was constructed after Wheeling outgrew the 1859 U.S. Custom House.",
+    "now": "A glass annex completed in 2004 links the older building and the new court facilities through a four-story atrium.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-and-us-courthouse-wheeling-wv"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-and-us-courthouse-wheeling-wv"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-and-us-courthouse-wheeling-wv"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-cheyenne-federal",
+    "name": "Cheyenne Federal Building",
+    "place": "Cheyenne, Wyoming",
+    "region": "West",
+    "point": [
+      41.13679,
+      -104.81991
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1932–1933",
+    "construction": {
+      "start": 1932,
+      "completion": 1933
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 308 W 21st St, Cheyenne, Wyoming, 82001",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-cheyenne-wy"
+    ],
+    "reason": "GSA documents how retained terrazzo and marble mark historic circulation routes even where partitions were removed.",
+    "then": "William Dubois designed the original three-story building to bring federal offices together.",
+    "now": "Remodeling in 1999 adapted the building for office use. The second story retains the layout closest to its original plan.",
+    "sources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-cheyenne-wy"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-cheyenne-wy"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-cheyenne-wy"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-newark-sacred-heart",
+    "name": "Cathedral Basilica of the Sacred Heart",
+    "place": "Newark, New Jersey",
+    "region": "East",
+    "point": [
+      40.75498,
+      -74.17839
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1898–1954",
+    "construction": {
+      "start": 1898,
+      "completion": 1954
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Cathedral Basilica of the Sacred Heart",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 89 Ridge St, Newark, New Jersey, 07104",
+      "https://www.newarkbasilica.org/history"
+    ],
+    "reason": "Trace the change in design through the rose window and the vaulting documented in the cathedral’s historical photographs.",
+    "then": "Work began in 1898. In 1913, diocesan leaders redirected the design toward French Gothic. The cathedral was dedicated in 1954.",
+    "now": "It remains a cathedral basilica, with visitor information from the parish.",
+    "sources": [
+      [
+        "Cathedral Basilica of the Sacred Heart · Building history",
+        "https://www.newarkbasilica.org/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Cathedral Basilica of the Sacred Heart · Building history",
+        "https://www.newarkbasilica.org/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Cathedral Basilica · Current visitor information",
+        "https://www.newarkbasilica.org/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-detroit-blessed-sacrament",
+    "name": "Cathedral of the Most Blessed Sacrament",
+    "place": "Detroit, Michigan",
+    "region": "Midwest",
+    "point": [
+      42.38866,
+      -83.0847
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1912–1951",
+    "construction": {
+      "start": 1912,
+      "completion": 1951
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Archdiocese of Detroit",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · 9844 Woodward Ave, Detroit, Michigan, 48202",
+      "https://historicdetroit.org/buildings/cathedral-of-the-most-blessed-sacrament"
+    ],
+    "reason": "Compare the finished towers with the earlier building. The Historic Detroit history traces the decades between first worship and completion.",
+    "then": "Building work began in 1912 and the church held its first Mass in 1916. It became Detroit’s cathedral in 1938. The towers were completed in 1951.",
+    "now": "The Archdiocese continues to use the gray limestone Neo-Gothic cathedral.",
+    "sources": [
+      [
+        "Historic Detroit · Building chronology",
+        "https://historicdetroit.org/buildings/cathedral-of-the-most-blessed-sacrament"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Historic Detroit · Building chronology",
+        "https://historicdetroit.org/buildings/cathedral-of-the-most-blessed-sacrament"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Archdiocese · Cathedral site",
+        "https://cathedral.aod.org/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-iolani-palace",
+    "name": "ʻIolani Palace",
+    "place": "Honolulu, Hawaii",
+    "region": "West",
+    "point": [
+      21.30691,
+      -157.85857
+    ],
+    "architectureType": "museum",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1879–1882",
+    "construction": {
+      "start": 1879,
+      "completion": 1882
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Friends of ʻIolani Palace",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Archival item linked with credit. The Library of Congress notes that images copied from other sources may be restricted. No image reproduced.",
+    "locationSource": [
+      "Public property · Iolani Palace",
+      "https://www.iolanipalace.org/history/"
+    ],
+    "reason": "Compare the 1886 view of the palace and grounds with the building that survives.",
+    "then": "The cornerstone was laid in 1879 and the palace was completed in 1882 for the Hawaiian monarchy.",
+    "now": "The palace subsequently housed government offices and was restored in the 1970s. The steward interprets the building as a museum.",
+    "sources": [
+      [
+        "Friends of ʻIolani Palace · Building history",
+        "https://www.iolanipalace.org/history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Friends of ʻIolani Palace · Building history",
+        "https://www.iolanipalace.org/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Friends of ʻIolani Palace · Building history",
+        "https://www.iolanipalace.org/history/"
+      ]
+    ],
+    "aliases": [
+      "Iolani Palace"
+    ],
+    "archival": [
+      [
+        "Palace and grounds, 1886 · Library of Congress, HABS HI,2-HONLU,8--50",
+        "https://www.loc.gov/pictures/collection/hh/item/hi0047.photos.058131p/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-omaha-union-station",
+    "name": "Omaha Union Station",
+    "place": "Omaha, Nebraska",
+    "region": "Midwest",
+    "point": [
+      41.25147,
+      -95.9289
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1931",
+    "construction": {
+      "completion": 1931
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Durham Museum",
+    "access": "Check with the steward for visitor access.",
+    "evidenceRights": "Original factual summary with source links. No historical imagery reproduced.",
+    "locationSource": [
+      "Public property · Omaha, Nebraska",
+      "https://www.nps.gov/places/omaha-union-station.htm"
+    ],
+    "reason": "Compare the Art Deco exterior and the scale of the Great Hall built for passenger traffic.",
+    "then": "Gilbert Stanley Underwood designed Union Pacific’s first Art Deco station, completed in 1931.",
+    "now": "The former rail station became a museum and was renovated in 1997. It now houses the Durham Museum.",
+    "sources": [
+      [
+        "National Park Service · Omaha Union Station",
+        "https://www.nps.gov/places/omaha-union-station.htm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "National Park Service · Omaha Union Station",
+        "https://www.nps.gov/places/omaha-union-station.htm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "National Park Service · Omaha Union Station",
+        "https://www.nps.gov/places/omaha-union-station.htm"
+      ]
+    ],
+    "aliases": [
+      "Durham Museum"
+    ]
   }
 ]

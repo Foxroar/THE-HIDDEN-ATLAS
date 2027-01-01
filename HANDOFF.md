@@ -26,3 +26,5 @@ Review path for Fox and Data on a physical iPad in landscape and a phone when a 
 ## Coverage Pack B
 
 Codex review branch `feature/coverage-pack-b` starts from merged PR #27 at `7629141eb7fe21cd04d3dd98e788d9ff241b118d`. The pilot's 99 records are the baseline. Cover the 19 outstanding states with 20–30 sourced additions and keep the national map workflow. Data owns the merge. Vercel Git deployment is disabled for this branch.
+
+The [coverage ledger](COVERAGE.md) records 120 Now locations, one Then-only location and one searchable event. Open the lower-48 overview, try Alaska and Hawaii, and verify their locations on a physical iPad in landscape. The exact tested commit and CI artifact are in the review PR.

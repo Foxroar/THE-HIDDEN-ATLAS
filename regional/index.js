@@ -31,6 +31,11 @@ function stateOf(site) {
   return site.place.split(', ').at(-1);
 }
 
+function inOverviewArea(site, state = null) {
+  const siteState = stateOf(site);
+  return state ? siteState === state : !['Alaska', 'Hawaii'].includes(siteState);
+}
+
 function stateGroups(candidates) {
   const groups = new Map();
   for (const site of candidates) {
@@ -67,4 +72,4 @@ function spacedGroups(groups, project, distance = 46) {
   }
 }
 
-if (typeof module !== 'undefined') module.exports = {buildIndex, visibleGroups, stateOf, stateGroups, spacedGroups};
+if (typeof module !== 'undefined') module.exports = {buildIndex, visibleGroups, stateOf, inOverviewArea, stateGroups, spacedGroups};
