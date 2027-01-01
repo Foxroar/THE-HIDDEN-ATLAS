@@ -37,19 +37,31 @@ test('counts, overlap, filtered members and empty bounds agree at every zoom', (
   assert.ok(stations.some(s=>s.region === 'Chicago') && stations.some(s=>s.region === 'Kansas City'));
 });
 
-test('Phase 1 landmarks have stable identity, sourced origins and consistent taxonomy', () => {
+test('All landmarks have stable identity, sourced origins and consistent taxonomy', () => {
   const {types, typeFor, icon} = require('../architecture');
   const records = require('../regional/national.json');
   const landmarks = sites.filter(site => site.tier === 'Landmark');
   assert.deepEqual(landmarks.map(s => s.id), records.map(s => s.id));
-  assert.ok(landmarks.length >= 12 && landmarks.length <= 18);
+  const original = ['national-cathedral', 'st-john-divine', 'st-louis-cathedral', 'general-post-office',
+    'hamilton-custom-house', 'foley-courthouse', 'space-needle', 'sf-palace', 'hoover-dam',
+    'golden-gate', 'brooklyn-bridge', 'los-angeles-union-station'];
+  for (const id of original) assert.ok(landmarks.some(s => s.id === 'landmark-' + id));
+  assert.equal(new Set(landmarks.map(s => s.lat + ',' + s.lng)).size, landmarks.length);
+  const identities = new Set();
+  for (const site of landmarks) {
+    const key = site.place + '|' + site.name.toLowerCase().replace(/[^a-z0-9]/g, '');
+    assert.ok(!identities.has(key), 'Duplicate structure ' + site.name);
+    identities.add(key);
+  }
   assert.equal(new Set(sites.map(s => s.id)).size, sites.length);
   assert.equal(new Set(sites.map(s => s.name + ',' + s.place)).size, sites.length);
-  assert.deepEqual([...new Set(landmarks.map(s => s.region))].sort(), ['East', 'Midwest', 'West']);
+  assert.deepEqual([...new Set(landmarks.map(s => s.region))].sort(), ['East', 'Midwest', 'South', 'West']);
   for (const site of landmarks) {
     assert.ok(site.then.sources.length && site.now.sources.length && site.locationSource && site.statusAsOf);
     assert.ok(searchSites('', 'type-' + typeFor(site)).includes(site));
-    assert.ok(mapSites(sites, false).includes(site));
+    assert.ok(site.reason && site.evidenceRights && site.access);
+    assert.ok(mapSites(sites, site.status === 'Demolished').includes(site));
+    assert.ok(!mapSites(sites, site.status !== 'Demolished').includes(site));
   }
   const coreForms = ['cathedral', 'federal', 'capitol', 'fair', 'station', 'engineering', 'fort', 'earthwork'];
   assert.equal(new Set(coreForms.map(architectureType => icon({architectureType}))).size, coreForms.length);
@@ -60,7 +72,75 @@ test('Phase 1 landmarks have stable identity, sourced origins and consistent tax
   const raw = records[0];
   for (const invalid of [{ordinaryChurch:true}, {sensitive:true}, {markerOnly:true},
     {locationBasis:'nearby marker'}, {year:'1974', construction:{start:1974}, listed:'1900'},
-    {status:'Relocated', alteration:''}]) assert.equal(reviewedCard({...raw,...invalid}), null);
+    {thenSources:[]}, {nowSources:[]}, {locationSource:[]}, {evidenceRights:''}, {reason:''},
+    {archival:[['Bad source','javascript:alert(1)']]}, {status:'Relocated', alteration:''}]) assert.equal(reviewedCard({...raw,...invalid}), null);
   assert.equal(reviewedCard({...raw,status:undefined}).status, 'Unverified');
   assert.equal(searchSites('Hoover Dam','type-federal').length,1);
+});
+
+test('national groups retain every filtered member exactly once across viewport sizes', () => {
+  const {stateGroups, spacedGroups} = require('../regional/index');
+  const now = mapSites(sites, false);
+  const then = mapSites(sites, true);
+  const saved = new Set(['landmark-lee-new-haven', 'landmark-castillo-san-marcos', 'stlouis']);
+  const bookmarked = mapSites(searchSites('', null, saved), false);
+  assert.equal(bookmarked.length, 2);
+  assert.deepEqual(then.map(s => s.id), ['stl-palace-wings']);
+  assert.ok(!now.some(s => s.id === 'stlouis' || s.id === 'stl-palace-wings'));
+  for (const candidates of [now, then, bookmarked, [], mapSites(searchSites('', 'type-federal'), false)]) {
+    for (const width of [320, 390, 1180]) {
+      const project = group => {
+        const middle = values => (Math.min(...values) + Math.max(...values)) / 2;
+        return {x: middle(group.map(s => s.lng)) * width / 60, y: middle(group.map(s => s.lat)) * width / 48};
+      };
+      const states = stateGroups(candidates);
+      const groups = spacedGroups(states, project);
+      assert.deepEqual(groups.flat().map(s => s.id).sort(), candidates.map(s => s.id).sort());
+      for (const state of states) assert.ok(groups.some(group => state.every(site => group.includes(site))));
+      const points = groups.map(project);
+      for (const [i, point] of points.entries()) {
+        for (const other of points.slice(i + 1))
+          assert.ok(Math.abs(point.x - other.x) >= 46 || Math.abs(point.y - other.y) >= 46);
+      }
+    }
+  }
+});
+
+test('pilot aliases, fair reconstruction, location sources and image credits survive publication', () => {
+  const {stateOf} = require('../regional/index');
+  const florida = mapSites(searchSites('Florida'), false);
+  assert.deepEqual(florida.map(s => s.id).sort(),
+    ['landmark-castillo-san-marcos', 'landmark-key-west-custom-house', 'landmark-tampa-bay-hotel']);
+  assert.ok(florida.every(site => stateOf(site) === 'Florida'));
+  assert.deepEqual(searchSites('Fort Marion', 'type-fort'), [florida.find(s => s.architectureType === 'fort')]);
+  const [hotel] = searchSites('Henry B. Plant Museum');
+  assert.match(hotel.archival[0][1], /loc.gov\/item\/2016800887/);
+  assert.match(hotel.evidenceRights, /no known restrictions/);
+  const [fair] = searchSites('Tennessee Centennial', 'exposition');
+  assert.equal(fair.status, 'Rebuilt');
+  assert.match(fair.alteration, /1931/);
+  assert.equal(searchSites('Royal Poinciana Hotel').length, 0);
+  assert.equal(mapSites(searchSites('Louisiana Purchase Exposition'), false).length, 0);
+});
+
+test('the state ledger matches the reviewed layers and counts the border site once', () => {
+  const {stateOf} = require('../regional/index');
+  const ledger = require('node:fs').readFileSync(require.resolve('../COVERAGE.md'), 'utf8');
+  const rows = [...ledger.matchAll(/^\| ([^|]+) \| [^|]+ \| (\d+) \| (\d+) \| (\d+) \|$/gm)];
+  const areas = new Set(rows.map(row => row[1]));
+  assert.equal(areas.size, 52); // 50 states, DC, shared Hoover Dam row
+  const now = mapSites(sites, false);
+  const then = mapSites(sites, true);
+  assert.ok([...now, ...then].every(site => areas.has(stateOf(site))));
+  for (const [, area, current, added, lost] of rows) {
+    const matches = site => stateOf(site) === area;
+    assert.equal(now.filter(matches).length, Number(current), area);
+    assert.equal(then.filter(matches).length, Number(lost), area);
+    if (+added) {
+      assert.equal(Number(current), Number(added), area);
+      assert.ok(now.filter(matches).every(site => site.tier === 'Landmark'));
+    }
+  }
+  assert.equal(rows.filter(row => +row[3] > 0).length, 14);
+  assert.equal(rows.reduce((sum, row) => sum + Number(row[3]), 0), 16);
 });

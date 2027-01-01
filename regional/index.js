@@ -19,11 +19,52 @@ function buildIndex(sites) {
   return levels;
 }
 
-function visibleGroups(index, candidates, zoom, contains) {
+function visibleGroups(index, candidates, zoom, contains = () => true) {
   const byId = new Map(candidates.map(site => [site.id, site]));
   const cells = index[Math.min(18, Math.max(2, Math.floor(zoom)))];
   return Object.values(cells).map(ids => ids.map(id => byId.get(id)).filter(site => site && contains(site)))
     .filter(members => members.length);
 }
 
-if (typeof module !== 'undefined') module.exports = {buildIndex, visibleGroups};
+// The final place component is the reviewed state (or one shared border location).
+function stateOf(site) {
+  return site.place.split(', ').at(-1);
+}
+
+function stateGroups(candidates) {
+  const groups = new Map();
+  for (const site of candidates) {
+    const state = stateOf(site);
+    if (!groups.has(state)) groups.set(state, []);
+    groups.get(state).push(site);
+  }
+  return [...groups.values()];
+}
+
+// Keep whole state groups together on the overview. Only coalesce neighbors whose
+// touch targets would overlap. Recheck the new center after every combination.
+function spacedGroups(groups, project, distance = 46) {
+  const position = members => ({members, ...project(members)});
+  const placed = groups.map(position);
+  while (true) {
+    let nearest = Infinity;
+    let pair;
+    for (let i = 0; i < placed.length; i++) {
+      for (let j = i + 1; j < placed.length; j++) {
+        const dx = Math.abs(placed[i].x - placed[j].x);
+        const dy = Math.abs(placed[i].y - placed[j].y);
+        const gap = dx * dx + dy * dy;
+        if (dx < distance && dy < distance && gap < nearest) {
+          nearest = gap;
+          pair = [i, j];
+        }
+      }
+    }
+    if (!pair) return placed.map(entry => entry.members);
+    const [i, j] = pair;
+    placed[i] = position(placed[i].members.concat(placed[j].members));
+    placed.splice(j, 1);
+  }
+}
+
+if (typeof module !== 'undefined') module.exports = {buildIndex, visibleGroups, stateOf, stateGroups, spacedGroups};
