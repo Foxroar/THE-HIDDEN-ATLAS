@@ -110,7 +110,8 @@ test('pilot aliases, fair reconstruction, location sources and image credits sur
   const {stateOf} = require('../regional/index');
   const florida = mapSites(searchSites('Florida'), false);
   assert.deepEqual(florida.map(s => s.id).sort(),
-    ['landmark-castillo-san-marcos', 'landmark-key-west-custom-house', 'landmark-tampa-bay-hotel']);
+    ['landmark-castillo-san-marcos', 'landmark-key-west-custom-house', 'landmark-st-augustine-alcazar',
+      'landmark-st-augustine-ponce-de-leon', 'landmark-tampa-bay-hotel']);
   assert.ok(florida.every(site => stateOf(site) === 'Florida'));
   assert.deepEqual(searchSites('Fort Marion', 'type-fort'), [florida.find(s => s.architectureType === 'fort')]);
   const [hotel] = searchSites('Henry B. Plant Museum');
@@ -132,17 +133,22 @@ test('the state ledger matches the reviewed layers and counts the border site on
   const now = mapSites(sites, false);
   const then = mapSites(sites, true);
   assert.ok([...now, ...then].every(site => areas.has(stateOf(site))));
+  const start = now.findIndex(site => site.id === 'landmark-mobile-campbell-courthouse');
+  assert.equal(start, 120);
+  const pack = now.slice(start, start + 30);
   for (const [, area, current, added, lost] of rows) {
     const matches = site => stateOf(site) === area;
     assert.equal(now.filter(matches).length, Number(current), area);
     assert.equal(then.filter(matches).length, Number(lost), area);
-    if (+added) {
-      assert.equal(Number(current), Number(added), area);
-      assert.ok(now.filter(matches).every(site => site.tier === 'Landmark'));
-    }
+    assert.equal(pack.filter(matches).length, Number(added), area);
   }
-  assert.equal(rows.filter(row => +row[3] > 0).length, 19);
-  assert.equal(rows.reduce((sum, row) => sum + Number(row[3]), 0), 23);
+  assert.equal(pack.length, 30);
+  assert.equal(rows.filter(row => +row[3] > 0).length, 23);
+  for (const area of ['Arizona', 'Nevada']) {
+    assert.equal(pack.filter(site => stateOf(site) === area).length, 4);
+  }
+  assert.ok(pack.every(site => site.tier === 'Landmark' && site.locationBasis === 'public property point'));
+  assert.ok(pack.filter(site => site.archival?.length).length >= 5);
 });
 
 test('state shortcuts and the contiguous overview share the filtered collection', () => {
@@ -159,4 +165,19 @@ test('state shortcuts and the contiguous overview share the filtered collection'
   assert.deepEqual(filtered.filter(site => inOverviewArea(site, 'Hawaii')), filtered);
   assert.equal(filtered.filter(site => inOverviewArea(site)).length, 0);
   assert.equal(mapSites(sites, true).filter(site => inOverviewArea(site, 'Alaska')).length, 0);
+});
+
+test('the St. Augustine hotel dossiers resolve to distinct sites and dated archival items', () => {
+  const {stateOf} = require('../regional/index');
+  const [ponce] = searchSites('Flagler College');
+  const [alcazar] = searchSites('Lightner Museum');
+  assert.ok(ponce && alcazar);
+  assert.notEqual(ponce.id, alcazar.id);
+  assert.ok(ponce.lat > alcazar.lat);
+  for (const [site, item] of [[ponce, '2016807226'], [alcazar, '2016800951']]) {
+    assert.equal(site.year, '1888');
+    assert.equal(stateOf(site), 'Florida');
+    assert.ok(mapSites([site], false).includes(site));
+    assert.equal(site.archival[0][1], 'https://www.loc.gov/item/' + item + '/');
+  }
 });
