@@ -38,3 +38,5 @@ The [coverage ledger](COVERAGE.md) records 30 additions, 150 Now locations and s
 ## Coverage Pack D
 
 This review starts from merged #29 at `f78acd73f4335886694228a50bcd27791a9b0767`. The starting collection has 150 Now locations, one Then-only location and one searchable event. The pack targets a second verified landmark in each single-site state and adds architectural variety within the existing dossier format. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
+
+The pack adds 30 locations and six photo citations. The [coverage ledger](COVERAGE.md) records the 180 Now locations. For device review, open U.S. overview, choose Expositions & fairs, and find Memorial Hall in Philadelphia. Confirm its archival link, recenter and verify the filter remains selected. The review PR records the tested commit and runnable artifact.

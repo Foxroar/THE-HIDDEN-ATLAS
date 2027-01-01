@@ -1,69 +1,76 @@
 # National coverage ledger
 
-Coverage Pack C adds 30 structures across 23 states. The approved collection now holds 152 records, including 150 Now locations, one Then-only location and one searchable fair event. The opening contiguous overview frames 146 locations. Alaska and Hawaii each have two locations available through their state controls.
+Coverage Pack D adds 30 historic structures across 30 states. The collection now holds 182 records, with 180 Now locations, one Then-only location and one searchable fair event. The opening contiguous overview frames 176 locations. Alaska and Hawaii each retain two locations in their state views.
 
 ## Review ledger
 
-All 50 states have at least one verified location, including the single shared Hoover Dam record on the Nevada–Arizona border. Arizona and Nevada now have four standalone records each. The Added column records this pack. Census regions describe coverage independently of the original collection search tags.
+All 50 states have at least one verified location, including the single shared Hoover Dam record on the Nevada–Arizona border. All 17 states with one standalone location after Pack C now have at least two. The Added column records Pack D. Census regions describe coverage independently of the original collection search tags.
 
 | State or area | Census region | Now | Added | Then |
 |---|---|---:|---:|---:|
-| Alabama | South | 2 | 1 | 0 |
-| Alaska | West | 2 | 1 | 0 |
-| Arizona | West | 4 | 4 | 0 |
-| Arkansas | South | 2 | 1 | 0 |
-| California | West | 4 | 0 | 0 |
-| Colorado | West | 2 | 1 | 0 |
-| Connecticut | Northeast | 2 | 1 | 0 |
+| Alabama | South | 3 | 1 | 0 |
+| Alaska | West | 2 | 0 | 0 |
+| Arizona | West | 5 | 1 | 0 |
+| Arkansas | South | 2 | 0 | 0 |
+| California | West | 5 | 1 | 0 |
+| Colorado | West | 3 | 1 | 0 |
+| Connecticut | Northeast | 2 | 0 | 0 |
 | D.C. | South | 3 | 0 | 0 |
-| Delaware | South | 1 | 0 | 0 |
-| Florida | South | 5 | 2 | 0 |
-| Georgia | South | 2 | 1 | 0 |
+| Delaware | South | 2 | 1 | 0 |
+| Florida | South | 5 | 0 | 0 |
+| Georgia | South | 3 | 1 | 0 |
 | Hawaii | West | 2 | 0 | 0 |
-| Idaho | West | 1 | 0 | 0 |
+| Idaho | West | 2 | 1 | 0 |
 | Illinois | Midwest | 42 | 0 | 0 |
-| Indiana | Midwest | 2 | 1 | 0 |
-| Iowa | Midwest | 1 | 0 | 0 |
-| Kansas | Midwest | 5 | 0 | 0 |
-| Kentucky | South | 2 | 1 | 0 |
-| Louisiana | South | 2 | 1 | 0 |
-| Maine | Northeast | 1 | 0 | 0 |
-| Maryland | South | 2 | 1 | 0 |
-| Massachusetts | Northeast | 1 | 0 | 0 |
-| Michigan | Midwest | 2 | 0 | 0 |
-| Minnesota | Midwest | 2 | 1 | 0 |
-| Mississippi | South | 1 | 0 | 0 |
+| Indiana | Midwest | 2 | 0 | 0 |
+| Iowa | Midwest | 2 | 1 | 0 |
+| Kansas | Midwest | 6 | 1 | 0 |
+| Kentucky | South | 2 | 0 | 0 |
+| Louisiana | South | 2 | 0 | 0 |
+| Maine | Northeast | 2 | 1 | 0 |
+| Maryland | South | 2 | 0 | 0 |
+| Massachusetts | Northeast | 2 | 1 | 0 |
+| Michigan | Midwest | 3 | 1 | 0 |
+| Minnesota | Midwest | 2 | 0 | 0 |
+| Mississippi | South | 2 | 1 | 0 |
 | Missouri | Midwest | 11 | 0 | 1 |
-| Montana | West | 1 | 0 | 0 |
+| Montana | West | 2 | 1 | 0 |
 | Nebraska | Midwest | 2 | 0 | 0 |
-| Nevada | West | 4 | 4 | 0 |
+| Nevada | West | 5 | 1 | 0 |
 | Nevada–Arizona | West | 1 | 0 | 0 |
-| New Hampshire | Northeast | 1 | 0 | 0 |
+| New Hampshire | Northeast | 2 | 1 | 0 |
 | New Jersey | Northeast | 2 | 0 | 0 |
-| New Mexico | West | 2 | 1 | 0 |
-| New York | Northeast | 4 | 0 | 0 |
-| North Carolina | South | 1 | 0 | 0 |
-| North Dakota | Midwest | 2 | 1 | 0 |
-| Ohio | Midwest | 1 | 0 | 0 |
-| Oklahoma | South | 1 | 0 | 0 |
-| Oregon | West | 2 | 1 | 0 |
-| Pennsylvania | Northeast | 2 | 1 | 0 |
-| Rhode Island | Northeast | 1 | 0 | 0 |
-| South Carolina | South | 2 | 1 | 0 |
-| South Dakota | Midwest | 1 | 0 | 0 |
-| Tennessee | South | 1 | 0 | 0 |
-| Texas | South | 2 | 1 | 0 |
-| Utah | West | 1 | 0 | 0 |
-| Vermont | Northeast | 1 | 0 | 0 |
-| Virginia | South | 2 | 1 | 0 |
-| Washington | West | 2 | 0 | 0 |
-| West Virginia | South | 2 | 1 | 0 |
-| Wisconsin | Midwest | 1 | 0 | 0 |
-| Wyoming | West | 2 | 1 | 0 |
+| New Mexico | West | 2 | 0 | 0 |
+| New York | Northeast | 5 | 1 | 0 |
+| North Carolina | South | 2 | 1 | 0 |
+| North Dakota | Midwest | 2 | 0 | 0 |
+| Ohio | Midwest | 2 | 1 | 0 |
+| Oklahoma | South | 2 | 1 | 0 |
+| Oregon | West | 3 | 1 | 0 |
+| Pennsylvania | Northeast | 3 | 1 | 0 |
+| Rhode Island | Northeast | 2 | 1 | 0 |
+| South Carolina | South | 2 | 0 | 0 |
+| South Dakota | Midwest | 2 | 1 | 0 |
+| Tennessee | South | 2 | 1 | 0 |
+| Texas | South | 2 | 0 | 0 |
+| Utah | West | 2 | 1 | 0 |
+| Vermont | Northeast | 2 | 1 | 0 |
+| Virginia | South | 3 | 1 | 0 |
+| Washington | West | 3 | 1 | 0 |
+| West Virginia | South | 2 | 0 | 0 |
+| Wisconsin | Midwest | 2 | 1 | 0 |
+| Wyoming | West | 2 | 0 | 0 |
 
 ## Architectural types
 
-The pack adds 18 federal buildings, five stations, two capitols, one county courthouse, one engineering structure, one museum and two historic hotels. Across Now, there are 49 federal buildings, 17 capitols, 14 engineering structures, 13 stations, 11 municipal buildings, nine park buildings, eight schools, seven museums, five cathedrals, four courthouses, four libraries, four fair buildings, two cultural halls, two structures classified as other and one fortification. The Federal filter also includes other types under federal stewardship.
+Pack D adds six cultural halls, four stations, four engineering structures, two cathedrals, two courthouses, one capitol, one municipal building, one exposition building, one fort, one museum and seven landmarks in the other structure category. Across Now there are 49 federal buildings, 18 engineering structures, 18 capitols, 17 stations, 12 municipal buildings, nine park buildings, nine other structures, eight schools, eight museums, eight cultural halls, seven cathedrals, six courthouses, five fair buildings, four libraries and two forts. The Federal filter also includes other types under federal stewardship.
+
+## Pack D evidence and limits
+
+- Pack D adds eight locations in the South, nine in the West, seven in the Northeast and six in the Midwest. Totals are 41 South, 39 West, 22 Northeast and 78 Midwest. The West includes the single shared Hoover Dam record.
+- An offline spatial check compared candidate property points with approved sites and checked nearby catalog aliases and complexes. Twenty-two of the additions are at least 55 km from the nearest Pack C pin. Boise’s cathedral, the Atlanta Fox Theatre and Piper’s Opera House add distinct architecture within already represented areas.
+- Six dossier links identify dated Library of Congress photographs and credit their recorded creators or publishers. Five are period photographs from Detroit Publishing. The sixth is Jack E. Boucher’s 1977 Historic American Engineering Record photograph of Sloss Furnace No. 1. The pack links to archive records and bundles no new image files.
+- Fort Monroe’s original construction predates the preferred era. The Fort Monroe point identifies the documented casemate area within the standing fort. The Anaconda stack point identifies the structure and the dossier directs visitors to the official overlook. The Memorial Hall pin is for the Philadelphia exposition building on Avenue of the Republic. Its similarly named counterpart in Massachusetts is a separate property.
 
 ## Pack C evidence and limits
 

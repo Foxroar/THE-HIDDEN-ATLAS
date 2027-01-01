@@ -4334,5 +4334,1625 @@
         "https://www.loc.gov/item/2016800951/"
       ]
     ]
+  },
+  {
+    "id": "landmark-delaware-breakwater-east-end",
+    "name": "Delaware Breakwater East End Lighthouse",
+    "place": "Lewes, Delaware",
+    "region": "South",
+    "point": [
+      38.79717,
+      -75.1
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1885",
+    "construction": {
+      "completion": 1885
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "State of Delaware",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Delaware Division of Historical and Cultural Affairs · East end of the inner breakwater",
+      "https://history.delaware.gov/2020/07/10/delaware-breakwater-east-end-lighthouse-to-be-repainted/"
+    ],
+    "reason": "Find the short red-brown conical tower at the east end of the inner breakwater.",
+    "then": "The East End Lighthouse was completed in 1885 on the inner breakwater at Lewes Harbor.",
+    "now": "The light was decommissioned in 1996 and transferred to Delaware in 1999. The state documented a repainting project in 2020.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://history.delaware.gov/2020/07/10/delaware-breakwater-east-end-lighthouse-to-be-repainted/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://history.delaware.gov/2020/07/10/delaware-breakwater-east-end-lighthouse-to-be-repainted/"
+      ],
+      [
+        "Lighthouse coordinates and construction chronology",
+        "https://en.wikipedia.org/wiki/Delaware_Breakwater_East_End_Light"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://history.delaware.gov/2020/07/10/delaware-breakwater-east-end-lighthouse-to-be-repainted/"
+      ]
+    ],
+    "aliases": [
+      "Delaware Breakwater East End Light"
+    ]
+  },
+  {
+    "id": "landmark-boise-st-john-cathedral",
+    "name": "Cathedral of St. John the Evangelist",
+    "place": "Boise, Idaho",
+    "region": "West",
+    "point": [
+      43.62132,
+      -116.19833
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1906–1921",
+    "construction": {
+      "completion": 1921,
+      "start": 1906
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "St. John’s Cathedral",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · Cathedral of Saint John the Evangelist",
+      "https://www.boisecathedral.org/"
+    ],
+    "reason": "Compare the abbreviated towers, wheel window and rusticated sandstone with the taller steeples envisioned for the design.",
+    "then": "Work on the Romanesque cathedral began in 1906. Much of the exterior was complete by 1912 and the cathedral was dedicated in 1921.",
+    "now": "It continues to serve as Boise’s cathedral. The planned steeples were left unfinished.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78001035_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78001035_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.boisecathedral.org/"
+      ]
+    ],
+    "aliases": [
+      "Boise St. John’s Cathedral",
+      "St. Johns Cathedral"
+    ]
+  },
+  {
+    "id": "landmark-dubuque-county-courthouse",
+    "name": "Dubuque County Courthouse",
+    "place": "Dubuque, Iowa",
+    "region": "Midwest",
+    "point": [
+      42.50091,
+      -90.66446
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1891–1893",
+    "construction": {
+      "completion": 1893,
+      "start": 1891
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Dubuque County",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 720 Central Ave, Dubuque, Iowa, 52001",
+      "https://www.traveldubuque.com/listing/dubuque-county-courthouse"
+    ],
+    "reason": "Look for the ornate tower. The National Register nomination describes the shaft ending in an interior stained-glass dome.",
+    "then": "Fridolin Heer and Son designed and built the courthouse in 1891–93.",
+    "now": "The courthouse survives on Central Avenue and is listed as a historic attraction by the local visitor bureau.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/71000298_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/71000298_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.traveldubuque.com/listing/dubuque-county-courthouse"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-bangor-thomas-hill-standpipe",
+    "name": "Thomas Hill Standpipe",
+    "place": "Bangor, Maine",
+    "region": "East",
+    "point": [
+      44.80739,
+      -68.78285
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1897",
+    "construction": {
+      "completion": 1897
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Bangor Water District",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · Thomas Hill Standpipe",
+      "https://www.bangorwater.org/thomas-hill-standpipe"
+    ],
+    "reason": "The shingled wooden shell encloses a riveted metal water tank.",
+    "then": "Built in 1897, the standpipe provided reserve water for firefighting and helped regulate pressure in downtown Bangor.",
+    "now": "The Water District documents the standing 1.5-million-gallon tank. Lights were added to its crown in 1912.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://www.bangorwater.org/thomas-hill-standpipe"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://www.bangorwater.org/thomas-hill-standpipe"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.bangorwater.org/thomas-hill-standpipe"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-springfield-union-station",
+    "name": "Springfield Union Station",
+    "place": "Springfield, Massachusetts",
+    "region": "East",
+    "point": [
+      42.10656,
+      -72.5937
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1926",
+    "construction": {
+      "completion": 1926
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Springfield Union Station",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 55 Frank B Murray St, Springfield, Massachusetts, 01103",
+      "https://www.greatamericanstations.com/stations/springfield-ma-spg/"
+    ],
+    "reason": "Look for the restored clock and train board in the terrazzo-floored concourse.",
+    "then": "The Boston and Albany Railroad opened this station in 1926.",
+    "now": "After rehabilitation, the station reopened as an intermodal center in 2017. Amtrak moved its operations back into the building in 2019.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://www.greatamericanstations.com/stations/springfield-ma-spg/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://www.greatamericanstations.com/stations/springfield-ma-spg/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.greatamericanstations.com/stations/springfield-ma-spg/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-hattiesburg-saenger",
+    "name": "Saenger Theater",
+    "place": "Hattiesburg, Mississippi",
+    "region": "South",
+    "point": [
+      31.32601,
+      -89.29047
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1929",
+    "construction": {
+      "completion": 1929
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Hattiesburg Saenger Theater",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 201 Forrest St, Hattiesburg, Mississippi, 39401",
+      "https://hattiesburgsaenger.com/history/"
+    ],
+    "reason": "Look for the meeting of decorative movie-palace traditions and Art Deco details.",
+    "then": "Built in 1929, the Hattiesburg movie palace served an audience accustomed to silent films as sound arrived.",
+    "now": "The venue survives as a performance space. The theater’s history records its revival after years of use as a cinema.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://hattiesburgsaenger.com/history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://hattiesburgsaenger.com/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://hattiesburgsaenger.com/history/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-anaconda-smelter-stack",
+    "name": "Anaconda Smelter Stack",
+    "place": "Anaconda, Montana",
+    "region": "West",
+    "point": [
+      46.1101,
+      -112.91404
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1919",
+    "construction": {
+      "completion": 1919
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Montana Fish, Wildlife & Parks",
+    "access": "View from the official state park overlook. The stack itself is closed to visitors.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "National Register · Anaconda smelter stack",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/87000607"
+    ],
+    "reason": "Compare the height of the single standing brick chimney with the valley below.",
+    "then": "The brick smelter stack was completed in 1919 for the Anaconda Copper Mining Company.",
+    "now": "The preserved stack stands above Anaconda. The state park provides a viewing area away from the stack itself.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://fwp.mt.gov/stateparks/anaconda-smoke-stack/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://fwp.mt.gov/stateparks/anaconda-smoke-stack/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://fwp.mt.gov/stateparks/anaconda-smoke-stack/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-mount-washington-hotel",
+    "name": "Mount Washington Hotel",
+    "place": "Bretton Woods, New Hampshire",
+    "region": "East",
+    "point": [
+      44.25739,
+      -71.43953
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1902",
+    "construction": {
+      "completion": 1902
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Omni Hotels & Resorts",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "LOC states no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 310 Mount Washington Hotel Rd, Bretton Woods, New Hampshire, 03575",
+      "https://www.omnihotels.com/hotels/bretton-woods-mount-washington/property-details/history"
+    ],
+    "reason": "Compare the archived photograph of the foundations with the scale of the finished hotel and its 903-foot veranda.",
+    "then": "Joseph Stickney completed the White Mountains resort hotel in 1902.",
+    "now": "The hotel remains in use and interprets both its early resort years and the 1944 Bretton Woods conference.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://www.omnihotels.com/hotels/bretton-woods-mount-washington/property-details/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://www.omnihotels.com/hotels/bretton-woods-mount-washington/property-details/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.omnihotels.com/hotels/bretton-woods-mount-washington/property-details/history"
+      ]
+    ],
+    "aliases": [
+      "Omni Mount Washington Resort"
+    ],
+    "archival": [
+      [
+        "Foundations of Mount Washington Hotel, 1900–05 · Detroit Publishing Co. (publisher) · Library of Congress, item 2016811825",
+        "https://www.loc.gov/pictures/collection/det/item/2016811825/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-asheville-st-lawrence-basilica",
+    "name": "Basilica of Saint Lawrence",
+    "place": "Asheville, North Carolina",
+    "region": "South",
+    "point": [
+      35.59735,
+      -82.5563
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1905–1909",
+    "construction": {
+      "completion": 1909,
+      "start": 1905
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Basilica of Saint Lawrence",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 97 Haywood St, Asheville, North Carolina, 28801",
+      "https://saintlawrencebasilica.org/"
+    ],
+    "reason": "Look up at the expansive oval dome. Its structural tiles are laid in layers to form the vault.",
+    "then": "Rafael Guastavino and Richard Sharp Smith began the Asheville church in 1905. Its completion dates to 1909. Guastavino’s system used structural tile in place of conventional timber vault framing.",
+    "now": "The standing basilica documents Guastavino’s work and houses his crypt.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://saintlawrencebasilica.org/the-architect"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://saintlawrencebasilica.org/the-architect"
+      ],
+      [
+        "Basilica · Art and architecture",
+        "https://saintlawrencebasilica.org/art-and-architecture"
+      ],
+      [
+        "Basilica of St. Lawrence · Completion chronology",
+        "https://en.wikipedia.org/wiki/Basilica_of_St._Lawrence,_Asheville"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://saintlawrencebasilica.org/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-cincinnati-union-terminal",
+    "name": "Cincinnati Union Terminal",
+    "place": "Cincinnati, Ohio",
+    "region": "Midwest",
+    "point": [
+      39.10994,
+      -84.53747
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1929–1933",
+    "construction": {
+      "completion": 1933,
+      "start": 1929
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Cincinnati Museum Center",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Cincinnati Union Terminal · Building coordinates",
+      "https://en.wikipedia.org/wiki/Cincinnati_Union_Terminal"
+    ],
+    "reason": "Compare the broad semicircular front with the scale of the mosaic-lined rotunda.",
+    "then": "Construction began in 1929 and the Art Deco rail terminal opened in 1933.",
+    "now": "The terminal survives as the Cincinnati Museum Center and a passenger rail stop.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://www.cincymuseum.org/union-terminal/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://www.cincymuseum.org/union-terminal/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.cincymuseum.org/union-terminal/"
+      ]
+    ],
+    "aliases": [
+      "Cincinnati Museum Center"
+    ]
+  },
+  {
+    "id": "landmark-tulsa-holy-family-cathedral",
+    "name": "Holy Family Cathedral",
+    "place": "Tulsa, Oklahoma",
+    "region": "South",
+    "point": [
+      36.1476,
+      -95.98963
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1912–1914",
+    "construction": {
+      "completion": 1914,
+      "start": 1912
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Holy Family Cathedral",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 820 S Boulder Ave, Tulsa, Oklahoma, 74119",
+      "https://www.tulsacathedral.com/"
+    ],
+    "reason": "Look at the Gothic composition of the three spires and the richly detailed altars described in the nomination.",
+    "then": "Construction began in 1912 and the Gothic church was completed in April 1914.",
+    "now": "The cathedral continues to serve its congregation in downtown Tulsa.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82003704_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82003704_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.tulsacathedral.com/"
+      ]
+    ],
+    "aliases": [
+      "Holy Family Church Tulsa"
+    ]
+  },
+  {
+    "id": "landmark-newport-casino",
+    "name": "Newport Casino",
+    "place": "Newport, Rhode Island",
+    "region": "East",
+    "point": [
+      41.48261,
+      -71.30631
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1880",
+    "construction": {
+      "completion": 1880
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "International Tennis Hall of Fame",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "LOC states no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 194 Bellevue Ave, Newport, Rhode Island, 02840",
+      "https://www.tennisfame.com/grounds"
+    ],
+    "reason": "Compare the modest street frontage with the shingled galleries and court visible in the c. 1905 photograph.",
+    "then": "McKim, Mead & White designed the Newport Casino, constructed in 1880. The grounds hosted the first U.S. national lawn tennis championships in 1881.",
+    "now": "The historic complex houses the International Tennis Hall of Fame. The pin identifies the Bellevue Avenue clubhouse front.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/70000083_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/70000083_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.tennisfame.com/grounds"
+      ]
+    ],
+    "aliases": [
+      "International Tennis Hall of Fame"
+    ],
+    "archival": [
+      [
+        "Court of the casino, c. 1905 · Detroit Publishing Co. (publisher and copyright claimant) · Library of Congress, item 2016801092",
+        "https://www.loc.gov/pictures/collection/det/item/2016801092/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-mitchell-corn-palace",
+    "name": "Mitchell Corn Palace",
+    "place": "Mitchell, South Dakota",
+    "region": "Midwest",
+    "point": [
+      43.71478,
+      -98.0254
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1921",
+    "construction": {
+      "completion": 1921
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "City of Mitchell",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 604 N Main St, Mitchell, South Dakota, 57301",
+      "https://cornpalace.com/149/Corn-Palace-History"
+    ],
+    "reason": "Read the current exterior as a working display of agricultural materials on a permanent hall.",
+    "then": "Mitchell completed its third Corn Palace in 1921 as the annual festival outgrew the earlier venues.",
+    "now": "The 1921 building survives with later decorative changes and hosts events. The city renews the corn murals.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://cornpalace.com/149/Corn-Palace-History"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://cornpalace.com/149/Corn-Palace-History"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://cornpalace.com/149/Corn-Palace-History"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-chattanooga-terminal-station",
+    "name": "Chattanooga Terminal Station",
+    "place": "Chattanooga, Tennessee",
+    "region": "South",
+    "point": [
+      35.03722,
+      -85.30683
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1906–1908",
+    "construction": {
+      "completion": 1908,
+      "start": 1906
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Chattanooga Choo Choo",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 1400 Market St, Chattanooga, Tennessee, 37402",
+      "https://choochoo.com/history/"
+    ],
+    "reason": "Trace the broad entrance arch into the former waiting room with its domed, skylit roof.",
+    "then": "Southern Railway built the terminal in 1906–08. Its first train arrived in 1909 according to the current steward.",
+    "now": "The station became the Chattanooga Choo Choo complex after passenger rail service ended.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/73001778_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/73001778_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://choochoo.com/history/"
+      ]
+    ],
+    "aliases": [
+      "Chattanooga Choo Choo"
+    ]
+  },
+  {
+    "id": "landmark-ogden-union-station",
+    "name": "Ogden Union Station",
+    "place": "Ogden, Utah",
+    "region": "West",
+    "point": [
+      41.22078,
+      -111.97974
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1924",
+    "construction": {
+      "completion": 1924
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Ogden City",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 2501 Wall Ave, Ogden, Utah, 84401",
+      "https://www.ogdencity.gov/1331/Venue-Rentals"
+    ],
+    "reason": "Compare the rounded arches and vivid tile roof documented in the National Register nomination.",
+    "then": "The present station was built in 1924 on the earlier station’s foundation after a 1923 fire.",
+    "now": "The station remains standing as a venue in Ogden. The historic rail depot and its later public uses occupy the same property.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/71000867_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/71000867_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.ogdencity.gov/1331/Venue-Rentals"
+      ]
+    ],
+    "aliases": [],
+    "alteration": "Rebuilt in 1924 on the foundation of the depot lost to fire the prior year."
+  },
+  {
+    "id": "landmark-bennington-battle-monument",
+    "name": "Bennington Battle Monument",
+    "place": "Bennington, Vermont",
+    "region": "East",
+    "point": [
+      42.88912,
+      -73.21648
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1891",
+    "construction": {
+      "completion": 1891
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Bennington Battle Monument",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "LOC states no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 15 Monument Cir, Bennington, Vermont, 05201",
+      "https://benningtonbattlemonument.com/"
+    ],
+    "reason": "Look at the long taper of the blue-gray limestone tower and the distant horizon it marks.",
+    "then": "The limestone monument was completed and dedicated in 1891 to commemorate the Battle of Bennington.",
+    "now": "The monument survives as a historic site with seasonal visitor information from its operator.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://benningtonbattlemonument.com/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://benningtonbattlemonument.com/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://benningtonbattlemonument.com/"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "Battle monument, c. 1905 · Detroit Publishing Co. (publisher and copyright claimant) · Library of Congress, item 2016804539",
+        "https://www.loc.gov/pictures/collection/det/item/2016804539/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-milwaukee-city-hall",
+    "name": "Milwaukee City Hall",
+    "place": "Milwaukee, Wisconsin",
+    "region": "Midwest",
+    "point": [
+      43.04173,
+      -87.90975
+    ],
+    "architectureType": "municipal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1895",
+    "construction": {
+      "completion": 1895
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "City of Milwaukee",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "LOC states no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 200 E Wells St, Milwaukee, Wisconsin, 53202",
+      "https://city.milwaukee.gov/cityclerk/offnav/tours"
+    ],
+    "reason": "Compare the pink terra-cotta upper stories and bell tower with the c. 1900 photograph.",
+    "then": "Milwaukee completed its municipal hall in 1895. The nomination describes a Renaissance composition and a tall, heavily ornamented tower.",
+    "now": "The building remains City Hall. The clerk’s office provides information about its restoration and tours.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/73000085_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/73000085_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://city.milwaukee.gov/cityclerk/offnav/tours"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "Milwaukee City Hall, c. 1900 · Detroit Publishing Co. (publisher) · Library of Congress, item 2016808468",
+        "https://www.loc.gov/pictures/collection/det/item/2016808468/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-philadelphia-memorial-hall",
+    "name": "Memorial Hall (Centennial Exhibition)",
+    "place": "Philadelphia, Pennsylvania",
+    "region": "East",
+    "point": [
+      39.97917,
+      -75.20972
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1876",
+    "construction": {
+      "completion": 1876
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Please Touch Museum",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "LOC states no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Centennial Memorial Hall · Building coordinates",
+      "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+    ],
+    "reason": "Look for the domed center and symmetrical wings in the Detroit Publishing photograph.",
+    "then": "Memorial Hall served as the art gallery of the 1876 Centennial Exhibition, the first major international exposition held in the United States.",
+    "now": "The permanent fair building survives in Fairmount Park and houses the Please Touch Museum.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://www.pleasetouchmuseum.org/about/history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://www.pleasetouchmuseum.org/about/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.pleasetouchmuseum.org/about/history/"
+      ]
+    ],
+    "aliases": [
+      "Please Touch Museum",
+      "Centennial Exhibition",
+      "1876 World’s Fair"
+    ],
+    "association": "Centennial Exhibition (1876).",
+    "archival": [
+      [
+        "Memorial Hall in Fairmount Park, c. 1900 · Detroit Publishing Co. (publisher and copyright claimant) · Library of Congress, item 2016800221",
+        "https://www.loc.gov/pictures/collection/det/item/2016800221/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-mount-hood-timberline-lodge",
+    "name": "Timberline Lodge",
+    "place": "Government Camp, Oregon",
+    "region": "West",
+    "point": [
+      45.33111,
+      -121.71
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1937",
+    "construction": {
+      "completion": 1937
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Timberline Lodge",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Timberline Lodge · Building coordinates",
+      "https://en.wikipedia.org/wiki/Timberline_Lodge"
+    ],
+    "reason": "Compare its heavy timber and stone with the handmade furnishings the lodge documents.",
+    "then": "Built in 1937 on the south slope of Mount Hood, the lodge reflects a public-works effort that combined construction with craft work.",
+    "now": "The building remains a lodge and a National Historic Landmark.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://timberlinelodge.com/discover/about-us/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://timberlinelodge.com/discover/about-us/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://timberlinelodge.com/discover/about-us/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-spokane-davenport-hotel",
+    "name": "Historic Davenport Hotel",
+    "place": "Spokane, Washington",
+    "region": "West",
+    "point": [
+      47.65688,
+      -117.4237
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1914",
+    "construction": {
+      "completion": 1914
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Davenport Hotel",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 10 S Post St, Spokane, Washington, 99201",
+      "https://www.davenporthotelcollection.com/press/the-davenport-hotel-autograph-collection-inducted-into-historic-hotels-of-america/"
+    ],
+    "reason": "Look for the quiet exterior and the opulent historic spaces documented in the hotel’s National Register nomination.",
+    "then": "The Davenport Hotel opened in 1914. Kirtland Cutter gave it an eclectic Florentine exterior.",
+    "now": "The historic Davenport continues as a hotel distinct from other properties bearing the Davenport name.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/75001874_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/75001874_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.davenporthotelcollection.com/press/the-davenport-hotel-autograph-collection-inducted-into-historic-hotels-of-america/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-atlanta-fox-theatre",
+    "name": "Fox Theatre",
+    "place": "Atlanta, Georgia",
+    "region": "South",
+    "point": [
+      33.77263,
+      -84.38561
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1927–1929",
+    "construction": {
+      "completion": 1929,
+      "start": 1927
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Fox Theatre",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 660 Peachtree St NE, Atlanta, Georgia, 30308",
+      "https://www.georgiaencyclopedia.org/articles/arts-culture/fox-theatre/"
+    ],
+    "reason": "Look for the striped brickwork and arched openings outside, and the illusion of a night sky in the auditorium.",
+    "then": "Work began in 1927 on the building planned as a Shriners temple. It opened as a theater in 1929.",
+    "now": "Preservationists rallied to save the Fox, and it remains an Atlanta performance venue.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://www.georgiaencyclopedia.org/articles/arts-culture/fox-theatre/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://www.georgiaencyclopedia.org/articles/arts-culture/fox-theatre/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.georgiaencyclopedia.org/articles/arts-culture/fox-theatre/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-birmingham-sloss-number-one",
+    "name": "Sloss Furnaces, No. 1 Furnace",
+    "place": "Birmingham, Alabama",
+    "region": "South",
+    "point": [
+      33.52064,
+      -86.79092
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1881–1882",
+    "construction": {
+      "completion": 1882,
+      "start": 1881
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Sloss Furnaces National Historic Landmark",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "LOC states no known restrictions on U.S. Government images and cautions that copied images may be restricted. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "National Register · No. 1 Furnace at Sloss",
+      "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/72000162_text"
+    ],
+    "reason": "The 1977 HAER photograph documents the top of No. 1 and helps distinguish it from the neighboring furnace.",
+    "then": "Furnace No. 1 went into operation in 1882. The surviving form reflects a major reconstruction during the 1927–31 modernization.",
+    "now": "The furnace survives within the interpreted industrial site. This dossier identifies No. 1 rather than assigning a separate pin to every structure in the works.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/72000162_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/72000162_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.loc.gov/item/al0950/"
+      ]
+    ],
+    "aliases": [],
+    "alteration": "Furnace No. 1 entered service in 1882. The surviving form reflects reconstruction during the 1927–31 works.",
+    "archival": [
+      [
+        "Southeast view of No. 1 Furnace, 1977 · Jack E. Boucher · Library of Congress, HAER ALA,37-BIRM,4--23",
+        "https://www.loc.gov/pictures/collection/hh/item/al0249.photos.002884p/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-wichita-orpheum",
+    "name": "Orpheum Theatre",
+    "place": "Wichita, Kansas",
+    "region": "Midwest",
+    "point": [
+      37.68829,
+      -97.33536
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1921–1922",
+    "construction": {
+      "completion": 1922,
+      "start": 1921
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Wichita Orpheum Theatre",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 200 N Broadway Ave, Wichita, Kansas, 67202",
+      "https://wichitaorpheum.com/history"
+    ],
+    "reason": "Look for the Andalusian garden-inspired details of an early design that anticipates the atmospheric theater.",
+    "then": "John Eberson designed the Orpheum, which opened on September 4, 1922 as a vaudeville and movie theater.",
+    "now": "The building survives in Wichita. The theater’s operator documents its preservation and programs.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://wichitaorpheum.com/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://wichitaorpheum.com/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://wichitaorpheum.com/history"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-virginia-city-pipers-opera-house",
+    "name": "Piper’s Opera House",
+    "place": "Virginia City, Nevada",
+    "region": "West",
+    "point": [
+      39.31105,
+      -119.65022
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1885",
+    "construction": {
+      "completion": 1885
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Piper’s Opera House",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · Piper's Opera House",
+      "https://pipersoperahouse.com/history/"
+    ],
+    "reason": "The sloped horseshoe balcony and raked stage preserve the proportions of a mining-era theater.",
+    "then": "The Piper family built the existing opera house in 1885, following earlier theaters associated with the family.",
+    "now": "The hall was restored and reopened as a working museum and performing arts venue.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/97000217_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/97000217_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://pipersoperahouse.com/history/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-bisbee-copper-queen-hotel",
+    "name": "Copper Queen Hotel",
+    "place": "Bisbee, Arizona",
+    "region": "West",
+    "point": [
+      31.44247,
+      -109.91445
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1902",
+    "construction": {
+      "completion": 1902
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Copper Queen Hotel",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 11 Howell, Bisbee, Arizona, 85603",
+      "https://copperqueen.com/"
+    ],
+    "reason": "Look for the hotel’s stepped setting on Howell Avenue in the steep mining town.",
+    "then": "The Copper Queen Hotel was built in 1902 during Bisbee’s mining boom.",
+    "now": "The building remains open as the Copper Queen Hotel in Bisbee.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://copperqueen.com/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://copperqueen.com/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://copperqueen.com/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-colorado-springs-el-paso-courthouse",
+    "name": "El Paso County Courthouse (Pioneers Museum)",
+    "place": "Colorado Springs, Colorado",
+    "region": "West",
+    "point": [
+      38.82999,
+      -104.82276
+    ],
+    "architectureType": "museum",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1903",
+    "construction": {
+      "completion": 1903
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Colorado Springs Pioneers Museum",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "National Register · El Paso County Courthouse, 215 S. Tejon Street",
+      "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/72000272_text"
+    ],
+    "reason": "Look for the four clock faces on the tower and the dome above its Corinthian columns.",
+    "then": "El Paso County’s courthouse dates to 1903.",
+    "now": "The Colorado Springs Pioneers Museum moved into the former courthouse and uses it to interpret the Pikes Peak region.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/72000272_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/72000272_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.cspm.org/about-us/"
+      ]
+    ],
+    "aliases": [
+      "Colorado Springs Pioneers Museum"
+    ]
+  },
+  {
+    "id": "landmark-santa-barbara-county-courthouse",
+    "name": "Santa Barbara County Courthouse",
+    "place": "Santa Barbara, California",
+    "region": "West",
+    "point": [
+      34.4243,
+      -119.70247
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1926–1929",
+    "construction": {
+      "completion": 1929,
+      "start": 1926
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Santa Barbara County",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 1100 Anacapa St, Santa Barbara, California, 93101",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/81000177"
+    ],
+    "reason": "Look for the tower at the junction of the main arch and the Mural Room loggia.",
+    "then": "Santa Barbara’s courthouse was dedicated in 1929. Its designers drew on Andalusian architecture for a modified Spanish castle plan.",
+    "now": "Santa Barbara’s historic courthouse survives with its clock tower, Mural Room and landscaped garden.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/81000177_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/81000177_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/81000177"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-michigan-state-capitol",
+    "name": "Michigan State Capitol",
+    "place": "Lansing, Michigan",
+    "region": "Midwest",
+    "point": [
+      42.73359,
+      -84.55546
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1872–1878",
+    "construction": {
+      "completion": 1878,
+      "start": 1872
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "State of Michigan",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · Michigan State Capitol",
+      "https://capitol.michigan.gov/"
+    ],
+    "reason": "Look up at the slender cast- and sheet-iron dome. Its narrow drum gives it a distinct profile.",
+    "then": "Elijah E. Myers designed the Lansing capitol, built in the 1870s and dedicated in 1879.",
+    "now": "The building continues to serve as Michigan’s state capitol and offers official visitor information.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/71000396_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/71000396_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://capitol.michigan.gov/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-buffalo-richardson-towers",
+    "name": "Richardson Olmsted Towers Building",
+    "place": "Buffalo, New York",
+    "region": "East",
+    "point": [
+      42.92861,
+      -78.88197
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1880",
+    "construction": {
+      "completion": 1880
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Richardson Olmsted Campus",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Richardson Olmsted Complex · Central Towers Building",
+      "https://en.wikipedia.org/wiki/Richardson_Olmsted_Complex"
+    ],
+    "reason": "Recognize the twin towers at the head of the stepped ward plan.",
+    "then": "The Buffalo State Hospital began admitting patients in 1880. H. H. Richardson’s central administration building anchors the hospital plan, whose remaining wings were finished in later phases.",
+    "now": "The Towers Building and two adjoining buildings have been adapted for hotel use. The pin locates the central building.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://en.wikipedia.org/wiki/Richardson_Olmsted_Complex"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://en.wikipedia.org/wiki/Richardson_Olmsted_Complex"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://richardson-olmsted.com/"
+      ]
+    ],
+    "aliases": [
+      "Buffalo State Hospital",
+      "Richardson Olmsted Complex"
+    ]
+  },
+  {
+    "id": "landmark-fort-monroe-stone-fort",
+    "name": "Fort Monroe",
+    "place": "Hampton, Virginia",
+    "region": "South",
+    "point": [
+      37.00162,
+      -76.30882
+    ],
+    "architectureType": "fort",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1819–1834",
+    "construction": {
+      "completion": 1834,
+      "start": 1819
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "National Park Service",
+    "access": "Check current visitor access with the steward. The point identifies the property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Fort Monroe · Casemate Museum within the stone fort",
+      "https://fortmonroe.org/things-to-do/casemate-museum/"
+    ],
+    "reason": "Follow the masonry outline and the relationship between the walls, moat and enclosed grounds.",
+    "then": "Begun in 1819 and largely completed by 1834, the stone fort was built on Old Point Comfort.",
+    "now": "The surviving fort is interpreted as a national monument. Its casemates saw changes in use during the site’s long occupation.",
+    "sources": [
+      [
+        "Building history and architecture",
+        "https://www.nps.gov/fomr/learn/historyculture/index.htm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Building history and architecture",
+        "https://www.nps.gov/fomr/learn/historyculture/index.htm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://fortmonroe.org/things-to-do/casemate-museum/"
+      ]
+    ],
+    "aliases": [
+      "Old Point Comfort",
+      "Casemate Museum"
+    ]
   }
 ]
