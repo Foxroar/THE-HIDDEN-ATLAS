@@ -133,8 +133,8 @@ test('the state ledger matches the reviewed layers and counts the border site on
   const now = mapSites(sites, false);
   const then = mapSites(sites, true);
   assert.ok([...now, ...then].every(site => areas.has(stateOf(site))));
-  const start = now.findIndex(site => site.id === 'landmark-delaware-breakwater-east-end');
-  assert.equal(start, 150);
+  const start = now.findIndex(site => site.id === 'landmark-fairbanks-lacey-street-theatre');
+  assert.equal(start, 180);
   const pack = now.slice(start, start + 30);
   for (const [, area, current, added, lost] of rows) {
     const matches = site => stateOf(site) === area;
@@ -145,12 +145,10 @@ test('the state ledger matches the reviewed layers and counts the border site on
   assert.equal(pack.length, 30);
   assert.equal(rows.filter(row => +row[3] > 0).length, 30);
   const previousCounts = Object.groupBy(now.slice(0, start), stateOf);
-  const previouslyThin = Object.keys(previousCounts)
-    .filter(area => area !== 'D.C.' && area !== 'Nevada–Arizona' && previousCounts[area].length === 1);
-  assert.equal(previouslyThin.length, 17);
-  for (const area of previouslyThin) {
-    assert.equal(pack.filter(site => stateOf(site) === area).length, 1, area);
-  }
+  const stillAtTwo = Object.keys(previousCounts).filter(area =>
+    previousCounts[area].length === 2 && now.filter(site => stateOf(site) === area).length === 2);
+  assert.deepEqual(stillAtTwo.sort(), ['Delaware', 'Rhode Island', 'South Carolina', 'Utah']);
+  for (const site of pack) assert.equal(previousCounts[stateOf(site)].length, 2);
   assert.ok(pack.every(site => site.tier === 'Landmark' && site.locationBasis === 'public property point'));
   assert.ok(pack.filter(site => site.archival?.length).length >= 5);
 });
@@ -194,4 +192,17 @@ test('Memorial Hall is the Philadelphia Centennial Exhibition building and remai
   assert.ok(mapSites([hall], false).includes(hall));
   assert.equal(mapSites([hall], true).length, 0);
   assert.match(hall.archival[0][1], /loc\.gov\/.*2016800221/);
+});
+
+test('new island and Alaska sites remain in their state views and Worcester keeps its original date', () => {
+  const {inOverviewArea} = require('../regional/index');
+  for (const [id, area] of [['landmark-fairbanks-lacey-street-theatre', 'Alaska'], ['landmark-wailuku-iao-theater', 'Hawaii']]) {
+    const site = mapSites(sites, false).find(record => record.id === id);
+    assert.ok(site && inOverviewArea(site, area) && !inOverviewArea(site));
+  }
+  const [station] = searchSites('Worcester Union Station', 'type-station');
+  assert.equal(station.id, 'landmark-worcester-union-station');
+  assert.equal(station.year, '1911');
+  assert.match(station.alteration, /2000/);
+  assert.match(station.archival[0][1], /loc\.gov\/.*2016810386/);
 });
