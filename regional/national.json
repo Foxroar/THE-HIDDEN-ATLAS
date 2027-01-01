@@ -1,0 +1,631 @@
+[
+  {
+    "id": "landmark-national-cathedral",
+    "name": "Washington National Cathedral",
+    "place": "Washington, D.C.",
+    "region": "East",
+    "point": [
+      38.9306,
+      -77.0708
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1907–1990",
+    "construction": {
+      "start": 1907,
+      "completion": 1990
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Washington National Cathedral",
+    "association": "",
+    "alteration": "",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://cathedral.org/discover/history/"
+    ],
+    "reason": "Construction began in 1907. The cathedral records the placement of its final stone in 1990.",
+    "then": "Construction began in 1907. The cathedral records the placement of its final stone in 1990.",
+    "now": "The cathedral remains standing on Mount Saint Alban.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://cathedral.org/discover/history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://cathedral.org/discover/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://cathedral.org/discover/history/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-st-john-divine",
+    "name": "Cathedral of Saint John the Divine",
+    "place": "New York, New York",
+    "region": "East",
+    "point": [
+      40.8038,
+      -73.9619
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1892",
+    "construction": {
+      "start": 1892
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Cathedral of Saint John the Divine",
+    "association": "",
+    "alteration": "",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://www.stjohndivine.org/visit"
+    ],
+    "reason": "The cathedral began construction in 1892.",
+    "then": "The cathedral began construction in 1892.",
+    "now": "The cathedral at 1047 Amsterdam Avenue remains unfinished, according to its visitor information.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://www.stjohndivine.org/visit"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://www.stjohndivine.org/visit"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://www.stjohndivine.org/visit"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-st-louis-cathedral",
+    "name": "Cathedral Basilica of Saint Louis",
+    "place": "St. Louis, Missouri",
+    "region": "Midwest",
+    "point": [
+      38.6425,
+      -90.2548
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1907",
+    "construction": {
+      "start": 1907
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Cathedral Basilica of Saint Louis",
+    "association": "",
+    "alteration": "",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://cathedralstl.org/about"
+    ],
+    "reason": "Construction started in 1907, the cornerstone was laid in 1908, and Mass was first celebrated there in 1914.",
+    "then": "Construction started in 1907, the cornerstone was laid in 1908, and Mass was first celebrated there in 1914.",
+    "now": "The cathedral remains at 4431 Lindell Boulevard.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://cathedralstl.org/about"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://cathedralstl.org/about"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://cathedralstl.org/about"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-general-post-office",
+    "name": "General Post Office",
+    "place": "Washington, D.C.",
+    "region": "East",
+    "point": [
+      38.89677,
+      -77.02248
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1839–1842",
+    "construction": {
+      "start": 1839,
+      "completion": 1842
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Federal",
+    "association": "",
+    "alteration": "Expanded between 1855 and 1866.",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "National Register property 69000311",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/69000311"
+    ],
+    "reason": "The original General Post Office section was constructed from 1839 to 1842.",
+    "then": "The original General Post Office section was constructed from 1839 to 1842.",
+    "now": "The GSA identifies the surviving former post office and its later expansion.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/general-post-office-washington-dc"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/general-post-office-washington-dc"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/general-post-office-washington-dc"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-hamilton-custom-house",
+    "name": "Alexander Hamilton U.S. Custom House",
+    "place": "New York, New York",
+    "region": "East",
+    "point": [
+      40.7042,
+      -74.0133
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1900–1907",
+    "construction": {
+      "completion": 1907,
+      "start": 1900
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Federal",
+    "association": "",
+    "alteration": "",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/alexander-hamilton-us-custom-house-new-york-ny"
+    ],
+    "reason": "The Beaux-Arts Custom House at Bowling Green was completed in 1907.",
+    "then": "The Beaux-Arts Custom House at Bowling Green was completed in 1907.",
+    "now": "The GSA identifies the surviving federal building at 1 Bowling Green.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/alexander-hamilton-us-custom-house-new-york-ny"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/alexander-hamilton-us-custom-house-new-york-ny"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/alexander-hamilton-us-custom-house-new-york-ny"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-foley-courthouse",
+    "name": "James T. Foley U.S. Post Office and Courthouse",
+    "place": "Albany, New York",
+    "region": "East",
+    "point": [
+      42.64955,
+      -73.75016
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1932–1934",
+    "construction": {
+      "start": 1932,
+      "completion": 1934
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Federal",
+    "association": "",
+    "alteration": "",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "National Register property 100005000",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/100005000"
+    ],
+    "reason": "Construction of the Art Deco federal building began in 1932 and finished in 1934.",
+    "then": "Construction of the Art Deco federal building began in 1932 and finished in 1934.",
+    "now": "The GSA identifies the building at 445 Broadway.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-t-foley-us-post-office-and-courthouse-albany-ny"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-t-foley-us-post-office-and-courthouse-albany-ny"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-t-foley-us-post-office-and-courthouse-albany-ny"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-space-needle",
+    "name": "Space Needle",
+    "place": "Seattle, Washington",
+    "region": "West",
+    "point": [
+      47.6205,
+      -122.3493
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1962",
+    "construction": {
+      "completion": 1962
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Space Needle",
+    "association": "Century 21 Exposition",
+    "alteration": "Later visitor-level renovations.",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://www.spaceneedle.com/history"
+    ],
+    "reason": "The tower opened for Seattle’s 1962 World’s Fair.",
+    "then": "The tower opened for Seattle’s 1962 World’s Fair.",
+    "now": "The tower survives at Seattle Center. Its historic fabric and later alterations are distinct phases.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://www.spaceneedle.com/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://www.spaceneedle.com/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://www.spaceneedle.com/history"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-sf-palace",
+    "name": "Palace of Fine Arts",
+    "place": "San Francisco, California",
+    "region": "West",
+    "point": [
+      37.8028,
+      -122.4484
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1915",
+    "construction": {
+      "completion": 1915
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "San Francisco Recreation and Parks",
+    "association": "Panama-Pacific International Exposition",
+    "alteration": "Major reconstruction in 1964–1967 and 1973–1974.",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://sfrecpark.org/917/Palace-of-Fine-Arts"
+    ],
+    "reason": "The original Palace was built for the 1915 Panama-Pacific International Exposition.",
+    "then": "The original Palace was built for the 1915 Panama-Pacific International Exposition.",
+    "now": "The surviving complex incorporates later reconstruction.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://sfrecpark.org/917/Palace-of-Fine-Arts"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://sfrecpark.org/917/Palace-of-Fine-Arts"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://sfrecpark.org/DocumentCenter/View/16356/SFMAP_Publish#page=15"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-hoover-dam",
+    "name": "Hoover Dam",
+    "place": "Black Canyon, Nevada–Arizona",
+    "region": "West",
+    "point": [
+      36.0161,
+      -114.7377
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1935",
+    "construction": {
+      "completion": 1935
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Federal",
+    "association": "",
+    "alteration": "",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://www.usbr.gov/lc/hooverdam/history/essays/biggest.html"
+    ],
+    "reason": "The Bureau of Reclamation dates completion of the concrete dam to 1935.",
+    "then": "The Bureau of Reclamation dates completion of the concrete dam to 1935.",
+    "now": "The dam remains on the Colorado River in Black Canyon.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://www.usbr.gov/lc/hooverdam/history/essays/biggest.html"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://www.usbr.gov/lc/hooverdam/history/essays/biggest.html"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://www.usbr.gov/lc/hooverdam/history/essays/biggest.html"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-golden-gate",
+    "name": "Golden Gate Bridge",
+    "place": "San Francisco and Marin County, California",
+    "region": "West",
+    "point": [
+      37.8199,
+      -122.4783
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1933–1937",
+    "construction": {
+      "start": 1933,
+      "completion": 1937
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Golden Gate Bridge District",
+    "association": "",
+    "alteration": "",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://www.goldengate.org/bridge/history-research/bridge-construction/"
+    ],
+    "reason": "Construction of the suspension bridge began in 1933. It opened in 1937.",
+    "then": "Construction of the suspension bridge began in 1933. It opened in 1937.",
+    "now": "The bridge remains the crossing at the entrance to San Francisco Bay.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://www.goldengate.org/bridge/history-research/bridge-construction/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Golden Gate Bridge District construction statistics",
+        "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://www.goldengate.org/bridge/history-research/bridge-construction/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-brooklyn-bridge",
+    "name": "Brooklyn Bridge",
+    "place": "New York, New York",
+    "region": "East",
+    "point": [
+      40.7061,
+      -73.9969
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1883",
+    "construction": {
+      "completion": 1883
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "New York City Department of Transportation",
+    "association": "",
+    "alteration": "",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml"
+    ],
+    "reason": "The bridge opened in 1883 across the East River.",
+    "then": "The bridge opened in 1883 across the East River.",
+    "now": "NYC DOT identifies the surviving crossing between Manhattan and Brooklyn.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-los-angeles-union-station",
+    "name": "Los Angeles Union Station",
+    "place": "Los Angeles, California",
+    "region": "West",
+    "point": [
+      34.0561,
+      -118.2365
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1939",
+    "construction": {
+      "completion": 1939
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2026-12-26",
+    "stewardship": "Los Angeles Union Station",
+    "association": "",
+    "alteration": "",
+    "access": "Check the steward for access and hours.",
+    "evidenceRights": "Original factual summary with source links. No source imagery reproduced.",
+    "locationSource": [
+      "Official property history and location",
+      "https://www.unionstationla.com/history"
+    ],
+    "reason": "The station opened in 1939, consolidating services of three railroads.",
+    "then": "The station opened in 1939, consolidating services of three railroads.",
+    "now": "The historic station remains in use as a transportation hub.",
+    "sources": [
+      [
+        "Official property history and location",
+        "https://www.unionstationla.com/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Official property history and location",
+        "https://www.unionstationla.com/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Steward record for current context",
+        "https://www.unionstationla.com/history"
+      ]
+    ]
+  }
+]

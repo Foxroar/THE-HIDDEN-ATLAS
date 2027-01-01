@@ -1,6 +1,7 @@
 'use strict';
 
 const AtlasCollection = (() => {
+  const architecture = typeof module === 'undefined' ? AtlasArchitecture : require('./architecture');
   const timeline = ['Library of Congress fair timeline', 'https://guides.loc.gov/chronicling-america-worlds-fair-st-louis'];
   const museum = ['Saint Louis Art Museum architectural history (2024)', 'https://www.slam.org/blog/art-in-the-architecture-more-than-20-medallions-of-influential-artists-adorn-museum-facade/'];
   const plan = ['Library of Congress 1904 fair ground plan', 'https://www.loc.gov/item/2007633932/'];
@@ -97,17 +98,22 @@ const AtlasCollection = (() => {
 
   records.push(...(typeof module === 'undefined' ? regionalCards : require('./regional/cards').loadCards()));
 
-  const civicUses = new Set(['capitol', 'courthouse', 'post office', 'federal building', 'municipal building', 'school', 'public park building', 'museum', 'library', 'station', 'engineering', 'cultural hall']);
   function hasEvidence(claim) {
     return Boolean(claim?.text?.trim() && claim.sources?.some(([label, url]) => label && /^https:\/\//.test(url)));
   }
 
   function isEligible(record) {
+    if (record.sensitive || record.markerOnly || record.withheldLocation) return false;
     if (record.reviewed !== true || !hasEvidence(record.then) || !hasEvidence(record.now)) return false;
     if ((record.privateHome || record.ordinaryChurch) && !hasEvidence(record.collectionTie)) return false;
     if (record.kind === 'fair') return record.cat === 'exposition';
     if (record.kind !== 'structure' || !statuses.has(record.status)) return false;
-    if (record.cat === 'civic') return civicUses.has(record.civicUse);
+    if (record.tier === 'Landmark') {
+      const origin = record.construction?.start ?? record.construction?.completion;
+      return Object.hasOwn(architecture.types, record.architectureType)
+        && Number.isInteger(origin) && origin < 1970 && record.locationBasis === 'public property point';
+    }
+    if (record.cat === 'civic') return architecture.civicUses.has(record.civicUse);
     if (record.cat === 'exposition') return Boolean(record.fairId);
     return record.cat === 'unresolved' && ['date', 'builder', 'original use'].includes(record.question?.subject)
       && hasEvidence(record.question);
@@ -124,8 +130,8 @@ const AtlasCollection = (() => {
     return sites.filter(site => {
       if (!includeDemolished && site.status === 'Demolished') return false;
       if (saved && !saved.has(site.id)) return false;
-      if (category && category !== 'all' && site.cat !== category) return false;
-      const text = [site.name, site.place, site.year, ...(site.aliases || [])].join(' ').toLowerCase();
+      if (!architecture.matches(site, category)) return false;
+      const text = [site.name, site.place, site.year, architecture.types[architecture.typeFor(site)][0], site.stewardship, site.association, ...(site.aliases || [])].join(' ').toLowerCase();
       return words.every(word => text.includes(word));
     });
   }
@@ -136,11 +142,6 @@ const AtlasCollection = (() => {
       && (site.status === 'Demolished') === thenLayer);
   }
 
-  const structureSymbols = {'capitol': '★', 'courthouse': '⚖', 'post office': '✉', 'federal building': '▥', 'municipal building': '▤', school: '✎', 'public park building': '❧', museum: '▧', library: '▣', station: '⇄', engineering: '⌁', 'cultural hall': '♧'};
-  function symbolFor(site) {
-    return structureSymbols[site.civicUse] || (site.cat === 'exposition' ? '✦' : '?');
-  }
-
   const discoveryPath = ['stl-palace', 'stl-palace-wings', 'stlouis'];
   const relations = [
     {from: 'stl-palace', to: 'stl-palace-wings', type: 'Documented architectural relationship', text: 'In 1904, temporary wings flanked the permanent central building and together formed the Palace of Fine Arts.', sources: [museum]},
@@ -149,7 +150,7 @@ const AtlasCollection = (() => {
   function relationsFor(id) {
     return relations.filter(relation => relation.from === id || relation.to === id);
   }
-  return {discoveryPath, relationsFor, symbolFor, sites, byId, randomSites, isEligible, searchSites, mapSites};
+  return {discoveryPath, relationsFor, sites, byId, randomSites, isEligible, searchSites, mapSites};
 })();
 
 if (typeof module !== 'undefined') module.exports = AtlasCollection;

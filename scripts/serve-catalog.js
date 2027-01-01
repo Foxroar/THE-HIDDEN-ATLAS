@@ -15,7 +15,7 @@ createServer((req, res) => {
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     return createReadStream(path.join(root, 'index.html')).pipe(res);
   }
-  if (['/collection.js', '/regional.js'].includes(pathname)) {
+  if (['/architecture.js', '/collection.js', '/regional.js'].includes(pathname)) {
     res.setHeader('Content-Type', 'text/javascript; charset=utf-8');
     return createReadStream(path.join(root, 'public', path.basename(pathname))).pipe(res);
   }

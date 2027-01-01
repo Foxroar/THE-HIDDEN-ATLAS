@@ -356,6 +356,14 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
 .map-coverage { padding: 10px 16px; font-size: 14px; }
 .map-coverage [hidden] { display: none; }
 .map-coverage summary { cursor: pointer; padding: 8px 0; }
+.architecture-hit { display: grid; place-items: center; }
+.architecture-hit .architecture-pin { display: grid; place-items: center; transform: none;
+  width: 24px; height: 24px; margin: 0; border: 1px solid #8c6b47; border-radius: 50%;
+  background: #f6e7c2; box-shadow: 0 1px 3px #33271255; }
+.architecture-pin svg { width: 18px; height: 18px; }
+button[data-category^="type-"] { grid-template-columns: 18px minmax(0, 1fr) auto; }
+button[data-category^="type-"]::before { display: none; }
+.type-filter-icon { display: grid; place-items: center; border-radius: 3px; background: #f6e7c2; }
 .cluster-count { display: grid; place-items: center; width: 34px; height: 34px; border: 2px solid #fbebbd; border-radius: 50%; background: #58412d; color: white; font: bold 14px/1 sans-serif; box-shadow: 0 1px 5px #382e28; }
 .offline-count { fill: white; font: bold 9px sans-serif; }
 </style>
@@ -424,6 +432,11 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
     <div class="focus-grid" role="group" aria-label="Collection subjects">
       <button data-category="exposition" aria-pressed="false" aria-controls="collection-results"><span>Expositions &amp; fairs</span><span class="focus-count"></span></button>
       <button data-category="civic" aria-pressed="false" aria-controls="collection-results"><span>Historic civic architecture</span><span class="focus-count"></span></button>
+      <button data-category="type-cathedral" aria-pressed="false" aria-controls="collection-results"><span>Cathedrals</span><span class="focus-count"></span></button>
+      <button data-category="type-federal" aria-pressed="false" aria-controls="collection-results"><span>Federal buildings</span><span class="focus-count"></span></button>
+      <button data-category="type-capitol" aria-pressed="false" aria-controls="collection-results"><span>Capitols</span><span class="focus-count"></span></button>
+      <button data-category="type-station" aria-pressed="false" aria-controls="collection-results"><span>Stations</span><span class="focus-count"></span></button>
+      <button data-category="type-engineering" aria-pressed="false" aria-controls="collection-results"><span>Engineering</span><span class="focus-count"></span></button>
       <button data-category="unresolved" aria-pressed="false" aria-controls="collection-results"><span>Unresolved structures</span><span class="focus-count"></span></button>
     </div>
     <div class="collection-actions">
@@ -449,6 +462,7 @@ footer { padding: 14px clamp(16px, 3vw, 42px); color: var(--muted); font-size: 1
 </main>
 <footer>Map pins indicate approximate locations. Sources are linked in each dossier. Map tiles © OpenStreetMap contributors.</footer>
 <script src="/assets/leaflet/leaflet.js"></script>
+<script src="/architecture.js"></script>
 <script src="/regional.js"></script>
 <script src="/collection.js"></script>
 <script>
@@ -516,8 +530,9 @@ function renderOfflinePins(groups) {
     const label = members.length > 1 ? members.length + ' reviewed locations' : site.name;
     return `<g class="offline-pin" data-category="${site.cat}" data-group="${index}" role="button"
       tabindex="0" aria-label="${esc(label)}" transform="translate(${x} ${y})">
-      <circle r="${members.length > 1 ? 11 : 7}"/><text class="map-symbol" text-anchor="middle" y="3.5"
-      aria-hidden="true">${members.length > 1 ? members.length : AtlasCollection.symbolFor(site)}</text><title>${esc(label)}</title></g>`;
+      <circle r="${members.length > 1 ? 11 : 9}"/>
+      ${members.length > 1 ? `<text text-anchor="middle" y="3.5" fill="#fff" font-size="10" aria-hidden="true">${members.length}</text>`
+        : `<g transform="translate(-8 -8)">${AtlasArchitecture.icon(site, 16)}</g>`}<title>${esc(label)}</title></g>`;
   }).join('');
   const activate = event => {
     const pin = event.target.closest('[data-group]');
@@ -575,11 +590,11 @@ if (hasLeaflet) {
 
 function addSiteMarker(site) {
   const icon = L.divIcon({
-    className: '',
-    html: `<span class="pin" data-category="${site.cat}"><span class="map-symbol" aria-hidden="true">${AtlasCollection.symbolFor(site)}</span></span>`,
-    iconSize: [24, 24]
+    className: 'architecture-hit',
+    html: `<span class="pin architecture-pin" data-category="${site.cat}">${AtlasArchitecture.icon(site)}</span>`,
+    iconSize: map.getZoom() >= 12 ? [44, 44] : [28, 28]
   });
-  const marker = L.marker([site.lat, site.lng], {icon, title: site.name}).addTo(map);
+  const marker = L.marker([site.lat, site.lng], {icon, title: site.name + ' · ' + AtlasArchitecture.types[AtlasArchitecture.typeFor(site)][0] + ' · ' + site.status}).addTo(map);
   const label = document.createElement('span');
   label.textContent = site.name;
   marker.bindTooltip(label);
@@ -613,6 +628,12 @@ layerButtons.forEach(button => button.addEventListener('click', () => changeLaye
 subjectButtons.forEach(button => {
   const subject = button.dataset.category;
   const count = button.querySelector('.focus-count');
+  if (subject.startsWith('type-')) {
+    const icon = document.createElement('span');
+    icon.className = 'type-filter-icon';
+    icon.innerHTML = AtlasArchitecture.icon({architectureType: subject.slice(5)}, 18);
+    button.prepend(icon);
+  }
   if (count) count.textContent = searchSites('', subject).length;
   button.addEventListener('click', () => {
     category = category === subject ? null : subject;
@@ -718,6 +739,12 @@ function showMembers(members, cluster = false) {
     + members.map(site => `<button type="button" class="entry" data-member="${site.id}">
       <strong>${esc(site.name)}</strong><small>${esc(site.place)} · ${esc(site.year)}</small></button>`).join('');
   if (cluster) {
+    const composition = new Map();
+    for (const site of members) {
+      const label = AtlasArchitecture.types[AtlasArchitecture.typeFor(site)][0];
+      composition.set(label, (composition.get(label) || 0) + 1);
+    }
+    $('member-list').insertAdjacentHTML('afterbegin', `<p class="meta">${[...composition].map(([label, count]) => `${esc(label)} × ${count}`).join(' · ')}</p>`);
     panel.open = true;
     if (hasLeaflet) $('zoom-group').onclick = () => map.fitBounds(members.map(s => [s.lat, s.lng]), {padding: [36,36], maxZoom: 18});
     panel.querySelector('summary').focus({preventScroll: true});
@@ -817,7 +844,13 @@ function renderDossier() {
     <button class="btn" id="bookmark" type="button">${saved.has(site.id) ? '★ Saved' : '☆ Save to notebook'}</button>
     ${renderDiscoveryPath(site)}
     ${renderVisualExhibit(site.visualExhibit)}
-    ${site.tier ? `<p class="meta">${esc(site.civicUse)} · Approximate property location. Visitor access is unverified.</p>` : ''}
+    ${site.tier ? `<p class="meta">${esc(AtlasArchitecture.types[AtlasArchitecture.typeFor(site)][0])}
+      · ${esc(site.stewardship || site.civicUse || 'Historic architecture')} · Approximate property location.
+      ${esc(site.access || 'Visitor access is unverified.')}</p>` : ''}
+    ${site.construction ? `<p class="meta">${site.construction.start ? 'Construction began ' + site.construction.start + '. ' : ''}
+      ${site.construction.completion ? 'Completed ' + site.construction.completion + '. ' : ''}
+      ${esc(site.association || '')} ${esc(site.alteration || '')} Condition reviewed ${esc(site.statusAsOf)}.</p>
+      ${sourceLinks([site.locationSource])}` : ''}
     ${claim('Then', site.then)}
     ${claim('Now', site.now)}
     ${site.question ? claim('Open question', site.question) : ''}
