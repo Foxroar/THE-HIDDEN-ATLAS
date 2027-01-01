@@ -34,3 +34,7 @@ The [coverage ledger](COVERAGE.md) records 120 Now locations, one Then-only loca
 The review branch starts from merged #28 at `27b5e68aca2fc38f0a8af5f27d29e4a87f32914c`. This pack adds reviewed properties and archive citations using the existing collection and map. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
 
 The [coverage ledger](COVERAGE.md) records 30 additions, 150 Now locations and six linked archival photographs. On a physical touch device, compare the two Florida hotel dossiers and their archival links, then use U.S. overview to return with the search intact. The review PR records the tested commit and artifact.
+
+## Coverage Pack D
+
+This review starts from merged #29 at `f78acd73f4335886694228a50bcd27791a9b0767`. The starting collection has 150 Now locations, one Then-only location and one searchable event. The pack targets a second verified landmark in each single-site state and adds architectural variety within the existing dossier format. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
