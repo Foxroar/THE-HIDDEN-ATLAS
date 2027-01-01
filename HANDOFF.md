@@ -22,3 +22,9 @@ Review path for Fox and Data on a physical iPad in landscape and a phone when a 
 1. Start at U.S. overview. Confirm 97 Now locations, tap the group containing Florida and compare its number with the exact list. Nearby states may share a group on narrow screens.
 2. Tap Plant Hall, check the centered glyph and archival link, save, and use U.S. overview. Repeat with a Florida search and verify the three matches and selected dossier survive recentering.
 3. Check that Alaska and Hawaii show no locations, that Then shows only the demolished wings with filters cleared, and that Notebook retains Plant Hall after reload. No deployment or physical acceptance is claimed.
+
+## Coverage Pack B
+
+Codex review branch `feature/coverage-pack-b` starts from merged PR #27 at `7629141eb7fe21cd04d3dd98e788d9ff241b118d`. The pilot's 99 records are the baseline. Cover the 19 outstanding states with 20–30 sourced additions and keep the national map workflow. Data owns the merge. Vercel Git deployment is disabled for this branch.
+
+The [coverage ledger](COVERAGE.md) records 120 Now locations, one Then-only location and one searchable event. Open the lower-48 overview, try Alaska and Hawaii, and verify their locations on a physical iPad in landscape. The exact tested commit and CI artifact are in the review PR.

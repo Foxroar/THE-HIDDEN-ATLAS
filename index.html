@@ -577,7 +577,6 @@ if (hasLeaflet) {
   });
 
 } else {
-  $('alaska-view').disabled = $('hawaii-view').disabled = true;
   window.addEventListener('resize', drawLocations);
   trailNote.textContent = 'Hiking trails are unavailable on the offline map.';
 }
@@ -614,16 +613,25 @@ function overview() {
 }
 $('national-view').onclick = overview;
 function viewState(state, bounds) {
-  fitArea(bounds);
-  // A tall screen fitting Alaska can also include Washington and Oregon.
+  if (hasLeaflet) fitArea(bounds);
+  atNationalView = false;
   stateView = state;
+  $('map-members').open = !hasLeaflet;
   drawLocations();
 }
 $('alaska-view').onclick = () => viewState('Alaska', [[51,-180], [72,-129]]);
 $('hawaii-view').onclick = () => viewState('Hawaii', [[18.8,-160.5], [22.4,-154.7]]);
 
 function frameResults() {
-  if (hasLeaflet && mapCandidates.length) fitArea(mapCandidates.map(site => [site.lat, site.lng]), thenLayer ? 14 : 10);
+  const matches = stateView ? mapCandidates.filter(site => inOverviewArea(site, stateView)) : mapCandidates;
+  if (hasLeaflet && matches.length) {
+    const state = stateView;
+    fitArea(matches.map(site => [site.lat, site.lng]), thenLayer ? 14 : 10);
+    if (state) {
+      stateView = state;
+      drawLocations();
+    }
+  }
 }
 
 function changeLayer(type) {
@@ -787,14 +795,19 @@ function drillInto(group) {
 function drawLocations() {
   const bounds = hasLeaflet && map.getBounds();
   const members = focusedGroup || mapCandidates.filter(site =>
-    (!stateView || stateOf(site) === stateView) && (!bounds || bounds.contains([site.lat, site.lng])));
+    (!(stateView || atNationalView || !hasLeaflet) || inOverviewArea(site, stateView))
+    && (!bounds || bounds.contains([site.lat, site.lng])));
   $('coverage').textContent = members.length
     ? `${members.length} reviewed ${members.length === 1 ? 'location' : 'locations'} · ${thenLayer ? 'Then' : 'Now'}`
     : stateView ? `No reviewed locations in ${stateView} for this view.`
     : !mapCandidates.length ? 'No reviewed locations match these filters.' : 'No reviewed locations in this area.';
   $('expand-view').hidden = members.length > 0 || !hasLeaflet || !mapCandidates.length;
   showMembers(members, Boolean(focusedGroup));
-  if (!hasLeaflet) return renderOfflinePins(members);
+  if (!hasLeaflet) {
+    if (!stateView) return renderOfflinePins(members);
+    $('map').textContent = `${stateView} · Detailed maps are unavailable offline. Open reviewed locations below.`;
+    return;
+  }
 
   markers.forEach(marker => map.removeLayer(marker));
   markers.clear();
@@ -817,7 +830,11 @@ $('member-list').addEventListener('click', event => {
   const entry = event.target.closest('[data-member]');
   if (entry) select(entry.dataset.member, {fromMap: true});
 });
-$('expand-view').onclick = frameResults;
+$('expand-view').onclick = () => {
+  stateView = null;
+  frameResults();
+  drawLocations();
+};
 if (hasLeaflet) {
   map.on('movestart', () => {
     focusedGroup = null;

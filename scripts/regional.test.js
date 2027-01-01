@@ -141,6 +141,22 @@ test('the state ledger matches the reviewed layers and counts the border site on
       assert.ok(now.filter(matches).every(site => site.tier === 'Landmark'));
     }
   }
-  assert.equal(rows.filter(row => +row[3] > 0).length, 14);
-  assert.equal(rows.reduce((sum, row) => sum + Number(row[3]), 0), 16);
+  assert.equal(rows.filter(row => +row[3] > 0).length, 19);
+  assert.equal(rows.reduce((sum, row) => sum + Number(row[3]), 0), 23);
+});
+
+test('state shortcuts and the contiguous overview share the filtered collection', () => {
+  const {inOverviewArea} = require('../regional/index');
+  const eligible = mapSites(sites, false);
+  const alaska = eligible.filter(site => inOverviewArea(site, 'Alaska'));
+  const hawaii = eligible.filter(site => inOverviewArea(site, 'Hawaii'));
+  const contiguous = eligible.filter(site => inOverviewArea(site));
+  assert.ok(alaska.some(site => site.id === 'landmark-ketchikan-federal'));
+  assert.ok(hawaii.some(site => site.id === 'landmark-iolani-palace'));
+  assert.equal(new Set([...alaska, ...hawaii, ...contiguous]).size, eligible.length);
+  assert.equal(alaska.length + hawaii.length + contiguous.length, eligible.length);
+  const filtered = mapSites(searchSites('Iolani'), false);
+  assert.deepEqual(filtered.filter(site => inOverviewArea(site, 'Hawaii')), filtered);
+  assert.equal(filtered.filter(site => inOverviewArea(site)).length, 0);
+  assert.equal(mapSites(sites, true).filter(site => inOverviewArea(site, 'Alaska')).length, 0);
 });
