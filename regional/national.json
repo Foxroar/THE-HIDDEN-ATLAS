@@ -5954,5 +5954,1620 @@
       "Old Point Comfort",
       "Casemate Museum"
     ]
+  },
+  {
+    "id": "landmark-fairbanks-lacey-street-theatre",
+    "name": "Lacey Street Theatre",
+    "place": "Fairbanks, Alaska",
+    "region": "West",
+    "point": [
+      64.84383,
+      -147.71787
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1939",
+    "construction": {
+      "completion": 1939
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Fairbanks Ice Museum",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 500 2nd Ave, Fairbanks, Alaska, 99701",
+      "https://en.wikipedia.org/wiki/Lacey_Street_Theatre"
+    ],
+    "reason": "Compare the corner theater and its Art Deco treatment with the adjoining Lathrop Building from the same year.",
+    "then": "Architect B. Marcus Priteca designed this 1939 Art Deco movie house for Austin Lathrop. It was built of reinforced concrete.",
+    "now": "The historic building was adapted for the Fairbanks Ice Museum. The nomination records a 1966 rebuild of the theater entrance.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/90000878_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/90000878_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://en.wikipedia.org/wiki/Lacey_Street_Theatre"
+      ]
+    ],
+    "aliases": [
+      "Lacey Street Theater",
+      "Fairbanks Ice Museum"
+    ]
+  },
+  {
+    "id": "landmark-wailuku-iao-theater",
+    "name": "ʻĪao Theater",
+    "place": "Wailuku, Hawaii",
+    "region": "West",
+    "point": [
+      20.88899,
+      -156.50202
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1928",
+    "construction": {
+      "completion": 1928
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Maui OnStage",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "National Register · 68 North Market Street",
+      "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/94001622_text"
+    ],
+    "reason": "Look for the building’s Spanish Mission Revival details. The nomination records stencil decoration in the original auditorium.",
+    "then": "The ʻĪao opened in 1928 as a movie and vaudeville theater in downtown Wailuku.",
+    "now": "Preservation efforts saved the former cinema and it became home to Maui OnStage.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/94001622_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/94001622_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://en.wikipedia.org/wiki/Iao_Theater"
+      ]
+    ],
+    "aliases": [
+      "Iao Theater",
+      "Maui OnStage"
+    ]
+  },
+  {
+    "id": "landmark-hot-springs-fordyce-bathhouse",
+    "name": "Fordyce Bathhouse",
+    "place": "Hot Springs, Arkansas",
+    "region": "South",
+    "point": [
+      34.51372,
+      -93.05353
+    ],
+    "architectureType": "museum",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1915",
+    "construction": {
+      "completion": 1915
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "National Park Service",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 369 Central Ave, Hot Springs National Park, Arkansas, 71901",
+      "https://www.nps.gov/hosp/learn/historyculture/fordyce-bathhouse.htm"
+    ],
+    "reason": "Follow the museum’s preserved interiors to see how the bathing rooms and exercise spaces fit into a three-story bathhouse.",
+    "then": "The Fordyce opened on March 1, 1915, as a bathhouse designed by the Little Rock firm Mann and Stern.",
+    "now": "The former bathhouse serves as the Hot Springs National Park visitor center and museum.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.nps.gov/hosp/learn/historyculture/fordyce-bathhouse.htm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.nps.gov/hosp/learn/historyculture/fordyce-bathhouse.htm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.nps.gov/hosp/learn/historyculture/fordyce-bathhouse.htm"
+      ]
+    ],
+    "aliases": [
+      "Bathhouse Row"
+    ]
+  },
+  {
+    "id": "landmark-new-london-union-station",
+    "name": "New London Union Station",
+    "place": "New London, Connecticut",
+    "region": "East",
+    "point": [
+      41.35417,
+      -72.09306
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1887",
+    "construction": {
+      "completion": 1887
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "New London Union Station",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "New London Union Station · 27 Water Street",
+      "https://en.wikipedia.org/wiki/Union_Station_(New_London,_Connecticut)"
+    ],
+    "reason": "Compare the heavy arches and broad roof with Richardson’s treatment of larger civic buildings.",
+    "then": "Opened in 1887, the brick station replaced one lost in an 1885 fire. H. H. Richardson designed the building.",
+    "now": "The historic station remains a rail stop at the waterfront.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.greatamericanstations.com/stations/new-london-ct-nlc/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.greatamericanstations.com/stations/new-london-ct-nlc/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.greatamericanstations.com/stations/new-london-ct-nlc/"
+      ]
+    ],
+    "aliases": [
+      "New London Railroad Station"
+    ]
+  },
+  {
+    "id": "landmark-sandpoint-federal-building",
+    "name": "Sandpoint Federal Building",
+    "place": "Sandpoint, Idaho",
+    "region": "West",
+    "point": [
+      48.27708,
+      -116.54899
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1928",
+    "construction": {
+      "completion": 1928
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Historic Sandpoint Federal Building",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "National Register · 419 North Second Avenue",
+      "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/01000836_text"
+    ],
+    "reason": "Five arched windows light the low postal lobby between the two taller pavilions.",
+    "then": "The federal building was completed in 1928 and initially combined postal and other government functions.",
+    "now": "After the post office moved, the building housed the East Bonner County Library for more than thirty years. Its current interior use is unverified.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/01000836_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/01000836_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://en.wikipedia.org/wiki/Sandpoint_Federal_Building"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-west-baden-springs-hotel",
+    "name": "West Baden Springs Hotel",
+    "place": "West Baden Springs, Indiana",
+    "region": "Midwest",
+    "point": [
+      38.56722,
+      -86.61846
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1902",
+    "construction": {
+      "completion": 1902
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "French Lick Resort",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Library of Congress states no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · West Baden Springs Hotel",
+      "https://www.frenchlick.com/west-baden-springs-hotel.htm"
+    ],
+    "reason": "Compare the atrium’s uninterrupted span in the early photograph with the ring of guest rooms around it.",
+    "then": "The present hotel opened in 1902 after the earlier resort hotel burned. A roughly 200-foot dome covers its atrium.",
+    "now": "The historic hotel has been restored and operates as part of French Lick Resort.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/West_Baden_Springs_Hotel"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/West_Baden_Springs_Hotel"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.frenchlick.com/west-baden-springs-hotel.htm"
+      ]
+    ],
+    "aliases": [],
+    "alteration": "The present hotel replaced the earlier hotel destroyed by fire in 1901.",
+    "archival": [
+      [
+        "West Baden Springs Hotel atrium, 1900–1915 (catalog range) · Detroit Publishing Co., publisher · Library of Congress, item 2016812936",
+        "https://www.loc.gov/pictures/collection/det/item/2016812936/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-sioux-city-orpheum",
+    "name": "Orpheum Theatre",
+    "place": "Sioux City, Iowa",
+    "region": "Midwest",
+    "point": [
+      42.49598,
+      -96.40442
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1927",
+    "construction": {
+      "completion": 1927
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Sioux City Orpheum",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 528 Pierce St, Sioux City, Iowa, 51101",
+      "https://www.orpheumlive.com/about/history/"
+    ],
+    "reason": "Look for the gilded ornament, hand-painted ceiling and surviving crystal chandeliers the theater documents.",
+    "then": "Rapp and Rapp designed the 1927 Orpheum as part of a national vaudeville circuit.",
+    "now": "The theater was restored and reopened as a performance venue in 2001.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.orpheumlive.com/about/history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.orpheumlive.com/about/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.orpheumlive.com/about/history/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-kentucky-state-capitol",
+    "name": "Kentucky State Capitol",
+    "place": "Frankfort, Kentucky",
+    "region": "South",
+    "point": [
+      38.1867,
+      -84.87535
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1905–1909",
+    "construction": {
+      "completion": 1909,
+      "start": 1905
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "State of Kentucky",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 700 Capital Ave, Frankfort, Kentucky, 40601",
+      "https://en.wikipedia.org/wiki/Kentucky_State_Capitol"
+    ],
+    "reason": "Compare the domed composition with the marble stairways and interior stonework described in the nomination.",
+    "then": "Excavation began in 1905. The building was completed in late 1909 and dedicated on June 1, 1910.",
+    "now": "It remains Kentucky’s state capitol. Check current information before planning access.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/73000804_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/73000804_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://en.wikipedia.org/wiki/Kentucky_State_Capitol"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-shreveport-strand-theatre",
+    "name": "Strand Theatre",
+    "place": "Shreveport, Louisiana",
+    "region": "South",
+    "point": [
+      32.5103,
+      -93.75036
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1923–1925",
+    "construction": {
+      "completion": 1925,
+      "start": 1923
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Strand Theatre",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 619 Louisiana Ave, Shreveport, Louisiana, 71101",
+      "https://thestrandtheatre.com/"
+    ],
+    "reason": "The nomination documents the large steel beam carrying the balcony, which let the auditorium avoid columns across the main sight lines.",
+    "then": "The Strand opened in July 1925 after about eighteen months of construction.",
+    "now": "The historic theater survives as a Shreveport performance venue.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/77000668_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/77000668_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://thestrandtheatre.com/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-rockland-breakwater-lighthouse",
+    "name": "Rockland Breakwater Lighthouse",
+    "place": "Rockland, Maine",
+    "region": "East",
+    "point": [
+      44.10369,
+      -69.07754
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1902",
+    "construction": {
+      "completion": 1902
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "City of Rockland",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · Rockland Breakwater Lighthouse",
+      "https://rocklandmaine.gov/397/The-Rockland-Breakwater-Lighthouse"
+    ],
+    "reason": "The brick light tower rises straight from the roof of the fog-signal building, which adjoins the keeper’s house.",
+    "then": "Completed in 1902, the lighthouse marks the harbor end of the Rockland breakwater.",
+    "now": "The historic light station survives at the end of the breakwater and is maintained as a maritime landmark.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/81000067_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/81000067_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://rocklandmaine.gov/397/The-Rockland-Breakwater-Lighthouse"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-cumberland-western-maryland-station",
+    "name": "Western Maryland Railway Station",
+    "place": "Cumberland, Maryland",
+    "region": "South",
+    "point": [
+      39.64961,
+      -78.76359
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1913",
+    "construction": {
+      "completion": 1913
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Western Maryland Scenic Railroad",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 13 Canal St, Cumberland, Maryland, 21502",
+      "https://www.nps.gov/choh/planyourvisit/cumberlandvisitorcenter.htm"
+    ],
+    "reason": "Look for the red-brick station next to the canal terminus. The paired routes explain why the depot occupies this spot.",
+    "then": "Western Maryland Railway opened this Cumberland station in 1913.",
+    "now": "The station houses the Cumberland visitor center for the C&O Canal National Historical Park and serves the scenic railroad.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Western_Maryland_Railway_Station_(Cumberland,_Maryland)"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Western_Maryland_Railway_Station_(Cumberland,_Maryland)"
+      ],
+      [
+        "Historic American Buildings Survey · 13 Canal Street",
+        "https://www.loc.gov/pictures/collection/hh/item/md1843.photos.361302p/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.nps.gov/choh/planyourvisit/cumberlandvisitorcenter.htm"
+      ]
+    ],
+    "aliases": [
+      "Cumberland station",
+      "Western Maryland Scenic Railroad"
+    ]
+  },
+  {
+    "id": "landmark-worcester-union-station",
+    "name": "Worcester Union Station",
+    "place": "Worcester, Massachusetts",
+    "region": "East",
+    "point": [
+      42.26119,
+      -71.795
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1911",
+    "construction": {
+      "completion": 1911
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Worcester Union Station",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Library of Congress states no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 2 Washington Sq, Worcester, Massachusetts, 01604",
+      "https://www.greatamericanstations.com/stations/worcester-ma-wor/"
+    ],
+    "reason": "Compare the photographed marble towers with the modern steel-and-fiberglass reconstructions described by Amtrak.",
+    "then": "The French Renaissance-style station opened in 1911, replacing an earlier depot.",
+    "now": "Restoration returned the station to passenger use in 2000. Its distinctive towers were reconstructed as part of that work.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.greatamericanstations.com/stations/worcester-ma-wor/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.greatamericanstations.com/stations/worcester-ma-wor/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.greatamericanstations.com/stations/worcester-ma-wor/"
+      ]
+    ],
+    "aliases": [],
+    "alteration": "The station was restored and its towers reconstructed before reopening in 2000.",
+    "archival": [
+      [
+        "New Worcester Union Station, 1900–1915 (catalog range) · Detroit Publishing Co., publisher · Library of Congress, item 2016810386",
+        "https://www.loc.gov/pictures/collection/det/item/2016810386/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-split-rock-lighthouse",
+    "name": "Split Rock Lighthouse",
+    "place": "Two Harbors, Minnesota",
+    "region": "Midwest",
+    "point": [
+      47.20025,
+      -91.36753
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1910",
+    "construction": {
+      "completion": 1910
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Minnesota Historical Society",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · Split Rock Lighthouse",
+      "https://www.mnhs.org/splitrock"
+    ],
+    "reason": "Compare the compact tower with the scale of the cliff, which supplies most of the light’s elevation.",
+    "then": "The lighthouse was completed in 1910 after a destructive 1905 Lake Superior storm increased pressure for a navigational light on this shore.",
+    "now": "The decommissioned light station is interpreted by the Minnesota Historical Society.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.mnhs.org/splitrock/learn/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.mnhs.org/splitrock/learn/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.mnhs.org/splitrock"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-meridian-grand-opera-house",
+    "name": "Grand Opera House (MSU Riley Center)",
+    "place": "Meridian, Mississippi",
+    "region": "South",
+    "point": [
+      32.364,
+      -88.7004
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1890",
+    "construction": {
+      "completion": 1890
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "MSU Riley Center",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 2200 5th St, Meridian, Mississippi, 39301",
+      "https://www.msurileycenter.com/"
+    ],
+    "reason": "The theater and retail spaces were built as one undertaking. Look for the ornate auditorium concealed behind a commercial street frontage.",
+    "then": "The Grand Opera House opened in December 1890 in a complex that also housed a department store.",
+    "now": "After restoration, the historic theater became part of the MSU Riley Center.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/72000696_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/72000696_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.msurileycenter.com/"
+      ]
+    ],
+    "aliases": [
+      "Meridian Grand Opera House",
+      "Riley Center"
+    ]
+  },
+  {
+    "id": "landmark-havre-post-office-courthouse",
+    "name": "Havre U.S. Post Office and Courthouse",
+    "place": "Havre, Montana",
+    "region": "West",
+    "point": [
+      48.55122,
+      -109.67908
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1932",
+    "construction": {
+      "completion": 1932
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Historic federal building",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "National Register · U.S. Post Office, Havre",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/86000682"
+    ],
+    "reason": "Notice how the red brick and carved limestone details are combined in its otherwise formal Neoclassical façade.",
+    "then": "Completed in 1932, the Havre federal building brought postal and courthouse functions together.",
+    "now": "The registered building survives on Third Street. Check current postal operations and access locally.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/86000682_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/86000682_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/86000682"
+      ]
+    ],
+    "aliases": [
+      "Havre Main Post Office"
+    ]
+  },
+  {
+    "id": "landmark-red-cloud-opera-house",
+    "name": "Red Cloud Opera House",
+    "place": "Red Cloud, Nebraska",
+    "region": "Midwest",
+    "point": [
+      40.08916,
+      -98.51969
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1885",
+    "construction": {
+      "completion": 1885
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "National Willa Cather Center",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 413 N Webster St, Red Cloud, Nebraska, 68970",
+      "https://www.willacather.org/visit/red-cloud-opera-house"
+    ],
+    "reason": "The performance hall sits above the commercial street level. Willa Cather gave her graduation oration here in 1890.",
+    "then": "Built in 1885 as the Morhart and Fulton Building, the opera house served a town on the fast-growing Nebraska rail network.",
+    "now": "The restored opera house hosts performances and exhibitions through the National Willa Cather Center.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.willacather.org/visit/red-cloud-opera-house"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.willacather.org/visit/red-cloud-opera-house"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.willacather.org/visit/red-cloud-opera-house"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-portsmouth-music-hall",
+    "name": "The Music Hall",
+    "place": "Portsmouth, New Hampshire",
+    "region": "East",
+    "point": [
+      43.07576,
+      -70.75964
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1878",
+    "construction": {
+      "completion": 1878
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "The Music Hall",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 28 Chestnut St, Portsmouth, New Hampshire, 03801",
+      "https://www.themusichall.org/about/history/"
+    ],
+    "reason": "Look for the intimate auditorium tucked into the older street frontage and trace its 1901 enlargement in the theater’s history.",
+    "then": "The Music Hall opened in 1878 as a vaudeville theater.",
+    "now": "Frank Jones expanded it in 1901. The historic Chestnut Street theater remains a performance venue.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.themusichall.org/about/history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.themusichall.org/about/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.themusichall.org/about/history/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-cape-may-congress-hall",
+    "name": "Congress Hall",
+    "place": "Cape May, New Jersey",
+    "region": "East",
+    "point": [
+      38.93163,
+      -74.92611
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1879",
+    "construction": {
+      "completion": 1879
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Cape Resorts",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Library of Congress states no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 200 Congress St, Cape May, New Jersey, 08204",
+      "https://www.caperesorts.com/congress-hall"
+    ],
+    "reason": "Compare the broad veranda and brick massing in the early photograph with the restored seaside hotel.",
+    "then": "The earlier Congress Hall burned in Cape May’s 1878 fire. The present brick hotel was rebuilt in 1879.",
+    "now": "The building remains a hotel on the Cape May waterfront.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Congress_Hall_(Cape_May_hotel)"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Congress_Hall_(Cape_May_hotel)"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.caperesorts.com/congress-hall"
+      ]
+    ],
+    "aliases": [
+      "Congress Hall Hotel"
+    ],
+    "alteration": "The 1879 brick hotel replaced the earlier Congress Hall destroyed in the 1878 fire.",
+    "archival": [
+      [
+        "Congress Hall, 1900–1915 · Detroit Publishing Co., publisher · Library of Congress, item 2016810812",
+        "https://www.loc.gov/pictures/collection/det/item/2016810812/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-las-vegas-castaneda-hotel",
+    "name": "Castañeda Hotel",
+    "place": "Las Vegas, New Mexico",
+    "region": "West",
+    "point": [
+      35.59434,
+      -105.21272
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1898",
+    "construction": {
+      "completion": 1898
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Castañeda Hotel",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Library of Congress notes that copied images may be restricted. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 524 Railroad Ave, Las Vegas, New Mexico, 87701",
+      "https://castanedahotel.org/history/"
+    ],
+    "reason": "Compare the Mission Revival roofline and arcades in the architectural survey with the hotel’s position along the tracks.",
+    "then": "Built in 1898, the Castañeda was Fred Harvey’s first trackside hotel.",
+    "now": "The historic railroad hotel was restored and returned to hotel use. It stands apart from the adjacent depot.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://castanedahotel.org/history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://castanedahotel.org/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://castanedahotel.org/history/"
+      ]
+    ],
+    "aliases": [
+      "Castaneda Hotel",
+      "Fred Harvey"
+    ],
+    "archival": [
+      [
+        "South façade from the tracks, 1976 · Perry E. Borchers · Library of Congress, HABS NM,24-LAVEG,2--1",
+        "https://www.loc.gov/pictures/collection/hh/item/nm0132.photos.113748p/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-wilmington-alton-lennon-courthouse",
+    "name": "Alton Lennon Federal Building and U.S. Courthouse",
+    "place": "Wilmington, North Carolina",
+    "region": "South",
+    "point": [
+      34.23627,
+      -77.94975
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1916–1919",
+    "construction": {
+      "completion": 1919,
+      "start": 1916
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 2 Princess St, Wilmington, North Carolina, 28401",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/alton-lennon-federal-building-and-us-courthouse"
+    ],
+    "reason": "The end pavilions recall the earlier custom house. GSA credits landscape architect Julia Lester Dillon with the courtyard.",
+    "then": "A 1916 cornerstone marked the start of the permanent federal building. Wartime shortages delayed its public opening until 1919.",
+    "now": "The federal landmark stands on Wilmington’s riverfront. Its west façade overlooks the present Riverfront Park.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/alton-lennon-federal-building-and-us-courthouse"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/alton-lennon-federal-building-and-us-courthouse"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/alton-lennon-federal-building-and-us-courthouse"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-fargo-theatre",
+    "name": "Fargo Theatre",
+    "place": "Fargo, North Dakota",
+    "region": "Midwest",
+    "point": [
+      46.87962,
+      -96.78804
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1926",
+    "construction": {
+      "completion": 1926
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Fargo Theatre",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 314 Broadway N, Fargo, North Dakota, 58102",
+      "https://fargotheatre.org/about/"
+    ],
+    "reason": "Look for the vertical Fargo sign and the theater’s Art Deco appearance, preserved through restoration.",
+    "then": "The Fargo Theatre opened in 1926 for cinema and vaudeville.",
+    "now": "The restored theater remains a nonprofit performance and film venue downtown.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://fargotheatre.org/about/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://fargotheatre.org/about/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://fargotheatre.org/about/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-cleveland-arcade",
+    "name": "The Arcade",
+    "place": "Cleveland, Ohio",
+    "region": "Midwest",
+    "point": [
+      41.5,
+      -81.69028
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1890",
+    "construction": {
+      "completion": 1890
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "The Arcade Cleveland",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Library of Congress states no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 401 Euclid Ave, Cleveland, Ohio, 44114",
+      "https://www.theclevelandarcade.com/history.htm"
+    ],
+    "reason": "Look for the stacked galleries and long glass roof, then compare the archive’s early view with the building today.",
+    "then": "Opened in May 1890, the Arcade joined two buildings with a tall glass-roofed shopping passage.",
+    "now": "The landmark survives as standing commercial and hotel space following rehabilitation.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.theclevelandarcade.com/history.htm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.theclevelandarcade.com/history.htm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.theclevelandarcade.com/history.htm"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "The Arcade, c. 1901 (approximate catalog date) · Detroit Publishing Co., publisher and copyright claimant · Library of Congress, item 2016800199",
+        "https://www.loc.gov/pictures/collection/det/item/2016800199/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-guthrie-scottish-rite-temple",
+    "name": "Scottish Rite Temple",
+    "place": "Guthrie, Oklahoma",
+    "region": "South",
+    "point": [
+      35.87807,
+      -97.41351
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1919–1923",
+    "construction": {
+      "completion": 1923,
+      "start": 1919
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Guthrie Scottish Rite",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 900 E Oklahoma Ave, Guthrie, Oklahoma, 73044",
+      "https://www.guthriescottishrite.org/"
+    ],
+    "reason": "The long colonnade announces the scale of a building designed for ceremonial gatherings.",
+    "then": "Work on the Classical Revival temple began in 1919. The Masons first used it in 1923 while work was still under way.",
+    "now": "It remains home to the Guthrie Scottish Rite. Later finishing work continued after its first use.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Scottish_Rite_Temple_(Guthrie,_Oklahoma)"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Scottish_Rite_Temple_(Guthrie,_Oklahoma)"
+      ],
+      [
+        "Oklahoma Historical Society · Scottish Rite history",
+        "https://www.okhistory.org/publications/enc/entry?entry=SC007"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.guthriescottishrite.org/"
+      ]
+    ],
+    "aliases": [],
+    "alteration": "The 1923 date marks first use. Finishing work continued afterward."
+  },
+  {
+    "id": "landmark-deadwood-adams-museum",
+    "name": "Adams Museum",
+    "place": "Deadwood, South Dakota",
+    "region": "Midwest",
+    "point": [
+      44.37572,
+      -103.72946
+    ],
+    "architectureType": "museum",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1930",
+    "construction": {
+      "completion": 1930
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Deadwood History",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 54 Sherman St, Deadwood, South Dakota, 57732",
+      "https://www.deadwoodhistory.com/venue/adams-museum/"
+    ],
+    "reason": "Read the purpose-built museum on Sherman Street in the context of Deadwood’s civic center.",
+    "then": "W. E. Adams opened the museum in 1930 and gave the building to Deadwood to house collections about the Black Hills.",
+    "now": "It remains a museum under Deadwood History. This pin identifies the Sherman Street museum, a different property from the Adams House.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.deadwood.com/business/attractions/adams-museum/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.deadwood.com/business/attractions/adams-museum/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.deadwoodhistory.com/venue/adams-museum/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-memphis-central-station",
+    "name": "Memphis Central Station",
+    "place": "Memphis, Tennessee",
+    "region": "South",
+    "point": [
+      35.13241,
+      -90.05925
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1914",
+    "construction": {
+      "completion": 1914
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Memphis Central Station",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 545 S Main St, Memphis, Tennessee, 38103",
+      "https://www.greatamericanstations.com/stations/memphis-tn-mem/"
+    ],
+    "reason": "Look for the red-brick office tower above the limestone passenger base and its terracotta cornice.",
+    "then": "Opened in 1914 as Grand Central Station, the depot served the Illinois Central and its subsidiary railroads.",
+    "now": "The building houses a hotel and Amtrak facilities. The hotel opened in 2019 after rehabilitation.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.greatamericanstations.com/stations/memphis-tn-mem/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.greatamericanstations.com/stations/memphis-tn-mem/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.greatamericanstations.com/stations/memphis-tn-mem/"
+      ]
+    ],
+    "aliases": [
+      "Grand Central Station Memphis"
+    ]
+  },
+  {
+    "id": "landmark-galveston-grand-opera-house",
+    "name": "The Grand 1894 Opera House",
+    "place": "Galveston, Texas",
+    "region": "South",
+    "point": [
+      29.30561,
+      -94.79059
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1894",
+    "construction": {
+      "completion": 1894
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "The Grand 1894 Opera House",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 2020 Post Office St, Galveston, Texas, 77550",
+      "https://www.thegrand.com/about-the-grand/"
+    ],
+    "reason": "Compare the compact street frontage with the vertical arrangement of balconies and boxes inside.",
+    "then": "Galveston built the Grand in 1894 as an opera house and opened it for performances early the following year.",
+    "now": "The historic theater survives as a performing arts venue on Postoffice Street.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Grand_1894_Opera_House"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Grand_1894_Opera_House"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.thegrand.com/about-the-grand/"
+      ]
+    ],
+    "aliases": [
+      "Galveston Grand Opera House"
+    ]
+  },
+  {
+    "id": "landmark-st-johnsbury-athenaeum",
+    "name": "St. Johnsbury Athenaeum",
+    "place": "St. Johnsbury, Vermont",
+    "region": "East",
+    "point": [
+      44.41843,
+      -72.02141
+    ],
+    "architectureType": "library",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1871",
+    "construction": {
+      "completion": 1871
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "St. Johnsbury Athenaeum",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 1171 Main St, Saint Johnsbury, Vermont, 05819",
+      "https://www.stjathenaeum.org/history"
+    ],
+    "reason": "Look for the distinction between the original library spaces and the later gallery built for Fairbanks’s collection.",
+    "then": "Horace Fairbanks gave the Athenaeum to St. Johnsbury in 1871. He added its art gallery in 1873.",
+    "now": "The Athenaeum continues to house a public library and gallery.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.stjathenaeum.org/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.stjathenaeum.org/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.stjathenaeum.org/history"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-west-virginia-state-capitol",
+    "name": "West Virginia State Capitol",
+    "place": "Charleston, West Virginia",
+    "region": "South",
+    "point": [
+      38.3369,
+      -81.61116
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1924–1932",
+    "construction": {
+      "completion": 1932,
+      "start": 1924
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "State of West Virginia",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 1900 Kanawha Blvd E, Charleston, West Virginia, 25305",
+      "https://en.wikipedia.org/wiki/West_Virginia_State_Capitol"
+    ],
+    "reason": "Compare the low wings with the high central dome and the change in scale beneath it.",
+    "then": "Cass Gilbert’s capitol was built in stages from 1924 to 1932. The east and west office wings preceded the domed center.",
+    "now": "The complex remains the seat of West Virginia’s state government. The pin locates the domed capitol itself.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/74002009_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/74002009_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://en.wikipedia.org/wiki/West_Virginia_State_Capitol"
+      ]
+    ],
+    "aliases": [
+      "Charleston Capitol"
+    ]
+  },
+  {
+    "id": "landmark-green-bay-meyer-theatre",
+    "name": "Meyer Theatre",
+    "place": "Green Bay, Wisconsin",
+    "region": "Midwest",
+    "point": [
+      44.51377,
+      -88.01627
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1929–1930",
+    "construction": {
+      "completion": 1930,
+      "start": 1929
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Meyer Theatre",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Public property location · 117 S Washington St, Green Bay, Wisconsin, 54301",
+      "https://meyertheatre.org/about/"
+    ],
+    "reason": "Look for the atmospheric auditorium and the blend of Art Deco and Spanish Colonial Revival design.",
+    "then": "Originally the Fox Theatre, the Green Bay movie palace opened in 1930 following construction begun in 1929.",
+    "now": "The historic theater was restored and renamed for Robert T. Meyer. It continues to host performances.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Meyer_Theatre"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://en.wikipedia.org/wiki/Meyer_Theatre"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://meyertheatre.org/about/"
+      ]
+    ],
+    "aliases": [
+      "Green Bay Fox Theatre"
+    ]
+  },
+  {
+    "id": "landmark-sheridan-inn",
+    "name": "Sheridan Inn",
+    "place": "Sheridan, Wyoming",
+    "region": "West",
+    "point": [
+      44.8065,
+      -106.95392
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1893",
+    "construction": {
+      "completion": 1893
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Sheridan Inn",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Library of Congress notes that copied images may be restricted. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "HABS · Sheridan Inn, Broadway between Fourth and Fifth Streets",
+      "https://www.loc.gov/item/wy0028/"
+    ],
+    "reason": "Compare the long porch and broad gambrel roof with the pre-1900 photograph taken from across the tracks.",
+    "then": "Architects Walker and Kimball designed the hotel, which opened in July 1893 after the railroad reached Sheridan.",
+    "now": "The historic inn survives as a hotel. Its early relationship to the railroad is visible from Broadway.",
+    "sources": [
+      [
+        "History and architecture",
+        "https://www.loc.gov/item/wy0028/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "History and architecture",
+        "https://www.loc.gov/item/wy0028/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property documentation and current context",
+        "https://www.sheridaninn.com/"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "East elevation from beyond the tracks, before 1900 · photographer unidentified, Vernon Griffith Collection · Library of Congress, HABS WYO,17-SHER,1--23",
+        "https://www.loc.gov/pictures/collection/hh/item/wy0028.photos.174492p/"
+      ]
+    ]
   }
 ]
