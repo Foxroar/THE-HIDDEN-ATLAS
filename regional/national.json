@@ -7569,5 +7569,1891 @@
         "https://www.loc.gov/pictures/collection/hh/item/wy0028.photos.174492p/"
       ]
     ]
+  },
+  {
+    "id": "landmark-dover-legislative-hall",
+    "name": "Delaware Legislative Hall",
+    "place": "Dover, Delaware",
+    "region": "South",
+    "point": [
+      39.15731,
+      -75.51972
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1931–1933",
+    "construction": {
+      "start": 1931,
+      "completion": 1933
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Delaware General Assembly",
+    "alteration": "Wings added in the 1960s and 1990s.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 411 Legislative Avenue",
+      "https://history.delaware.gov/lgbtq/legislative-hall-and-legislative-mall/"
+    ],
+    "reason": "Compare the white trim and balanced brick elevations with the lower wings added as the legislature grew.",
+    "then": "Delaware dedicated the red-brick Georgian Revival statehouse in 1933. E. William Martin and Norman M. Isham designed it.",
+    "now": "The General Assembly meets in the building. It has been expanded since the original 1933 dedication.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/Delaware_Legislative_Hall"
+      ],
+      [
+        "Standing property and current context",
+        "https://history.delaware.gov/lgbtq/legislative-hall-and-legislative-mall/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/Delaware_Legislative_Hall"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://history.delaware.gov/lgbtq/legislative-hall-and-legislative-mall/"
+      ]
+    ],
+    "aliases": [
+      "Legislative Hall"
+    ]
+  },
+  {
+    "id": "landmark-westerly-armory",
+    "name": "Westerly Armory",
+    "place": "Westerly, Rhode Island",
+    "region": "East",
+    "point": [
+      41.38194,
+      -71.82778
+    ],
+    "architectureType": "municipal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1901–1902",
+    "construction": {
+      "start": 1901,
+      "completion": 1902
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Westerly Armory Restoration",
+    "alteration": "Adapted and restored for museum and community use.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 41 Railroad Avenue",
+      "https://www.westerlyarmory.com/"
+    ],
+    "reason": "The massive brick front and projecting corner turrets announce the former drill hall from the street.",
+    "then": "William R. Walker & Son designed this brick Romanesque armory after an earlier armory burned. Construction began in 1901 and finished in 1902.",
+    "now": "The restored armory houses a museum and community activities.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/96001322"
+      ],
+      [
+        "Armory history",
+        "https://westerlyarmory.com/history/"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.westerlyarmory.com/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/96001322"
+      ],
+      [
+        "Armory history",
+        "https://westerlyarmory.com/history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.westerlyarmory.com/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-south-carolina-state-house",
+    "name": "South Carolina State House",
+    "place": "Columbia, South Carolina",
+    "region": "South",
+    "point": [
+      34.00043,
+      -81.03315
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1855–1907",
+    "construction": {
+      "start": 1855,
+      "completion": 1907
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "South Carolina General Assembly",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Library of Congress reports no known restrictions on U.S. government survey images and cautions that copied images may be restricted. Archive record linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 1100 Gervais Street",
+      "https://www.scstatehouse.gov/visit"
+    ],
+    "reason": "The dome and porticoes belong to a building assembled over decades. Compare the south front with the 1960 survey photograph.",
+    "then": "Work on the granite State House began in 1855. Construction stretched across the Civil War, and the final exterior work was completed in 1907.",
+    "now": "The completed State House continues to house the legislature on the Gervais Street grounds.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://www.loc.gov/item/sc0098/"
+      ],
+      [
+        "National Register nomination",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/70000598"
+      ],
+      [
+        "Construction chronology and coordinates",
+        "https://en.wikipedia.org/wiki/South_Carolina_State_House"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.scstatehouse.gov/visit"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://www.loc.gov/item/sc0098/"
+      ],
+      [
+        "National Register nomination",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/70000598"
+      ],
+      [
+        "Construction chronology and coordinates",
+        "https://en.wikipedia.org/wiki/South_Carolina_State_House"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.scstatehouse.gov/visit"
+      ]
+    ],
+    "aliases": [
+      "South Carolina State Capitol"
+    ],
+    "archival": [
+      [
+        "South facade, April 1960 · Jack E. Boucher · Library of Congress, HABS SC,40-COLUM,9--1",
+        "https://www.loc.gov/pictures/item/sc0098.photos.150784p/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-logan-tabernacle",
+    "name": "Logan Tabernacle",
+    "place": "Logan, Utah",
+    "region": "West",
+    "point": [
+      41.73222,
+      -111.83333
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1864–1891",
+    "construction": {
+      "start": 1864,
+      "completion": 1891
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "The Church of Jesus Christ of Latter-day Saints",
+    "alteration": "Stairways and interior altered after completion.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 50 North Main Street",
+      "https://en.wikipedia.org/wiki/Logan_Tabernacle"
+    ],
+    "reason": "The central tower marks a large assembly room built in stages by Cache Valley congregations.",
+    "then": "The foundation was begun in 1864. Work resumed on an enlarged plan in 1873, and the assembly building was completed in 1891.",
+    "now": "The historic tabernacle survives on Main Street. Its stairs and interior have changed since the original building campaign.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/75001800"
+      ],
+      [
+        "Building history and coordinates",
+        "https://en.wikipedia.org/wiki/Logan_Tabernacle"
+      ],
+      [
+        "Standing property and current context",
+        "https://en.wikipedia.org/wiki/Logan_Tabernacle"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/75001800"
+      ],
+      [
+        "Building history and coordinates",
+        "https://en.wikipedia.org/wiki/Logan_Tabernacle"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://en.wikipedia.org/wiki/Logan_Tabernacle"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-san-diego-california-building",
+    "name": "California Building and Tower",
+    "place": "San Diego, California",
+    "region": "West",
+    "point": [
+      32.73153,
+      -117.15236
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1915",
+    "construction": {
+      "completion": 1915
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Museum of Us",
+    "association": "1915 Panama–California Exposition",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "The Library of Congress item lists no known restrictions on publication. Archive record linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 1350 El Prado, Balboa Park",
+      "https://en.wikipedia.org/wiki/California_Quadrangle"
+    ],
+    "reason": "A 1914 stereograph shows the tower and dome rising beyond Cabrillo Bridge as the fairgrounds took shape.",
+    "then": "The California Building was constructed for the 1915 Panama–California Exposition. Its domed volume and tower form the north side of the California Quadrangle.",
+    "now": "The Museum of Us occupies the historic building. The pin identifies the California Building at its tower, within the quadrangle.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/74000548"
+      ],
+      [
+        "Museum of Us · California Tower history and site",
+        "https://museumofus.org/exhibits/california-tower"
+      ],
+      [
+        "Standing property and current context",
+        "https://museumofus.org/exhibits/california-tower"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/74000548"
+      ],
+      [
+        "Museum of Us · California Tower history and site",
+        "https://museumofus.org/exhibits/california-tower"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://museumofus.org/exhibits/california-tower"
+      ]
+    ],
+    "aliases": [
+      "California Tower",
+      "California Quadrangle",
+      "Panama–California Exposition"
+    ],
+    "archival": [
+      [
+        "Cabrillo Bridge and the California Building, 1914 · Keystone View Company · Library of Congress",
+        "https://www.loc.gov/item/2024635185/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-queens-new-york-city-building",
+    "name": "New York City Building (Queens Museum)",
+    "place": "Queens, New York",
+    "region": "East",
+    "point": [
+      40.74583,
+      -73.84667
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1939",
+    "construction": {
+      "completion": 1939
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Queens Museum",
+    "association": "1939–40 New York World’s Fair and 1964–65 New York World’s Fair",
+    "alteration": "The surviving 1939 pavilion was reused for the 1964–65 fair and adapted as the Queens Museum.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · Flushing Meadows Corona Park",
+      "https://en.wikipedia.org/wiki/Queens_Museum"
+    ],
+    "reason": "The permanent city pavilion became a place for international meetings and later a museum, all within the same fairground structure.",
+    "then": "New York City built this pavilion for its exhibit at the 1939 World’s Fair. It later hosted meetings of the United Nations General Assembly.",
+    "now": "The building served the 1964–65 fair and now houses the Queens Museum. Its interior has been adapted for museum use.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/Queens_Museum"
+      ],
+      [
+        "Standing property and current context",
+        "https://queensmuseum.org/about/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/Queens_Museum"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://queensmuseum.org/about/"
+      ]
+    ],
+    "aliases": [
+      "Queens Museum",
+      "1939 New York World's Fair",
+      "New York City Pavilion"
+    ]
+  },
+  {
+    "id": "landmark-dallas-hall-of-state",
+    "name": "Hall of State",
+    "place": "Dallas, Texas",
+    "region": "South",
+    "point": [
+      32.78083,
+      -96.76111
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1936",
+    "construction": {
+      "completion": 1936
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Dallas Historical Society / Fair Park",
+    "association": "1936 Texas Centennial Central Exposition",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "The Library of Congress item lists no known restrictions on publication. Archive record linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · Grand Avenue, Fair Park",
+      "https://atlas.thc.state.tx.us/Details/5113006732"
+    ],
+    "reason": "The deep entrance and stepped Art Deco massing are legible across the long approach.",
+    "then": "The State of Texas Building was created as a focal point of the 1936 Texas Centennial Central Exposition. It presented the state's story in a purpose-built exhibition hall.",
+    "now": "The Hall of State remains at the head of the Fair Park esplanade and is associated with the Dallas Historical Society.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://atlas.thc.state.tx.us/Details/5113006732"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.fairparkdallas.com/venues/detail/hall-of-state"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://atlas.thc.state.tx.us/Details/5113006732"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.fairparkdallas.com/venues/detail/hall-of-state"
+      ]
+    ],
+    "aliases": [
+      "State of Texas Building",
+      "Texas Centennial Exposition",
+      "Fair Park Hall of State"
+    ],
+    "archival": [
+      [
+        "Hall of State exterior, 2014 · Carol M. Highsmith · Library of Congress",
+        "https://www.loc.gov/item/2015630304/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-fort-worden-balloon-hangar",
+    "name": "Fort Worden Balloon Hangar",
+    "place": "Port Townsend, Washington",
+    "region": "West",
+    "point": [
+      48.13359,
+      -122.77119
+    ],
+    "architectureType": "fort",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1920",
+    "construction": {
+      "completion": 1920
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Washington State Parks",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · North of W Street, west of Fort Worden Way",
+      "https://www.loc.gov/item/wa0273/"
+    ],
+    "reason": "The broad span and tall opening give a sense of the building volume required for a military observation balloon.",
+    "then": "The Army built the hangar in 1920 for an observation balloon at the coast-defense post.",
+    "now": "The hangar survives within the historic state park. The pin marks the hangar rather than the entire fort.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://www.loc.gov/item/wa0273/"
+      ],
+      [
+        "Standing property and current context",
+        "https://parks.wa.gov/find-parks/state-parks/fort-worden-historical-state-park"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://www.loc.gov/item/wa0273/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://parks.wa.gov/find-parks/state-parks/fort-worden-historical-state-park"
+      ]
+    ],
+    "aliases": [
+      "Balloon Hangar"
+    ]
+  },
+  {
+    "id": "landmark-jamestown-erie-railroad-station",
+    "name": "Erie Railroad Station",
+    "place": "Jamestown, New York",
+    "region": "East",
+    "point": [
+      42.09451,
+      -79.2446
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1931–1932",
+    "construction": {
+      "start": 1931,
+      "completion": 1932
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "National Comedy Center",
+    "alteration": "The depot was adapted as part of the National Comedy Center.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 211–217 West Second Street",
+      "https://www.loc.gov/pictures/item/ny0495/"
+    ],
+    "reason": "The former depot is an example of a railroad building finding a second public use after the trains stopped.",
+    "then": "The Erie Railroad built the Art Deco depot in 1931–32 to replace an earlier station on the same site.",
+    "now": "The historic depot is part of the National Comedy Center complex. The map pin marks the station building.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/03000045"
+      ],
+      [
+        "Historic American Buildings Survey · depot coordinates",
+        "https://www.loc.gov/pictures/item/ny0495/"
+      ],
+      [
+        "Station construction and adaptive reuse",
+        "https://en.wikipedia.org/wiki/Erie_Railroad_Station_(Jamestown,_New_York)"
+      ],
+      [
+        "Standing property and current context",
+        "https://comedycenter.org/visit/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/03000045"
+      ],
+      [
+        "Historic American Buildings Survey · depot coordinates",
+        "https://www.loc.gov/pictures/item/ny0495/"
+      ],
+      [
+        "Station construction and adaptive reuse",
+        "https://en.wikipedia.org/wiki/Erie_Railroad_Station_(Jamestown,_New_York)"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://comedycenter.org/visit/"
+      ]
+    ],
+    "aliases": [
+      "Jamestown Gateway Train Station",
+      "Erie-Lackawanna Railroad Station"
+    ]
+  },
+  {
+    "id": "landmark-scranton-lackawanna-station",
+    "name": "Lackawanna Railroad Station",
+    "place": "Scranton, Pennsylvania",
+    "region": "East",
+    "point": [
+      41.40538,
+      -75.66146
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1907–1908",
+    "construction": {
+      "start": 1907,
+      "completion": 1908
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Radisson Lackawanna Station Hotel",
+    "alteration": "The station was converted to a hotel.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 700 Lackawanna Avenue",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/77001170"
+    ],
+    "reason": "The monumental street front gives way to the former waiting room, the center of the station’s public circulation.",
+    "then": "The Delaware, Lackawanna & Western Railroad built the station in 1907–08 with a columned front and a large passenger hall.",
+    "now": "The station survives as the Radisson Lackawanna Station Hotel. Its original public spaces form part of the adapted building.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/77001170"
+      ],
+      [
+        "Standing property and current context",
+        "https://en.wikipedia.org/wiki/Radisson_Lackawanna_Station_Hotel"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/77001170"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://en.wikipedia.org/wiki/Radisson_Lackawanna_Station_Hotel"
+      ]
+    ],
+    "aliases": [
+      "Delaware Lackawanna and Western Railroad Station",
+      "Radisson Lackawanna Station Hotel"
+    ]
+  },
+  {
+    "id": "landmark-johnstown-inclined-plane",
+    "name": "Johnstown Inclined Plane",
+    "place": "Johnstown, Pennsylvania",
+    "region": "East",
+    "point": [
+      40.32581,
+      -78.92679
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1890–1891",
+    "construction": {
+      "start": 1890,
+      "completion": 1891
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Cambria County Transit Authority",
+    "alteration": "Rails, cars and related fabric have been renewed during the incline’s history.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Library of Congress reports no known restrictions on U.S. government survey images and cautions that copied images may be restricted. Archive record linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · West side of Stony Creek at the incline",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/73001597"
+    ],
+    "reason": "The wide cars carried wagons. The linked survey photo shows the approach to the incline station above Stony Creek.",
+    "then": "Samuel Diescher designed the incline. It opened in 1891 to move passengers and vehicles between the valley city and the higher ground at Westmont.",
+    "now": "The tracks and station structures remain. Check the operator for restoration updates and service status.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://www.inclinedplane.org/history/"
+      ],
+      [
+        "National Register nomination",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/73001597"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.inclinedplane.org/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://www.inclinedplane.org/history/"
+      ],
+      [
+        "National Register nomination",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/73001597"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.inclinedplane.org/"
+      ]
+    ],
+    "aliases": [
+      "Johnstown Inclined Railway"
+    ],
+    "archival": [
+      [
+        "Bridge approach with incline station at the west end, 1997 · Joseph E. B. Elliott · Library of Congress, HAER PA,11-JOTO,139--6",
+        "https://www.loc.gov/pictures/item/pa3572.photos.361088p/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-bristol-train-station",
+    "name": "Bristol Train Station",
+    "place": "Bristol, Virginia",
+    "region": "South",
+    "point": [
+      36.59556,
+      -82.17972
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1902",
+    "construction": {
+      "completion": 1902
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Bristol Train Station Foundation",
+    "alteration": "The restored depot now serves as an event venue.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 101 Martin Luther King Jr. Boulevard",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/80004173"
+    ],
+    "reason": "Its long platform side and projecting roof show how a grand depot handled arriving trains and sheltered waiting passengers.",
+    "then": "The present depot dates to 1902. It served the rail junction at Bristol on the Virginia side of the state line.",
+    "now": "The Bristol Train Station Foundation preserves the building as an event venue.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/80004173"
+      ],
+      [
+        "Current steward’s property chronology",
+        "https://www.bristoltrainstation.org/our-story"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.bristoltrainstation.org/our-story"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/80004173"
+      ],
+      [
+        "Current steward’s property chronology",
+        "https://www.bristoltrainstation.org/our-story"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.bristoltrainstation.org/our-story"
+      ]
+    ],
+    "aliases": [
+      "Bristol Railroad Station",
+      "Bristol Union Station"
+    ]
+  },
+  {
+    "id": "landmark-macon-terminal-station",
+    "name": "Macon Terminal Station",
+    "place": "Macon, Georgia",
+    "region": "South",
+    "point": [
+      32.83377,
+      -83.62632
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1916",
+    "construction": {
+      "completion": 1916
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Macon-Bibb County Transit Authority",
+    "alteration": "The station was restored for local transit and other uses.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 200 Cherry Street",
+      "https://mbcta.net/terminal-station/"
+    ],
+    "reason": "The grand approach at the end of Cherry Street made a railway arrival part of the city’s civic landscape.",
+    "then": "The Beaux-Arts station designed by Alfred T. Fellheimer opened in 1916, consolidating passenger rail service in Macon.",
+    "now": "The restored station is used by the local transit authority and contains public and event spaces.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/Terminal_Station_(Macon,_Georgia)"
+      ],
+      [
+        "Standing property and current context",
+        "https://mbcta.net/terminal-station/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/Terminal_Station_(Macon,_Georgia)"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://mbcta.net/terminal-station/"
+      ]
+    ],
+    "aliases": [
+      "Terminal Station"
+    ]
+  },
+  {
+    "id": "landmark-valdosta-lowndes-courthouse",
+    "name": "Lowndes County Courthouse",
+    "place": "Valdosta, Georgia",
+    "region": "South",
+    "point": [
+      30.8325,
+      -83.27917
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1904–1905",
+    "construction": {
+      "start": 1904,
+      "completion": 1905
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Lowndes County",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · Central Avenue and Patterson Street",
+      "https://en.wikipedia.org/wiki/Lowndes_County_Courthouse_(Georgia)"
+    ],
+    "reason": "A tall dome, columns and a raised entrance give the courthouse a prominent place in the downtown street grid.",
+    "then": "Frank P. Milburn designed the domed courthouse. It was completed in 1905 on Valdosta’s downtown courthouse square.",
+    "now": "The historic courthouse still occupies its downtown square. Consult the county for current access and office locations.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/80001110"
+      ],
+      [
+        "Standing property and current context",
+        "https://en.wikipedia.org/wiki/Lowndes_County_Courthouse_(Georgia)"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/80001110"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://en.wikipedia.org/wiki/Lowndes_County_Courthouse_(Georgia)"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-amarillo-potter-courthouse",
+    "name": "Potter County Courthouse",
+    "place": "Amarillo, Texas",
+    "region": "South",
+    "point": [
+      35.2081,
+      -101.83543
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1930–1932",
+    "construction": {
+      "start": 1930,
+      "completion": 1932
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Potter County",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 500 South Fillmore Street",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/96000938"
+    ],
+    "reason": "The courthouse’s stepped bulk and patterned details distinguish it from earlier courthouse designs in the region.",
+    "then": "Amarillo builder Charles Lambie erected the Art Deco courthouse in 1930–32. The county’s records place it in the period of rapid Panhandle growth.",
+    "now": "The historic courthouse stands on Fillmore Street. The adjoining library is a distinct part of the registered property and has no separate pin here.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://atlas.thc.texas.gov/Details/5375004096"
+      ],
+      [
+        "National Register nomination",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/96000938"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.co.potter.tx.us/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://atlas.thc.texas.gov/Details/5375004096"
+      ],
+      [
+        "National Register nomination",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/96000938"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.co.potter.tx.us/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-durant-bryan-courthouse",
+    "name": "Bryan County Courthouse",
+    "place": "Durant, Oklahoma",
+    "region": "South",
+    "point": [
+      33.99285,
+      -96.38145
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1917",
+    "construction": {
+      "completion": 1917
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Bryan County",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 402 West Evergreen Street",
+      "https://bryan.okcounties.org/"
+    ],
+    "reason": "The stonework and measured front elevation create the building’s civic presence without relying on a tall dome.",
+    "then": "The county erected the cut-stone courthouse in 1917. Its design combines Renaissance Revival features in a symmetrical civic block.",
+    "now": "The courthouse remains at Evergreen Street in downtown Durant. Check county offices for public access.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/84002974"
+      ],
+      [
+        "Standing property and current context",
+        "https://bryan.okcounties.org/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/84002974"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://bryan.okcounties.org/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-victoria-basilica-st-fidelis",
+    "name": "Basilica of St. Fidelis",
+    "place": "Victoria, Kansas",
+    "region": "Midwest",
+    "point": [
+      38.85655,
+      -99.15066
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1908–1911",
+    "construction": {
+      "start": 1908,
+      "completion": 1911
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "St. Fidelis Parish",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 900 Cathedral Avenue",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/71000315"
+    ],
+    "reason": "The large limestone church and tall towers are visible across the low surrounding townscape.",
+    "then": "The parish built the twin-towered limestone church in 1908–11. Its scale reflects the work of the local congregation and the Capuchins.",
+    "now": "The church remains an active parish basilica in Victoria. Cathedral of the Plains is its architectural nickname.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/71000315"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.stfidelischurch.com/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/71000315"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.stfidelischurch.com/"
+      ]
+    ],
+    "aliases": [
+      "Cathedral of the Plains",
+      "St. Fidelis Catholic Church"
+    ]
+  },
+  {
+    "id": "landmark-cathedral-saint-helena",
+    "name": "Cathedral of Saint Helena",
+    "place": "Helena, Montana",
+    "region": "West",
+    "point": [
+      46.59008,
+      -112.03337
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1908–1924",
+    "construction": {
+      "start": 1908,
+      "completion": 1924
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Cathedral of St. Helena",
+    "alteration": "The south tower was repaired after the 1935 earthquake.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 530 North Ewing Street",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/80004270"
+    ],
+    "reason": "Twin spires and pointed windows give the limestone building its distinctive silhouette above downtown Helena.",
+    "then": "Construction began in 1908. The first Mass was held in 1914 while work continued, and the cathedral was completed in 1924.",
+    "now": "The Gothic Revival cathedral remains in use. Earthquake damage in 1935 required repair to the south tower.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/80004270"
+      ],
+      [
+        "Cathedral history",
+        "https://www.sthelenas.org/history"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.sthelenas.org/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/80004270"
+      ],
+      [
+        "Cathedral history",
+        "https://www.sthelenas.org/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.sthelenas.org/history"
+      ]
+    ],
+    "aliases": [
+      "Cathedral of St. Helena"
+    ]
+  },
+  {
+    "id": "landmark-marquette-st-peter-cathedral",
+    "name": "St. Peter Cathedral",
+    "place": "Marquette, Michigan",
+    "region": "Midwest",
+    "point": [
+      46.54131,
+      -87.39883
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1936–1938",
+    "construction": {
+      "start": 1936,
+      "completion": 1938
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Diocese of Marquette",
+    "alteration": "Rebuilt in 1936–38 following the 1935 fire, at the historic cathedral site.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 311 West Baraga Avenue",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/12000307"
+    ],
+    "reason": "Look for the robust sandstone exterior and the change in scale between the walls and paired tower forms.",
+    "then": "A fire damaged the cathedral in 1935. Rebuilding began in 1936, work on the cathedral proper began in 1937, and the building was completed in 1938.",
+    "now": "The cathedral remains in use at Baraga Avenue and Fourth Street. The surviving and rebuilt fabric belong to the same site.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/12000307"
+      ],
+      [
+        "Cathedral reconstruction chronology",
+        "https://www.stpetercathedral.org/history"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.stpetercathedral.org/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/12000307"
+      ],
+      [
+        "Cathedral reconstruction chronology",
+        "https://www.stpetercathedral.org/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.stpetercathedral.org/history"
+      ]
+    ],
+    "aliases": [
+      "Cathedral of Saint Peter"
+    ]
+  },
+  {
+    "id": "landmark-mackinac-grand-hotel",
+    "name": "Grand Hotel",
+    "place": "Mackinac Island, Michigan",
+    "region": "Midwest",
+    "point": [
+      45.85087,
+      -84.62594
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1887",
+    "construction": {
+      "completion": 1887
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Grand Hotel",
+    "alteration": "The hotel was enlarged in 1897 and 1912.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "The Library of Congress item lists no known restrictions on publication. Archive record linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 286 Grand Avenue",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/72000637"
+    ],
+    "reason": "The broad porch is a public face for a large resort built before automobiles came to dominate American travel.",
+    "then": "The hotel opened in 1887 as a summer resort served by rail and steamship connections. Later additions enlarged the original building.",
+    "now": "The Grand Hotel still operates on Mackinac Island. The long veranda remains its defining approach from the grounds.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/72000637"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.grandhotel.com/our-story/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/72000637"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.grandhotel.com/our-story/"
+      ]
+    ],
+    "aliases": [
+      "Mackinac Island Grand Hotel"
+    ],
+    "archival": [
+      [
+        "Grand Hotel, 1900–1906 · Detroit Publishing Co. · Library of Congress",
+        "https://www.loc.gov/pictures/item/2016794982/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-south-dakota-state-capitol",
+    "name": "South Dakota State Capitol",
+    "place": "Pierre, South Dakota",
+    "region": "Midwest",
+    "point": [
+      44.36719,
+      -100.34635
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1905–1910",
+    "construction": {
+      "start": 1905,
+      "completion": 1910
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "State of South Dakota",
+    "alteration": "An annex was added in 1932.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 500 East Capitol Avenue",
+      "https://en.wikipedia.org/wiki/South_Dakota_State_Capitol"
+    ],
+    "reason": "The dome, limestone exterior and symmetrical front organize the long approach to the statehouse.",
+    "then": "Construction began in 1905 and the capitol was completed in 1910. A later annex was added in 1932.",
+    "now": "The building remains the seat of state government in Pierre.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/South_Dakota_State_Capitol"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.travelsouthdakota.com/pierre/south-dakota-state-capitol"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/South_Dakota_State_Capitol"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.travelsouthdakota.com/pierre/south-dakota-state-capitol"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-pueblo-county-courthouse",
+    "name": "Pueblo County Courthouse",
+    "place": "Pueblo, Colorado",
+    "region": "West",
+    "point": [
+      38.27668,
+      -104.6093
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1908–1912",
+    "construction": {
+      "start": 1908,
+      "completion": 1912
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Pueblo County",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 215 West 10th Street",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/75000534"
+    ],
+    "reason": "The drum and dome sit above the street-facing elevations of the courthouse, a separate building from Pueblo’s old federal post office.",
+    "then": "The third courthouse on this site was built in 1908–12. Its domed Beaux-Arts design replaced earlier buildings at Tenth and Main.",
+    "now": "Pueblo County continues to use the courthouse and lists county meetings at the historic address.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/75000534"
+      ],
+      [
+        "Standing property and current context",
+        "https://county.pueblo.org/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/75000534"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://county.pueblo.org/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-pendleton-post-office-courthouse",
+    "name": "U.S. Post Office and Courthouse",
+    "place": "Pendleton, Oregon",
+    "region": "West",
+    "point": [
+      45.67104,
+      -118.78806
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1916",
+    "construction": {
+      "completion": 1916
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "U.S. Postal Service / federal courts",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 104 Southwest Dorion Avenue",
+      "https://www.ord.uscourts.gov/index.php/court-info/contact-us/pendleton-division"
+    ],
+    "reason": "The formal facade carries the scale and symmetry of a federal building into a small railroad city.",
+    "then": "The federal government acquired the site in 1910 and completed the Renaissance Revival post office and courthouse in 1916.",
+    "now": "The federal district court lists the historic Dorion Avenue building as its Pendleton courthouse.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/85000544"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.ord.uscourts.gov/index.php/court-info/contact-us/pendleton-division"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/85000544"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.ord.uscourts.gov/index.php/court-info/contact-us/pendleton-division"
+      ]
+    ],
+    "aliases": [
+      "Pendleton Federal Building"
+    ]
+  },
+  {
+    "id": "landmark-desert-view-watchtower",
+    "name": "Desert View Watchtower",
+    "place": "Grand Canyon National Park, Arizona",
+    "region": "West",
+    "point": [
+      36.04389,
+      -111.82583
+    ],
+    "architectureType": "park",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1932",
+    "construction": {
+      "completion": 1932
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "National Park Service",
+    "alteration": "Parts of the interior were restored to the original design.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · Desert View, South Rim",
+      "https://en.wikipedia.org/wiki/Desert_View_Watchtower"
+    ],
+    "reason": "Stone cladding and a tall observation room frame the canyon view. The tower’s profile is visible along the rim.",
+    "then": "Mary Colter designed the stone-clad watchtower, built in 1932 at the east end of the South Rim road.",
+    "now": "The National Park Service maintains the tower at Desert View. Parts of the interior have been restored to Colter’s design.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/Desert_View_Watchtower"
+      ],
+      [
+        "National Park Service · Watchtower",
+        "https://www.nps.gov/places/000/desert-view-watchtower.htm"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.nps.gov/grca/planyourvisit/desert-view.htm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://en.wikipedia.org/wiki/Desert_View_Watchtower"
+      ],
+      [
+        "National Park Service · Watchtower",
+        "https://www.nps.gov/places/000/desert-view-watchtower.htm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.nps.gov/grca/planyourvisit/desert-view.htm"
+      ]
+    ],
+    "aliases": [
+      "Indian Watchtower at Desert View",
+      "Mary Colter Watchtower"
+    ]
+  },
+  {
+    "id": "landmark-thurmond-depot",
+    "name": "Thurmond Depot",
+    "place": "Thurmond, West Virginia",
+    "region": "South",
+    "point": [
+      37.95722,
+      -81.07889
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1904",
+    "construction": {
+      "completion": 1904
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "National Park Service",
+    "alteration": "Restored as a park visitor center in 1995.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · Thurmond Depot beside the New River",
+      "https://www.greatamericanstations.com/stations/thurmond-wv-thn/"
+    ],
+    "reason": "The narrow terrace between the New River and the tracks explains why the town grew along the railway.",
+    "then": "The Chesapeake & Ohio Railway depot dates to 1904, when the river and tracks defined access to the narrow coal-era town.",
+    "now": "The depot survives as a National Park Service visitor center. Consult the park for current opening days.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://www.greatamericanstations.com/stations/thurmond-wv-thn/"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.nps.gov/neri/planyourvisit/thurmond.htm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://www.greatamericanstations.com/stations/thurmond-wv-thn/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.nps.gov/neri/planyourvisit/thurmond.htm"
+      ]
+    ],
+    "aliases": [
+      "Thurmond Railroad Station"
+    ]
+  },
+  {
+    "id": "landmark-pipestone-county-courthouse",
+    "name": "Pipestone County Courthouse",
+    "place": "Pipestone, Minnesota",
+    "region": "Midwest",
+    "point": [
+      43.99723,
+      -96.31831
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1900",
+    "construction": {
+      "completion": 1900
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Pipestone County / Minnesota Judicial Branch",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 416 South Hiawatha Avenue",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/80002121"
+    ],
+    "reason": "The carved masonry gives the small courthouse a strong civic presence and ties it to local building material.",
+    "then": "The National Register records 1900 as the construction year for this courthouse, designed by George Pass.",
+    "now": "The Minnesota Judicial Branch lists the county court at the historic Hiawatha Avenue property.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/80002121"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.mncourts.gov/find-courts/pipestone"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/80002121"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.mncourts.gov/find-courts/pipestone"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-louisiana-state-capitol",
+    "name": "Louisiana State Capitol",
+    "place": "Baton Rouge, Louisiana",
+    "region": "South",
+    "point": [
+      30.45706,
+      -91.18744
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1932",
+    "construction": {
+      "completion": 1932
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Louisiana Legislature",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "The Library of Congress item lists no known restrictions on publication. Archive record linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · 900 North Third Street",
+      "https://www.visitbatonrouge.com/things-to-do/attractions/louisiana-state-capitol/"
+    ],
+    "reason": "The tower replaces the usual low dome with a vertical civic landmark. A photograph from September 1932 shows the building in its opening year.",
+    "then": "Louisiana opened the high-rise state capitol in 1932. Its Art Deco design stacks administrative space above the legislative base.",
+    "now": "The legislature still uses the tower capitol. It is a separate property from the Old State Capitol downriver.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/78001421"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.visitbatonrouge.com/things-to-do/attractions/louisiana-state-capitol/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/78001421"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.visitbatonrouge.com/things-to-do/attractions/louisiana-state-capitol/"
+      ]
+    ],
+    "aliases": [
+      "New Louisiana State Capitol"
+    ],
+    "archival": [
+      [
+        "South facade, September 1932 · Samuel H. Gottscho · Library of Congress, Gottscho-Schleisner Collection",
+        "https://www.loc.gov/item/2018734361/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-mississippi-state-capitol",
+    "name": "Mississippi State Capitol",
+    "place": "Jackson, Mississippi",
+    "region": "South",
+    "point": [
+      32.30389,
+      -90.18222
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1903",
+    "construction": {
+      "completion": 1903
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Mississippi Legislature",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 400 High Street",
+      "https://www.legislature.ms.gov/about-the-capitol/"
+    ],
+    "reason": "The central dome and symmetrical wings organize both the facade and the interior circulation.",
+    "then": "Mississippi opened the current capitol in 1903. Architect Theodore Link designed the domed Beaux-Arts statehouse.",
+    "now": "The legislature continues to meet in the building. The Old Capitol is a different structure on State Street.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/69000086"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.legislature.ms.gov/about-the-capitol/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/69000086"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.legislature.ms.gov/about-the-capitol/"
+      ]
+    ],
+    "aliases": [
+      "New Capitol",
+      "Mississippi New State Capitol"
+    ]
+  },
+  {
+    "id": "landmark-missouri-state-capitol",
+    "name": "Missouri State Capitol",
+    "place": "Jefferson City, Missouri",
+    "region": "Midwest",
+    "point": [
+      38.57915,
+      -92.17291
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1917",
+    "construction": {
+      "completion": 1917
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "State of Missouri",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "The Library of Congress item lists no known restrictions on publication. Archive record linked only. No image reproduced.",
+    "locationSource": [
+      "Public property location · High Street at Broadway",
+      "https://www.loc.gov/item/mo1092/"
+    ],
+    "reason": "The hilltop site and broad river-facing massing give the building a different profile from its High Street front.",
+    "then": "The current Capitol was completed in 1917 after a fire destroyed its predecessor. The domed building stands above the Missouri River.",
+    "now": "The Capitol remains in state use. Sculpture and mural programs continued to enrich the completed building after 1917.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://www.loc.gov/item/mo1092/"
+      ],
+      [
+        "Standing property and current context",
+        "https://mostateparks.com/page/missouri-state-museumjefferson-landing-state-historic-site/capitol-tours"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://www.loc.gov/item/mo1092/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://mostateparks.com/page/missouri-state-museumjefferson-landing-state-historic-site/capitol-tours"
+      ]
+    ],
+    "aliases": [
+      "Jefferson City State Capitol"
+    ],
+    "archival": [
+      [
+        "Missouri State Capitol, May 1940 · John Vachon · Library of Congress, Farm Security Administration collection",
+        "https://www.loc.gov/item/2017810391/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-fergus-falls-devitt-courthouse",
+    "name": "Edward J. Devitt U.S. Courthouse",
+    "place": "Fergus Falls, Minnesota",
+    "region": "Midwest",
+    "point": [
+      46.28431,
+      -96.07235
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1904",
+    "construction": {
+      "completion": 1904
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "U.S. District Court for the District of Minnesota",
+    "alteration": "Enlarged in 1927 and 1933.",
+    "access": "Approximate property point. Check the steward for current access.",
+    "evidenceRights": "Original factual summaries and source links. No images reproduced.",
+    "locationSource": [
+      "Public property location · 118 South Mill Street",
+      "https://www.mnd.uscourts.gov/content/fergus-falls"
+    ],
+    "reason": "Compare the original block with the later wing across the central section to see how a federal building grew in place.",
+    "then": "The U.S. Post Office and Courthouse was completed in 1904. Additions in 1927 and 1933 enlarged the original building.",
+    "now": "The federal court lists the Devitt courthouse at the South Mill Street address. The additions are part of the same standing building.",
+    "sources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/12000879"
+      ],
+      [
+        "Standing property and current context",
+        "https://www.mnd.uscourts.gov/content/fergus-falls"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Original building and chronology",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/12000879"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.mnd.uscourts.gov/content/fergus-falls"
+      ]
+    ],
+    "aliases": [
+      "Fergus Falls Federal Building",
+      "United States Post Office and Courthouse"
+    ]
   }
 ]

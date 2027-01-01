@@ -50,3 +50,7 @@ The pack adds 30 locations and six Library of Congress photo references. The [co
 ## Coverage Pack F
 
 Starts from merged #31 at `c4ff1dacc75fa3f3e068aef920e2c833610ba1ac`. The review targets 30 additional standing locations, a third standalone location in Delaware, Rhode Island, South Carolina and Utah, and architecture in geographically underrepresented towns. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
+
+Recovery checkpoint `c465da82df64a4858f5fadc5ae4490ebc973dea0` precedes the data changes. The [coverage ledger](COVERAGE.md) records 240 Now locations and seven credited Library of Congress photo links. The original 212 records are preserved. Each new dossier lists its construction or opening, public property point and evidence for standing use. The review PR records the exact tested commit and runnable artifact.
+
+For physical iPad review, open Expositions & fairs, select California Building and Tower, and check that the linked stereograph is dated 1914 while the building dossier marks the 1915 exposition. Return to U.S. overview and confirm the selected category remains active.

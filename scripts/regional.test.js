@@ -133,24 +133,23 @@ test('the state ledger matches the reviewed layers and counts the border site on
   const now = mapSites(sites, false);
   const then = mapSites(sites, true);
   assert.ok([...now, ...then].every(site => areas.has(stateOf(site))));
-  const start = now.findIndex(site => site.id === 'landmark-fairbanks-lacey-street-theatre');
-  assert.equal(start, 180);
-  const pack = now.slice(start, start + 30);
+  const start = now.findIndex(site => site.id === 'landmark-dover-legislative-hall');
+  assert.equal(start, 210);
+  const pack = now.slice(start);
   for (const [, area, current, added, lost] of rows) {
     const matches = site => stateOf(site) === area;
     assert.equal(now.filter(matches).length, Number(current), area);
     assert.equal(then.filter(matches).length, Number(lost), area);
     assert.equal(pack.filter(matches).length, Number(added), area);
+    if (!['D.C.', 'Nevada–Arizona'].includes(area)) assert.ok(Number(current) >= 3, area);
   }
   assert.equal(pack.length, 30);
-  assert.equal(rows.filter(row => +row[3] > 0).length, 30);
+  assert.equal(rows.filter(row => +row[3] > 0).length, 24);
   const previousCounts = Object.groupBy(now.slice(0, start), stateOf);
-  const stillAtTwo = Object.keys(previousCounts).filter(area =>
-    previousCounts[area].length === 2 && now.filter(site => stateOf(site) === area).length === 2);
-  assert.deepEqual(stillAtTwo.sort(), ['Delaware', 'Rhode Island', 'South Carolina', 'Utah']);
-  for (const site of pack) assert.equal(previousCounts[stateOf(site)].length, 2);
+  const twoSiteStates = Object.keys(previousCounts).filter(area => previousCounts[area].length === 2);
+  assert.deepEqual(twoSiteStates.sort(), ['Delaware', 'Rhode Island', 'South Carolina', 'Utah']);
+  for (const area of twoSiteStates) assert.equal(pack.filter(site => stateOf(site) === area).length, 1);
   assert.ok(pack.every(site => site.tier === 'Landmark' && site.locationBasis === 'public property point'));
-  assert.ok(pack.filter(site => site.archival?.length).length >= 5);
 });
 
 test('state shortcuts and the contiguous overview share the filtered collection', () => {
@@ -163,6 +162,7 @@ test('state shortcuts and the contiguous overview share the filtered collection'
   assert.ok(hawaii.some(site => site.id === 'landmark-iolani-palace'));
   assert.equal(new Set([...alaska, ...hawaii, ...contiguous]).size, eligible.length);
   assert.equal(alaska.length + hawaii.length + contiguous.length, eligible.length);
+  assert.deepEqual([sites.length, eligible.length, contiguous.length, alaska.length, hawaii.length], [242, 240, 234, 3, 3]);
   const filtered = mapSites(searchSites('Iolani'), false);
   assert.deepEqual(filtered.filter(site => inOverviewArea(site, 'Hawaii')), filtered);
   assert.equal(filtered.filter(site => inOverviewArea(site)).length, 0);
@@ -205,4 +205,39 @@ test('new island and Alaska sites remain in their state views and Worcester keep
   assert.equal(station.year, '1911');
   assert.match(station.alteration, /2000/);
   assert.match(station.archival[0][1], /loc\.gov\/.*2016810386/);
+});
+
+
+test('Pack F separates historical construction, standing use, archival items and fair events', () => {
+  const pack = mapSites(sites, false).slice(210);
+  for (const site of pack) {
+    const completion = site.construction.completion;
+    assert.ok(completion >= 1870 && completion <= 1939, site.id);
+    assert.ok(site.then.sources.some(([, url]) => site.now.sources.every(([, current]) => current !== url)), site.id);
+    assert.ok(site.now.sources.length && site.locationSource[1].startsWith('https://'), site.id);
+    assert.ok(!site.visualExhibit && !site.fairId, site.id);
+  }
+  const pictures = pack.flatMap(s => (s.archival ?? []).map(([credit, url]) => ({site: s, credit, url})));
+  assert.equal(pictures.length, 7);
+  assert.equal(new Set(pictures.map(p => p.url)).size, pictures.length);
+  for (const {site, credit, url} of pictures) {
+    assert.match(url, /^https:\/\/www\.loc\.gov\/(?:pictures\/)?item\/[^/]+\/$/);
+    assert.match(credit, /\b(?:19|20)\d\d\b.*Library of Congress/);
+    assert.match(site.evidenceRights, /linked only.*No image reproduced/);
+  }
+  const fairSurvivors = pack.filter(s => s.architectureType === 'fair');
+  assert.deepEqual(fairSurvivors.map(s => s.id), [
+    'landmark-san-diego-california-building', 'landmark-queens-new-york-city-building', 'landmark-dallas-hall-of-state'
+  ]);
+  const [sanDiego, queens, dallas] = fairSurvivors;
+  assert.equal(sanDiego.year, '1915');
+  assert.match(sanDiego.archival[0][0], /1914.*Keystone View/);
+  assert.match(queens.alteration, /surviving 1939 pavilion.*1964/);
+  assert.match(dallas.association, /1936 Texas Centennial/);
+  assert.ok(mapSites(fairSurvivors, true).length === 0);
+  const [marquette] = searchSites('St. Peter Cathedral', 'type-cathedral');
+  assert.equal(marquette.status, 'Rebuilt');
+  assert.deepEqual(marquette.construction, {start: 1936, completion: 1938});
+  assert.deepEqual(mapSites(sites, true).map(s => s.id), ['stl-palace-wings']);
+  assert.deepEqual(sites.filter(s => s.kind === 'fair').map(s => s.id), ['stlouis']);
 });
