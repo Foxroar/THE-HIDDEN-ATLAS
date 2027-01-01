@@ -10,3 +10,15 @@ Review artifacts use the exact review branch head. The branch is excluded from V
 
 - Run `node --test scripts/*.test.js` and `npm run build` from the project root. The published build contains the reviewed collection only. The raw catalog stays outside the runnable directory.
 - For physical iPad acceptance, select Cathedrals, zoom into a group, open a landmark, save it, and reload. Confirm the selected name stays visible and the saved item returns in Notebook. Check the Saint Louis Palace exhibit and Then/Now trail in the same session.
+
+## National Population & Map Overview pilot
+
+Codex owns `feature/national-overview` from [#22](https://github.com/Foxroar/THE-HIDDEN-ATLAS/pull/22) at `8768e542f3a87c41842dfe233ae8b227033a78c8`. The tree matches merged #26. No overlapping active branch, working changes or stash found. Follow the [population brief](https://github.com/Foxroar/FOXROAR-WORKBENCH-/issues/11#issuecomment-8269568409) and [overview criteria](https://github.com/Foxroar/FOXROAR-WORKBENCH-/issues/11#issuecomment-8269576911) with Fox’s 12–18 addition limit. Preserve the 81 Now locations, one Then location and one event. Review only, no deployment or merge.
+
+Checkpoint `cd760391de01da4f7fa78e6c352a4cbd561dba2c` is on GitHub. The [coverage ledger](COVERAGE.md) records the pilot, sources and gaps. The PR body identifies the final tested SHA and CI run. The runnable ZIP includes that SHA in `COMMIT.txt`. Review branch Git deployment is disabled.
+
+Review path for Fox and Data on a physical iPad in landscape and a phone when a review build is available
+
+1. Start at U.S. overview. Confirm 97 Now locations, tap the group containing Florida and compare its number with the exact list. Nearby states may share a group on narrow screens.
+2. Tap Plant Hall, check the centered glyph and archival link, save, and use U.S. overview. Repeat with a Florida search and verify the three matches and selected dossier survive recentering.
+3. Check that Alaska and Hawaii show no locations, that Then shows only the demolished wings with filters cleared, and that Notebook retains Plant Hall after reload. No deployment or physical acceptance is claimed.

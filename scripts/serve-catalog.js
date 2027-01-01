@@ -23,6 +23,10 @@ createServer((req, res) => {
     res.setHeader('Content-Type', pathname.endsWith('.css') ? 'text/css' : 'text/javascript');
     return createReadStream(path.join(root, pathname)).pipe(res);
   }
+  if (pathname === '/assets/lower-48.svg') {
+    res.setHeader('Content-Type', 'image/svg+xml');
+    return createReadStream(path.join(root, pathname)).pipe(res);
+  }
   if (['/assets/crystal-palace.jpg', '/assets/stl-palace-1904.jpg', '/assets/stl-palace-2018.jpg'].includes(pathname)) {
     res.setHeader('Content-Type', 'image/jpeg');
     return createReadStream(path.join(root, 'assets', path.basename(pathname))).pipe(res);

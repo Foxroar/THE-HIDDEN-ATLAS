@@ -627,5 +627,892 @@
         "https://www.unionstationla.com/history"
       ]
     ]
+  },
+  {
+    "id": "landmark-castillo-san-marcos",
+    "name": "Castillo de San Marcos",
+    "place": "St. Augustine, Florida",
+    "region": "South",
+    "point": [
+      29.89779,
+      -81.31152
+    ],
+    "architectureType": "fort",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1672–1695",
+    "construction": {
+      "start": 1672,
+      "completion": 1695
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "National Park Service",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "Library of Congress · HABS FL-17, 1 Castillo Drive",
+      "https://www.loc.gov/item/fl0095/"
+    ],
+    "reason": "Trace the projecting corners from above. Their angles let defenders cover the walls with cannon fire.",
+    "then": "Spanish builders used coquina, a limestone made of shells, for this bastioned fortress. The Historic American Buildings Survey dates the initial construction to 1672–95 and records later work in 1738–40.",
+    "now": "The National Park Service preserves the masonry fort overlooking the Atlantic approach to St. Augustine.",
+    "sources": [
+      [
+        "Library of Congress · HABS construction chronology",
+        "https://www.loc.gov/item/fl0095/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Library of Congress · HABS construction chronology",
+        "https://www.loc.gov/item/fl0095/"
+      ],
+      [
+        "NPS · Coquina and the bastion system",
+        "https://www.nps.gov/casa/learn/historyculture/construction.htm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "NPS · Castillo de San Marcos",
+        "https://www.nps.gov/casa/index.htm"
+      ]
+    ],
+    "aliases": [
+      "Fort Marion",
+      "Saint Augustine",
+      "San Marcos Fort",
+      "Fortification"
+    ]
+  },
+  {
+    "id": "landmark-tampa-bay-hotel",
+    "name": "Tampa Bay Hotel (Plant Hall)",
+    "place": "Tampa, Florida",
+    "region": "South",
+    "point": [
+      27.94668,
+      -82.46414
+    ],
+    "architectureType": "museum",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1888–1891",
+    "construction": {
+      "start": 1888,
+      "completion": 1891
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "University of Tampa",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Library of Congress item 2016800887 lists no known restrictions on publication. Credit included. Link only.",
+    "locationSource": [
+      "National Register property 72000322",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/72000322"
+    ],
+    "reason": "Compare the riverfront silhouette in William Henry Jackson’s photograph with the outline of Plant Hall today.",
+    "then": "J. A. Wood designed a quarter-mile-long Moorish Revival resort for Henry Plant’s railroad and steamship network. Its 511 rooms had electric service.",
+    "now": "The University of Tampa and Henry B. Plant Museum have shared the former hotel since 1933.",
+    "sources": [
+      [
+        "Henry B. Plant Museum · Resort history",
+        "https://www.plantmuseum.com/about/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Henry B. Plant Museum · Resort history",
+        "https://www.plantmuseum.com/about/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Henry B. Plant Museum · Plant Hall",
+        "https://www.plantmuseum.com/about/the-museum"
+      ]
+    ],
+    "aliases": [
+      "Henry B. Plant Museum",
+      "University of Tampa"
+    ],
+    "archival": [
+      [
+        "Tampa Bay Hotel, c. 1902 · William Henry Jackson, Detroit Publishing Co. · Library of Congress, Prints & Photographs Division",
+        "https://www.loc.gov/item/2016800887/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-key-west-custom-house",
+    "name": "Key West Custom House",
+    "place": "Key West, Florida",
+    "region": "South",
+    "point": [
+      24.55875,
+      -81.80732
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1889–1891",
+    "construction": {
+      "start": 1889,
+      "completion": 1891
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Key West Art & Historical Society",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 73000587",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/73000587"
+    ],
+    "reason": "Look for the checkerboard brickwork above the porch arches. This is the older Front Street building, distinct from its 1930s successor.",
+    "then": "The National Register nomination dates this brick building to 1889–91. Customs officers, a district court and postal workers shared the building by the harbor.",
+    "now": "After Navy use and a period of vacancy, restoration finished in 1999. The Key West Museum of Art & History occupies the building.",
+    "sources": [
+      [
+        "National Register · Nomination, architectural description and dates",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/73000587_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "National Register · Nomination, architectural description and dates",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/73000587_text"
+      ],
+      [
+        "Key West Art & Historical Society · Custom House history",
+        "https://www.kwahs.org/key-west-museum-of-art-history-at-the-custom-house/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Key West Art & Historical Society · Custom House history",
+        "https://www.kwahs.org/key-west-museum-of-art-history-at-the-custom-house/"
+      ]
+    ],
+    "aliases": [
+      "Old Post Office and Customs House",
+      "Key West Museum of Art & History",
+      "Customhouse"
+    ]
+  },
+  {
+    "id": "landmark-nashville-parthenon",
+    "name": "Nashville Parthenon",
+    "place": "Nashville, Tennessee",
+    "region": "South",
+    "point": [
+      36.14969,
+      -86.81369
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1895–1897",
+    "construction": {
+      "start": 1895,
+      "completion": 1897
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Metro Nashville Parks & Recreation",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 72001236",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/72001236"
+    ],
+    "reason": "Which parts survived the fair? Compare the retained brickwork with the reinforced concrete used for the new roof and structural columns.",
+    "then": "Organizers laid the foundation stone in 1895 for the Tennessee Centennial Exposition’s Fine Art Building. The temporary replica of the Athenian temple opened for the 1897 fair.",
+    "now": "The Parthenon houses an art museum in Centennial Park. Its permanent structure incorporates brick walls and non-load-bearing columns from the fair building.",
+    "sources": [
+      [
+        "The Parthenon · Construction and rebuilding timeline",
+        "https://www.nashvilleparthenon.com/history"
+      ]
+    ],
+    "thenSources": [
+      [
+        "The Parthenon · Construction and rebuilding timeline",
+        "https://www.nashvilleparthenon.com/history"
+      ]
+    ],
+    "nowSources": [
+      [
+        "The Parthenon · Construction and rebuilding timeline",
+        "https://www.nashvilleparthenon.com/history"
+      ]
+    ],
+    "aliases": [
+      "Centennial Park",
+      "Fine Art Building"
+    ],
+    "association": "Tennessee Centennial Exposition (1897).",
+    "alteration": "Rebuilt in stages. The exterior was finished by 1925 and the museum reopened in 1931."
+  },
+  {
+    "id": "landmark-charleston-custom-house",
+    "name": "Charleston U.S. Custom House",
+    "place": "Charleston, South Carolina",
+    "region": "South",
+    "point": [
+      32.78074,
+      -79.92667
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1853–1879",
+    "construction": {
+      "start": 1853,
+      "completion": 1879
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 74001834",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/74001834"
+    ],
+    "reason": "The inscription on the portico looks original. GSA dates the carving to 1964, some 85 years after the building opened.",
+    "then": "Construction stopped in 1860. The unfinished building suffered Civil War damage before work resumed in 1870.",
+    "now": "Corinthian columns frame the portico. Restorers repaired the interior court ceiling in 1968 and the upstairs courtroom in the 1990s.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-charleston-sc"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-charleston-sc"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-charleston-sc"
+      ]
+    ],
+    "aliases": [
+      "Customhouse"
+    ]
+  },
+  {
+    "id": "landmark-new-orleans-custom-house",
+    "name": "New Orleans U.S. Custom House",
+    "place": "New Orleans, Louisiana",
+    "region": "South",
+    "point": [
+      29.95204,
+      -90.0663
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1848–1881",
+    "construction": {
+      "start": 1848,
+      "completion": 1881
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 74000938",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/74000938"
+    ],
+    "reason": "How long did people work inside an unfinished building? The first customs occupants arrived 25 years before completion.",
+    "then": "Customs staff moved into the first floor in 1856. Construction continued in stages, interrupted by the Civil War, until 1881.",
+    "now": "The granite building on Canal Street surrounds a Greek Revival Marble Hall. A 1993 project restored rooms to their earlier appearance.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-new-orleans-la"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-new-orleans-la"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-new-orleans-la"
+      ]
+    ],
+    "aliases": [
+      "Customhouse"
+    ]
+  },
+  {
+    "id": "landmark-little-rock-post-office",
+    "name": "Old Post Office and Courthouse",
+    "place": "Little Rock, Arkansas",
+    "region": "South",
+    "point": [
+      34.74781,
+      -92.27353
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1876–1881",
+    "construction": {
+      "start": 1876,
+      "completion": 1881
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 73000388",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/73000388"
+    ],
+    "reason": "An open-cage elevator from the 1890s survives with its decorative ironwork restored. Modern safety rules keep it out of service.",
+    "then": "An Italian Renaissance Revival post office and courthouse brought federal services together. Later expansions included a courtroom finished in pink and gray Tennessee marble.",
+    "now": "The building returned to federal use after housing a law school. A 1994–97 renovation added a rear wing.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/old-post-office-and-courthouse-little-rock-ar"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/old-post-office-and-courthouse-little-rock-ar"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/old-post-office-and-courthouse-little-rock-ar"
+      ]
+    ],
+    "aliases": [
+      "Old Post Office Building and Customhouse"
+    ]
+  },
+  {
+    "id": "landmark-baltimore-custom-house",
+    "name": "Baltimore U.S. Custom House",
+    "place": "Baltimore, Maryland",
+    "region": "South",
+    "point": [
+      39.28844,
+      -76.60908
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1903–1907",
+    "construction": {
+      "start": 1903,
+      "completion": 1907
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 74002217",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/74002217"
+    ],
+    "reason": "Look up in the GSA account of the Call Room. Millet turned the ceiling into a history of navigation.",
+    "then": "The Baltimore fire of 1904 damaged the structure as work approached the third floor. The builders finished the Beaux-Arts custom house in 1907.",
+    "now": "The building reopened in 1997 following four years of renovation. Its Call Room features a painted ceiling by Francis David Millet.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-baltimore-md"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-baltimore-md"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-baltimore-md"
+      ]
+    ],
+    "aliases": [
+      "Customhouse"
+    ]
+  },
+  {
+    "id": "landmark-lee-new-haven",
+    "name": "Richard C. Lee U.S. Courthouse",
+    "place": "New Haven, Connecticut",
+    "region": "East",
+    "point": [
+      41.30666,
+      -72.92477
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1913–1919",
+    "construction": {
+      "start": 1913,
+      "completion": 1919
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 15000586",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/15000586"
+    ],
+    "reason": "Compare the monumental marble portico with the building’s precarious history. It was earmarked for demolition in 1965.",
+    "then": "James Gamble Rogers designed a combined post office and courthouse with a classical portico facing New Haven Green.",
+    "now": "Judges and preservationists helped save the building from demolition. The post office left in 1979 and restoration followed in 1982–85.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/richard-c-lee-u-s-courthouse-new-haven-ct"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/richard-c-lee-u-s-courthouse-new-haven-ct"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/richard-c-lee-u-s-courthouse-new-haven-ct"
+      ]
+    ],
+    "aliases": [
+      "United States Post Office and Court House"
+    ]
+  },
+  {
+    "id": "landmark-providence-federal",
+    "name": "Federal Building and U.S. Courthouse",
+    "place": "Providence, Rhode Island",
+    "region": "East",
+    "point": [
+      41.82588,
+      -71.41063
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1904–1908",
+    "construction": {
+      "start": 1904,
+      "completion": 1908
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 72000040",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/72000040"
+    ],
+    "reason": "Read the west entrance as a pair. One sculpture represents the nation’s authority, the other Providence’s independent thought.",
+    "then": "Clarke and Howe won the design competition for a single building combining a post office, courthouse and custom house.",
+    "now": "A modernization between 1999 and 2001 included seismic work and a new courtroom. The entrance retains two groups of marble figures.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-and-us-courthouse-providence-ri"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-and-us-courthouse-providence-ri"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-and-us-courthouse-providence-ri"
+      ]
+    ],
+    "aliases": [
+      "Providence Post Office",
+      "Custom House"
+    ]
+  },
+  {
+    "id": "landmark-portland-maine-custom-house",
+    "name": "Portland U.S. Custom House",
+    "place": "Portland, Maine",
+    "region": "East",
+    "point": [
+      43.65724,
+      -70.25078
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1867–1872",
+    "construction": {
+      "start": 1867,
+      "completion": 1872
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 73000128",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/73000128"
+    ],
+    "reason": "Compare the Venetian windows with the heavy stone walls. GSA traces the choice of exterior materials to the city’s fire.",
+    "then": "After the 1866 fire destroyed Portland’s Exchange Building, the new custom house used New Hampshire granite and a slate roof to resist fire.",
+    "now": "The building retains Italian marble fireplaces. Work to restore the original appearance of its entrance began in 1998.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-portland-maine"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-portland-maine"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-custom-house-portland-maine"
+      ]
+    ],
+    "aliases": [
+      "Customhouse"
+    ]
+  },
+  {
+    "id": "landmark-toledo-custom-house",
+    "name": "U.S. Courthouse and Custom House",
+    "place": "Toledo, Ohio",
+    "region": "Midwest",
+    "point": [
+      41.65741,
+      -83.53585
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1930–1932",
+    "construction": {
+      "start": 1930,
+      "completion": 1932
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 13000501",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/13000501"
+    ],
+    "reason": "A smaller courtroom holds furniture relocated from another federal building in Youngstown.",
+    "then": "Designed in 1929 and constructed in 1930–32, the courthouse uses two interior light courts to bring daylight into the block.",
+    "now": "The courthouse underwent renovation in 1963–64. GSA documents octagonal marble columns and bronze elevator doors in the original lobby spaces.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-and-custom-house-toledo-oh"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-and-custom-house-toledo-oh"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-and-custom-house-toledo-oh"
+      ]
+    ],
+    "aliases": [
+      "Customhouse"
+    ]
+  },
+  {
+    "id": "landmark-bismarck-federal",
+    "name": "Bismarck Federal Building",
+    "place": "Bismarck, North Dakota",
+    "region": "Midwest",
+    "point": [
+      46.80682,
+      -100.78728
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1912–1913",
+    "construction": {
+      "start": 1912,
+      "completion": 1913
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 76001353",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/76001353"
+    ],
+    "reason": "Look for the change in the first-floor arches. Renovators removed the glazed transoms and filled the openings with stucco.",
+    "then": "Construction started in April 1912. James Knox Taylor’s Renaissance Revival design combined a red tile roof with a copper cornice.",
+    "now": "A 1936–37 extension created an L-shaped plan. Postal and federal court functions left during a later renovation in 1964.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-bismarck-nd"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-bismarck-nd"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-bismarck-nd"
+      ]
+    ],
+    "aliases": [
+      "U.S. Post Office and Courthouse"
+    ]
+  },
+  {
+    "id": "landmark-oklahoma-city-post-office",
+    "name": "U.S. Post Office and Courthouse",
+    "place": "Oklahoma City, Oklahoma",
+    "region": "South",
+    "point": [
+      35.47116,
+      -97.51725
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1912",
+    "construction": {
+      "completion": 1912
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 74001665",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/74001665"
+    ],
+    "reason": "The tower sits over the 1919 addition. Trace the building’s growth from the first section to its later skyline.",
+    "then": "The Beaux-Arts building was completed five years after Oklahoma gained statehood. A west addition doubled its size in 1919.",
+    "now": "The 1932 expansion added an Art Deco tower. GSA records a restoration completed in 1992.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-oklahoma-city-ok"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-oklahoma-city-ok"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-oklahoma-city-ok"
+      ]
+    ],
+    "aliases": [
+      "Federal Office Building"
+    ]
+  },
+  {
+    "id": "landmark-campos-santa-fe",
+    "name": "Santiago E. Campos U.S. Courthouse",
+    "place": "Santa Fe, New Mexico",
+    "region": "West",
+    "point": [
+      35.69084,
+      -105.93734
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1853–1889",
+    "construction": {
+      "start": 1853,
+      "completion": 1889
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "National Register property 73001152",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/73001152"
+    ],
+    "reason": "The grounds hosted an 1883 celebration while the building was unfinished. GSA traces the enclosing wall to the shape of the racetrack.",
+    "then": "The planned territorial capitol stood unfinished for decades. Work in 1853–54 and 1888–89 produced a building that never served as the capitol.",
+    "now": "A two-story addition dates to 1929–30. Six WPA landscape murals by William Penhallow Henderson were installed in 1938.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/santiago-e-campos-us-courthouse-santa-fe-nm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/santiago-e-campos-us-courthouse-santa-fe-nm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/santiago-e-campos-us-courthouse-santa-fe-nm"
+      ]
+    ],
+    "aliases": [
+      "Territorial state house",
+      "US Courthouse"
+    ]
+  },
+  {
+    "id": "landmark-pioneer-courthouse",
+    "name": "Pioneer Courthouse",
+    "place": "Portland, Oregon",
+    "region": "West",
+    "point": [
+      45.51862,
+      -122.67836
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1875",
+    "construction": {
+      "completion": 1875
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the site steward. The point does not indicate an entrance.",
+    "evidenceRights": "Original summary. Source links only, no images reproduced.",
+    "locationSource": [
+      "GSA · 700 SW 6th Avenue, Portland",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/pioneer-courthouse-portland-or"
+    ],
+    "reason": "Find the octagonal wooden cupola above the sandstone. The projecting bays mark the centerlines of the earlier façades.",
+    "then": "Designed beginning in 1869 and completed in 1875, this Italianate courthouse brought federal offices together in downtown Portland.",
+    "now": "New wings extended the building in 1902–05. A later rehabilitation prepared it for the Court of Appeals and a postal branch.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/pioneer-courthouse-portland-or"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/pioneer-courthouse-portland-or"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/pioneer-courthouse-portland-or"
+      ]
+    ],
+    "aliases": [
+      "Pioneer U.S. Courthouse"
+    ]
   }
 ]

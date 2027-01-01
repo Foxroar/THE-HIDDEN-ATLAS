@@ -16,6 +16,7 @@ function reviewedCard(row) {
       !conditions.has(row.status || 'Unverified')) return null;
   if (landmark && (
     (row.construction?.start ?? row.construction?.completion) !== Number(year) || row.era !== 'Historic' || !row.statusAsOf ||
+    (row.archival && (!Array.isArray(row.archival) || !row.archival.every(([label, url]) => label && /^https:\/\//.test(url)))) ||
     !row.access || !row.evidenceRights || !row.locationSource?.[0] || !/^https:\/\//.test(row.locationSource[1]) ||
     ![row.thenSources, row.nowSources].every(sources =>
       sources?.length && sources.every(([label, url]) => label && /^https:\/\//.test(url))) ||
@@ -28,10 +29,10 @@ function reviewedCard(row) {
     architectureType: landmark ? row.architectureType : architecture.typeFor({civicUse: row.use}),
     ...(landmark ? {construction: row.construction, alteration: row.alteration, stewardship: row.stewardship,
       association: row.association, era: row.era, statusAsOf: row.statusAsOf,
-      access: row.access, evidenceRights: row.evidenceRights, locationSource: row.locationSource} : {}),
+      reason: row.reason, archival: row.archival, access: row.access, evidenceRights: row.evidenceRights, locationSource: row.locationSource} : {}),
     then: {text: row.then, sources: row.thenSources || row.sources},
     now: {text: row.now, sources: row.nowSources || row.sources},
-    aliases: [row.region, row.use]
+    aliases: [row.region, row.use, ...(row.aliases || [])].filter(Boolean)
   };
 }
 function loadCards() {
