@@ -1,69 +1,76 @@
 # National coverage ledger
 
-Coverage Pack B adds 23 structures across the 19 states that had no approved landmarks after Pack A. The approved collection now holds 122 records. The Now layer has 120 locations, Then has the demolished St. Louis wings, and the Louisiana Purchase Exposition remains a searchable event. The opening map frames 117 contiguous U.S. locations. The Alaska and Hawaii controls show one and two additional locations respectively.
+Coverage Pack C adds 30 structures across 23 states. The approved collection now holds 152 records, including 150 Now locations, one Then-only location and one searchable fair event. The opening contiguous overview frames 146 locations. Alaska and Hawaii each have two locations available through their state controls.
 
 ## Review ledger
 
-All 50 states have at least one verified location, including the single shared Hoover Dam record on the Nevada–Arizona border. State rows for Arizona and Nevada show zero independent records. The Added column records this pack. Census regions describe coverage independently of the original collection search tags.
+All 50 states have at least one verified location, including the single shared Hoover Dam record on the Nevada–Arizona border. Arizona and Nevada now have four standalone records each. The Added column records this pack. Census regions describe coverage independently of the original collection search tags.
 
 | State or area | Census region | Now | Added | Then |
 |---|---|---:|---:|---:|
-| Alabama | South | 1 | 1 | 0 |
-| Alaska | West | 1 | 1 | 0 |
-| Arizona | West | 0 | 0 | 0 |
-| Arkansas | South | 1 | 0 | 0 |
+| Alabama | South | 2 | 1 | 0 |
+| Alaska | West | 2 | 1 | 0 |
+| Arizona | West | 4 | 4 | 0 |
+| Arkansas | South | 2 | 1 | 0 |
 | California | West | 4 | 0 | 0 |
-| Colorado | West | 1 | 0 | 0 |
-| Connecticut | Northeast | 1 | 0 | 0 |
+| Colorado | West | 2 | 1 | 0 |
+| Connecticut | Northeast | 2 | 1 | 0 |
 | D.C. | South | 3 | 0 | 0 |
-| Delaware | South | 1 | 1 | 0 |
-| Florida | South | 3 | 0 | 0 |
-| Georgia | South | 1 | 1 | 0 |
-| Hawaii | West | 2 | 2 | 0 |
-| Idaho | West | 1 | 1 | 0 |
+| Delaware | South | 1 | 0 | 0 |
+| Florida | South | 5 | 2 | 0 |
+| Georgia | South | 2 | 1 | 0 |
+| Hawaii | West | 2 | 0 | 0 |
+| Idaho | West | 1 | 0 | 0 |
 | Illinois | Midwest | 42 | 0 | 0 |
-| Indiana | Midwest | 1 | 1 | 0 |
+| Indiana | Midwest | 2 | 1 | 0 |
 | Iowa | Midwest | 1 | 0 | 0 |
 | Kansas | Midwest | 5 | 0 | 0 |
-| Kentucky | South | 1 | 1 | 0 |
-| Louisiana | South | 1 | 0 | 0 |
+| Kentucky | South | 2 | 1 | 0 |
+| Louisiana | South | 2 | 1 | 0 |
 | Maine | Northeast | 1 | 0 | 0 |
-| Maryland | South | 1 | 0 | 0 |
+| Maryland | South | 2 | 1 | 0 |
 | Massachusetts | Northeast | 1 | 0 | 0 |
-| Michigan | Midwest | 2 | 2 | 0 |
-| Minnesota | Midwest | 1 | 0 | 0 |
-| Mississippi | South | 1 | 1 | 0 |
+| Michigan | Midwest | 2 | 0 | 0 |
+| Minnesota | Midwest | 2 | 1 | 0 |
+| Mississippi | South | 1 | 0 | 0 |
 | Missouri | Midwest | 11 | 0 | 1 |
-| Montana | West | 1 | 1 | 0 |
-| Nebraska | Midwest | 2 | 2 | 0 |
-| Nevada | West | 0 | 0 | 0 |
+| Montana | West | 1 | 0 | 0 |
+| Nebraska | Midwest | 2 | 0 | 0 |
+| Nevada | West | 4 | 4 | 0 |
 | Nevada–Arizona | West | 1 | 0 | 0 |
-| New Hampshire | Northeast | 1 | 1 | 0 |
-| New Jersey | Northeast | 2 | 2 | 0 |
-| New Mexico | West | 1 | 0 | 0 |
+| New Hampshire | Northeast | 1 | 0 | 0 |
+| New Jersey | Northeast | 2 | 0 | 0 |
+| New Mexico | West | 2 | 1 | 0 |
 | New York | Northeast | 4 | 0 | 0 |
-| North Carolina | South | 1 | 1 | 0 |
-| North Dakota | Midwest | 1 | 0 | 0 |
+| North Carolina | South | 1 | 0 | 0 |
+| North Dakota | Midwest | 2 | 1 | 0 |
 | Ohio | Midwest | 1 | 0 | 0 |
 | Oklahoma | South | 1 | 0 | 0 |
-| Oregon | West | 1 | 0 | 0 |
-| Pennsylvania | Northeast | 1 | 0 | 0 |
+| Oregon | West | 2 | 1 | 0 |
+| Pennsylvania | Northeast | 2 | 1 | 0 |
 | Rhode Island | Northeast | 1 | 0 | 0 |
-| South Carolina | South | 1 | 0 | 0 |
-| South Dakota | Midwest | 1 | 1 | 0 |
+| South Carolina | South | 2 | 1 | 0 |
+| South Dakota | Midwest | 1 | 0 | 0 |
 | Tennessee | South | 1 | 0 | 0 |
-| Texas | South | 1 | 0 | 0 |
+| Texas | South | 2 | 1 | 0 |
 | Utah | West | 1 | 0 | 0 |
-| Vermont | Northeast | 1 | 1 | 0 |
-| Virginia | South | 1 | 0 | 0 |
+| Vermont | Northeast | 1 | 0 | 0 |
+| Virginia | South | 2 | 1 | 0 |
 | Washington | West | 2 | 0 | 0 |
-| West Virginia | South | 1 | 1 | 0 |
+| West Virginia | South | 2 | 1 | 0 |
 | Wisconsin | Midwest | 1 | 0 | 0 |
-| Wyoming | West | 1 | 1 | 0 |
+| Wyoming | West | 2 | 1 | 0 |
 
 ## Architectural types
 
-Pack B adds 15 federal buildings, two cathedrals, two capitols, two museums, one cultural hall and one station. Across Now, there are 31 federal buildings, 15 capitols, 13 engineering structures, 11 municipal buildings, nine park buildings, eight schools, eight stations, six museums, five cathedrals, four fair buildings, four libraries, three courthouses, two cultural halls and one fortification. The Federal filter also includes other types under federal stewardship.
+The pack adds 18 federal buildings, five stations, two capitols, one county courthouse, one engineering structure, one museum and two historic hotels. Across Now, there are 49 federal buildings, 17 capitols, 14 engineering structures, 13 stations, 11 municipal buildings, nine park buildings, eight schools, seven museums, five cathedrals, four courthouses, four libraries, four fair buildings, two cultural halls, two structures classified as other and one fortification. The Federal filter also includes other types under federal stewardship.
+
+## Pack C evidence and limits
+
+- Arizona and Nevada gain four standalone sites each, Florida gains the paired Flagler-era hotels, and 20 states with one existing location gain one site each. The Midwest now has 72 locations, the South 33, the West 30 including Hoover Dam, and the Northeast 15.
+- The offline spatial catalog helped rank gaps and check nearby aliases and addresses. Each of the 28 sites outside the Florida pair is roughly 55 km or more from the nearest Pack B location. Anchorage is roughly 1,245 km from Ketchikan. The St. Augustine hotels are separate buildings, about 130 meters apart across King Street.
+- The dossiers link six dated archival photographs with credits and rights notes. Five are Library of Congress records and one is a Nevada State Historic Preservation Office photograph credited by Reno Historical. The pack includes no image files. National Register dates drawn from nominations describe construction, opening or completion as documented, including the Mizpah Hotel’s 1907–08 build and Hartford Union Station’s 1914 fire and rebuilding.
+- The Yuma County Courthouse entry documents the 1928 building and its registered property. Its current condition and visitor access are unverified. All map points are approximate. The pack adds no new fair structures.
 
 ## Pack B evidence and limits
 

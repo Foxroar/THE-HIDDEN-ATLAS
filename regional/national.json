@@ -2725,5 +2725,1614 @@
     "aliases": [
       "Durham Museum"
     ]
+  },
+  {
+    "id": "landmark-mobile-campbell-courthouse",
+    "name": "John A. Campbell U.S. Courthouse",
+    "place": "Mobile, Alabama",
+    "region": "South",
+    "point": [
+      30.69404,
+      -88.04319
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1932–1934",
+    "construction": {
+      "completion": 1934,
+      "start": 1932
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 113 Saint Joseph St, Mobile, Alabama, 36602",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/john-a-campbell-us-courthouse-mobile-al"
+    ],
+    "reason": "Look at its position between downtown and the state docks. The location served a combined courthouse and customs building.",
+    "then": "Mobile architects Carey and Dowling designed this Depression-era federal courthouse.",
+    "now": "The listed courthouse survives. Its former neighbor, the old post office, was replaced by a later federal office building.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/john-a-campbell-us-courthouse-mobile-al"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/john-a-campbell-us-courthouse-mobile-al"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/john-a-campbell-us-courthouse-mobile-al"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-anchorage-federal-building",
+    "name": "Anchorage Federal Building",
+    "place": "Anchorage, Alaska",
+    "region": "West",
+    "point": [
+      61.21867,
+      -149.89435
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1939–1940",
+    "construction": {
+      "completion": 1940,
+      "start": 1939
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 605 W 4th Ave, Anchorage, Alaska, 99501",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-anchorage-ak"
+    ],
+    "reason": "Look for the tall vertical windows and rectangular massing of 1930s Modern design.",
+    "then": "Gilbert Stanley Underwood designed the poured-concrete federal building before Alaska statehood.",
+    "now": "A western wing followed in 1940–41. The federal history documents restoration of the courtroom mural in 1993.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-anchorage-ak"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-anchorage-ak"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-anchorage-ak"
+      ]
+    ],
+    "aliases": [
+      "Anchorage Post Office"
+    ]
+  },
+  {
+    "id": "landmark-fort-smith-parker-federal",
+    "name": "Judge Isaac C. Parker Federal Building and U.S. Courthouse",
+    "place": "Fort Smith, Arkansas",
+    "region": "South",
+    "point": [
+      35.38638,
+      -94.42702
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1936",
+    "construction": {
+      "completion": 1936
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 30 S 6th St, Fort Smith, Arkansas, 72901",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/judge-isaac-c-parker-federal-building-and-us-courthouse-ft-smith-ar"
+    ],
+    "reason": "Compare the streamlined center with the two later wings designed to complement it.",
+    "then": "The 1936 federal building rose behind its predecessor during the federal building program of the 1930s.",
+    "now": "Two wings were added in 1964. The 1936 building remains distinct from the nineteenth-century courthouse at Fort Smith National Historic Site.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/judge-isaac-c-parker-federal-building-and-us-courthouse-ft-smith-ar"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/judge-isaac-c-parker-federal-building-and-us-courthouse-ft-smith-ar"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/judge-isaac-c-parker-federal-building-and-us-courthouse-ft-smith-ar"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-grand-junction-aspinall",
+    "name": "Wayne Aspinall Federal Building and U.S. Courthouse",
+    "place": "Grand Junction, Colorado",
+    "region": "West",
+    "point": [
+      39.06856,
+      -108.56574
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1915–1918",
+    "construction": {
+      "completion": 1918,
+      "start": 1915
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 400 Rood Ave, Grand Junction, Colorado, 81501",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/wayne-aspinall-federal-building-and-us-courthouse-grand-junction-co"
+    ],
+    "reason": "Trace how the limestone extension changed the symmetry of the entrance façade.",
+    "then": "The Renaissance Revival federal building used Indiana limestone ashlar and a parapet balustrade.",
+    "now": "The building survives with an eastward extension and was renamed for Wayne Aspinall in 1972.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/wayne-aspinall-federal-building-and-us-courthouse-grand-junction-co"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/wayne-aspinall-federal-building-and-us-courthouse-grand-junction-co"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/wayne-aspinall-federal-building-and-us-courthouse-grand-junction-co"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-hartford-union-station",
+    "name": "Hartford Union Station",
+    "place": "Hartford, Connecticut",
+    "region": "East",
+    "point": [
+      41.76881,
+      -72.68173
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1889",
+    "construction": {
+      "completion": 1889
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Greater Hartford Transit District",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "National Register property · Union Place",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/75001932"
+    ],
+    "reason": "Find the 1914 date panel Frederick Mellor incorporated into the rebuilt façade.",
+    "then": "The Romanesque station was completed in 1889 at downtown Hartford’s western edge.",
+    "now": "It serves as a transportation center after rebuilding following the 1914 fire and later rehabilitation in the 1980s.",
+    "sources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/hartford-ct-hfd/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/hartford-ct-hfd/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/hartford-ct-hfd/"
+      ]
+    ],
+    "aliases": [
+      "Hartford Train Station"
+    ],
+    "alteration": "Rebuilt after the 1914 fire, retaining and changing parts of the earlier station."
+  },
+  {
+    "id": "landmark-savannah-tomochichi",
+    "name": "Tomochichi Federal Building and U.S. Courthouse",
+    "place": "Savannah, Georgia",
+    "region": "South",
+    "point": [
+      32.07814,
+      -81.09287
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1894–1899",
+    "construction": {
+      "completion": 1899,
+      "start": 1894
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "The Library of Congress lists no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Property location · 125 Bull St, Savannah, Georgia, 31401",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/tomochichi-federal-building-and-us-courthouse-ga"
+    ],
+    "reason": "Compare the marble bell tower with the early photograph that also shows the Gordon monument.",
+    "then": "Jeremiah O’Rourke designed the Renaissance Revival post office and courthouse on Wright Square.",
+    "now": "The 1930–32 addition expanded the building. Postal operations departed in 1999.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/tomochichi-federal-building-and-us-courthouse-ga"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/tomochichi-federal-building-and-us-courthouse-ga"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/tomochichi-federal-building-and-us-courthouse-ga"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "Gordon monument and post office, c. 1900 · Detroit Publishing Co. (copyright claimant) · Library of Congress, item 2016797855",
+        "https://www.loc.gov/pictures/collection/det/item/2016797855/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-fort-wayne-adair",
+    "name": "E. Ross Adair Federal Building and U.S. Courthouse",
+    "place": "Fort Wayne, Indiana",
+    "region": "Midwest",
+    "point": [
+      41.07371,
+      -85.14066
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1931–1932",
+    "construction": {
+      "completion": 1932,
+      "start": 1931
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 1300 S Harrison St, Fort Wayne, Indiana, 46802",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/e-ross-adair-federal-building-and-us-courthouse"
+    ],
+    "reason": "Look for Art Deco details amid the restrained classical composition, including the carved lion heads along the cornice.",
+    "then": "Guy Mahurin and Benjamin Morris used reinforced concrete behind limestone cladding on this federal building.",
+    "now": "The courthouse survives and was renamed for E. Ross Adair in 2000.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/e-ross-adair-federal-building-and-us-courthouse"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/e-ross-adair-federal-building-and-us-courthouse"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/e-ross-adair-federal-building-and-us-courthouse"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-bowling-green-natcher",
+    "name": "William H. Natcher Federal Building and U.S. Courthouse",
+    "place": "Bowling Green, Kentucky",
+    "region": "South",
+    "point": [
+      36.99491,
+      -86.44299
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1912",
+    "construction": {
+      "completion": 1912
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 241 E Main Ave, Bowling Green, Kentucky, 42101",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/william-h-natcher-federal-building-and-us-courthouse-bowling-green-ky"
+    ],
+    "reason": "The GSA history documents a curved marble stair behind the symmetrical stone exterior.",
+    "then": "The Renaissance Revival building used limestone quarried locally in Bowling Green.",
+    "now": "The building survives as a downtown landmark and was renamed for William H. Natcher in the mid-1990s.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/william-h-natcher-federal-building-and-us-courthouse-bowling-green-ky"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/william-h-natcher-federal-building-and-us-courthouse-bowling-green-ky"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/william-h-natcher-federal-building-and-us-courthouse-bowling-green-ky"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-alexandria-federal",
+    "name": "U.S. Post Office and Courthouse",
+    "place": "Alexandria, Louisiana",
+    "region": "South",
+    "point": [
+      31.30987,
+      -92.44606
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1933",
+    "construction": {
+      "completion": 1933
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 515 Murray St, Alexandria, Louisiana, 71301",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-alexandria-la"
+    ],
+    "reason": "Use the federal architecture record to compare this Louisiana-designed public building with the era’s more traditional courthouses.",
+    "then": "Shreveport architect Edward Neild designed the Art Deco post office and courthouse completed in 1933.",
+    "now": "GSA records the standing building as a long-serving federal property and National Register landmark.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-alexandria-la"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-alexandria-la"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-alexandria-la"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-salisbury-toulson",
+    "name": "Maude R. Toulson Federal Building and U.S. Post Office",
+    "place": "Salisbury, Maryland",
+    "region": "South",
+    "point": [
+      38.3658,
+      -75.59882
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1924",
+    "construction": {
+      "completion": 1924
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 129 E Main St, Salisbury, Maryland, 21803",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/maude-r-toulson-federal-building-salisbury-md"
+    ],
+    "reason": "Look for the link between the post office’s public role and Jacob Getlar Smith’s painting of a stagecoach stop at Byrd’s Tavern.",
+    "then": "The postal building dates to 1924, before the New Deal art program added its murals.",
+    "now": "GSA documents three surviving murals in the building.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/maude-r-toulson-federal-building-salisbury-md"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/maude-r-toulson-federal-building-salisbury-md"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/maude-r-toulson-federal-building-salisbury-md"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-duluth-heaney-federal",
+    "name": "Gerald W. Heaney Federal Building, U.S. Courthouse and Custom House",
+    "place": "Duluth, Minnesota",
+    "region": "Midwest",
+    "point": [
+      46.78268,
+      -92.10695
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1929–1930",
+    "construction": {
+      "completion": 1930,
+      "start": 1929
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 515 W 1st St, Duluth, Minnesota, 55802",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/gerald-w-heaney-federal-building-duluth-mn"
+    ],
+    "reason": "The two-story columns give the granite façade a scale appropriate to its civic setting.",
+    "then": "The Renaissance Revival building consolidated federal services beside Duluth’s civic buildings.",
+    "now": "It survives as part of the Duluth Civic Center Historic District. Its historic lobby was restored in 2005.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/gerald-w-heaney-federal-building-duluth-mn"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/gerald-w-heaney-federal-building-duluth-mn"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/gerald-w-heaney-federal-building-duluth-mn"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-albuquerque-gold-courthouse",
+    "name": "U.S. Courthouse on Gold Avenue",
+    "place": "Albuquerque, New Mexico",
+    "region": "West",
+    "point": [
+      35.08394,
+      -106.6527
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1930",
+    "construction": {
+      "completion": 1930
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 421 Gold Ave SW, Albuquerque, New Mexico, 87102",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-albuquerque-nm"
+    ],
+    "reason": "The first-floor mural by Loren Mozley depicts the Pueblo Revolt of 1680.",
+    "then": "The federal building and courthouse was completed in 1930 on Gold Avenue.",
+    "now": "Its sixth-floor district courtroom was restored in 1981. GSA documents federal office and court use.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-albuquerque-nm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-albuquerque-nm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-courthouse-albuquerque-nm"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-grand-forks-davies-federal",
+    "name": "Ronald N. Davies Federal Building and U.S. Courthouse",
+    "place": "Grand Forks, North Dakota",
+    "region": "Midwest",
+    "point": [
+      47.92556,
+      -97.03277
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1905–1906",
+    "construction": {
+      "completion": 1906,
+      "start": 1905
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 102 N 4th St, Grand Forks, North Dakota, 58203",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/ronald-n-davies-federal-building-and-us-courthouse-grand-forks-nd"
+    ],
+    "reason": "Compare the building’s pale trim with the yellow brick and trace the addition in the federal building history.",
+    "then": "The early Beaux-Arts post office and courthouse used yellow brick and limestone.",
+    "now": "A 1936 addition expanded the building. GSA records original 1906 detail in the courtroom.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/ronald-n-davies-federal-building-and-us-courthouse-grand-forks-nd"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/ronald-n-davies-federal-building-and-us-courthouse-grand-forks-nd"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/ronald-n-davies-federal-building-and-us-courthouse-grand-forks-nd"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-medford-redden-courthouse",
+    "name": "James A. Redden U.S. Courthouse",
+    "place": "Medford, Oregon",
+    "region": "West",
+    "point": [
+      42.32549,
+      -122.87718
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1915–1916",
+    "construction": {
+      "completion": 1916,
+      "start": 1915
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 310 W 6th St, Medford, Oregon, 97501",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-a-redden-us-courthouse-medford-or"
+    ],
+    "reason": "The original plan used natural light for both the courtroom and the postal workroom, the latter from a skylight.",
+    "then": "Oscar Wenderoth designed the Medford post office and courthouse with a red-brick exterior, classical cornice and balustrade.",
+    "now": "The federal building survives as a courthouse in southern Oregon.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-a-redden-us-courthouse-medford-or"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-a-redden-us-courthouse-medford-or"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-a-redden-us-courthouse-medford-or"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-pittsburgh-penn-station",
+    "name": "Pennsylvania Railroad Station and Rotunda",
+    "place": "Pittsburgh, Pennsylvania",
+    "region": "East",
+    "point": [
+      40.44429,
+      -79.99184
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1898–1903",
+    "construction": {
+      "completion": 1903,
+      "start": 1898
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Historic Pennsylvania Railroad Station",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "The Library of Congress lists no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Property location · 1100 Liberty Ave, Pittsburgh, Pennsylvania, 15222",
+      "https://www.greatamericanstations.com/stations/pittsburgh-pa-pgh/"
+    ],
+    "reason": "Stand by the carriage approach and look up at the coffered dome of the street-level rotunda.",
+    "then": "The Pennsylvania Railroad station rose along Liberty Avenue with brick and terracotta ornament.",
+    "now": "The historic station complex survives with its rotunda. Amtrak uses a separate adjoining passenger facility.",
+    "sources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/pittsburgh-pa-pgh/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/pittsburgh-pa-pgh/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/pittsburgh-pa-pgh/"
+      ]
+    ],
+    "aliases": [
+      "Pittsburgh Union Station",
+      "Penn Station"
+    ],
+    "archival": [
+      [
+        "Union Station, 1902–10 · Detroit Publishing Co. (publisher) · Library of Congress, item 2016809273",
+        "https://www.loc.gov/pictures/collection/det/item/2016809273/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-greenville-haynsworth",
+    "name": "C. F. Haynsworth Federal Building and U.S. Courthouse",
+    "place": "Greenville, South Carolina",
+    "region": "South",
+    "point": [
+      34.84958,
+      -82.39612
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1937",
+    "construction": {
+      "completion": 1937
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 300 E Washington St, Greenville, South Carolina, 29601",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/cf-haynsworth-federal-building-and-us-courthouse-greenville-sc"
+    ],
+    "reason": "Look for the spare detailing characteristic of Louis Simon’s Treasury building program in Eric Kebbon’s design.",
+    "then": "Eric Kebbon designed the combined federal offices, post office and courthouse in 1937.",
+    "now": "Postal operations departed and many first-floor spaces were adapted. The courthouse remains listed.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/cf-haynsworth-federal-building-and-us-courthouse-greenville-sc"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/cf-haynsworth-federal-building-and-us-courthouse-greenville-sc"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/cf-haynsworth-federal-building-and-us-courthouse-greenville-sc"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-el-paso-union-depot",
+    "name": "El Paso Union Depot",
+    "place": "El Paso, Texas",
+    "region": "South",
+    "point": [
+      31.7575,
+      -106.49589
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1906",
+    "construction": {
+      "completion": 1906
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "City of El Paso",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 700 San Francisco Ave, El Paso, Texas, 79901",
+      "https://www.greatamericanstations.com/stations/el-paso-tx-elp/"
+    ],
+    "reason": "Look for the large tripartite Diocletian windows that illuminate the interior.",
+    "then": "Daniel Burnham was awarded the design contract in 1903 and the red-brick station was completed by 1906.",
+    "now": "Union Depot continues to serve passenger rail in El Paso.",
+    "sources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/el-paso-tx-elp/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/el-paso-tx-elp/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/el-paso-tx-elp/"
+      ]
+    ],
+    "aliases": [
+      "El Paso Union Station"
+    ]
+  },
+  {
+    "id": "landmark-big-stone-gap-slemp",
+    "name": "C. Bascom Slemp Federal Building",
+    "place": "Big Stone Gap, Virginia",
+    "region": "South",
+    "point": [
+      36.86675,
+      -82.77497
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1911–1912",
+    "construction": {
+      "completion": 1912,
+      "start": 1911
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 322 Wood Ave E, Big Stone Gap, Virginia, 24219",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/c-bascom-slemp-federal-building-big-stone-gap-va"
+    ],
+    "reason": "Look for how the hipped roof, symmetry and classical ornament give this small building the formal character of a much larger courthouse.",
+    "then": "The federal government completed this courthouse and post office in 1912 in southwest Virginia.",
+    "now": "GSA documents postal and office use and a shift to intermittent courthouse use.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/c-bascom-slemp-federal-building-big-stone-gap-va"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/c-bascom-slemp-federal-building-big-stone-gap-va"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/c-bascom-slemp-federal-building-big-stone-gap-va"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-elkins-forest-service",
+    "name": "U.S. Forest Service Building",
+    "place": "Elkins, West Virginia",
+    "region": "South",
+    "point": [
+      38.92855,
+      -79.84412
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1936–1937",
+    "construction": {
+      "completion": 1937,
+      "start": 1936
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 200 Sycamore St, Elkins, West Virginia, 26241",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-forest-service-building-elkins-wv"
+    ],
+    "reason": "The engaged portico frames the front of a building whose New Deal murals interpret the forest service mission.",
+    "then": "The Forest Service built this brick-and-limestone building for the Monongahela National Forest.",
+    "now": "It survives as a federal landmark. Two murals by Stevan Dohanos were installed in 1939.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-forest-service-building-elkins-wv"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-forest-service-building-elkins-wv"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-forest-service-building-elkins-wv"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-casper-kerr-courthouse",
+    "name": "Ewing T. Kerr Federal Building and U.S. Courthouse",
+    "place": "Casper, Wyoming",
+    "region": "West",
+    "point": [
+      42.84972,
+      -106.3234
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1931–1932",
+    "construction": {
+      "completion": 1932,
+      "start": 1931
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 111 S Wolcott St, Casper, Wyoming, 82601",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/kerr-federal-building-and-us-courthouse-casper-wy"
+    ],
+    "reason": "Look for the four sandstone pilasters above the entrance arcade and the contrast between brick and local stone.",
+    "then": "James A. Wetmore designed the brick federal building with a Wyoming sandstone frontispiece.",
+    "now": "The historic courtroom retains walnut paneling documented by GSA.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/kerr-federal-building-and-us-courthouse-casper-wy"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/kerr-federal-building-and-us-courthouse-casper-wy"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/kerr-federal-building-and-us-courthouse-casper-wy"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-tucson-walsh-courthouse",
+    "name": "James A. Walsh U.S. Courthouse",
+    "place": "Tucson, Arizona",
+    "region": "West",
+    "point": [
+      32.2215,
+      -110.97002
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1929–1930",
+    "construction": {
+      "completion": 1930,
+      "start": 1929
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Federal",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 38 S Scott Ave, Tucson, Arizona, 85701",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-a-walsh-us-courthouse-tucson-az"
+    ],
+    "reason": "Look for the contrast between the terracotta pilasters and the small areas of exposed brick.",
+    "then": "The 1929–30 building served as a post office and courthouse. Its façade uses terracotta made to resemble limestone.",
+    "now": "The bankruptcy court moved in during a rehabilitation that concluded in 2008.",
+    "sources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-a-walsh-us-courthouse-tucson-az"
+      ]
+    ],
+    "thenSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-a-walsh-us-courthouse-tucson-az"
+      ]
+    ],
+    "nowSources": [
+      [
+        "GSA · Building history and architecture",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/james-a-walsh-us-courthouse-tucson-az"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-arizona-historic-capitol",
+    "name": "Arizona Historic Capitol",
+    "place": "Phoenix, Arizona",
+    "region": "West",
+    "point": [
+      33.44812,
+      -112.09686
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1900",
+    "construction": {
+      "completion": 1900
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Arizona Capitol Museum",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · Arizona Capitol Museum",
+      "https://azcapitolmuseum.gov/"
+    ],
+    "reason": "Match the entrance portico and dome to the historic design described in the National Register nomination.",
+    "then": "The territorial capitol was completed in 1900 and dedicated in February 1901.",
+    "now": "Arizona Capitol Museum occupies the historic building, distinct from the later government buildings around it.",
+    "sources": [
+      [
+        "National Register · Building description and chronology",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/74000455_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "National Register · Building description and chronology",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/74000455_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property and visitor information · Arizona Capitol Museum",
+        "https://azcapitolmuseum.gov/"
+      ]
+    ],
+    "aliases": [
+      "Arizona State Capitol",
+      "Arizona Capitol Museum"
+    ]
+  },
+  {
+    "id": "landmark-flagstaff-santa-fe-depot",
+    "name": "Flagstaff Santa Fe Depot",
+    "place": "Flagstaff, Arizona",
+    "region": "West",
+    "point": [
+      35.19742,
+      -111.64921
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1926",
+    "construction": {
+      "completion": 1926
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "City of Flagstaff",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 1 E Route 66, Flagstaff, Arizona, 86001",
+      "https://www.greatamericanstations.com/stations/flagstaff-az-flg/"
+    ],
+    "reason": "Look for the Tudor Revival depot’s cross-gabled roof where the railroad and Route 66 meet downtown.",
+    "then": "The Atchison, Topeka and Santa Fe Railway built the current depot in 1926.",
+    "now": "The depot continues to serve rail passengers and houses Flagstaff’s visitor center.",
+    "sources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/flagstaff-az-flg/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/flagstaff-az-flg/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Amtrak · Station history and architecture",
+        "https://www.greatamericanstations.com/stations/flagstaff-az-flg/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-yuma-county-courthouse",
+    "name": "Yuma County Courthouse",
+    "place": "Yuma, Arizona",
+    "region": "West",
+    "point": [
+      32.72389,
+      -114.62237
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1928",
+    "construction": {
+      "completion": 1928
+    },
+    "era": "Historic",
+    "status": "Unverified",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Yuma County",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 168 S 2nd Ave, Yuma, Arizona, 85364",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/82001661"
+    ],
+    "reason": "Compare the formal Renaissance Revival façade with the modest scale of the surrounding county seat.",
+    "then": "Ralph Swearingen and G. A. Hanssen designed the third county courthouse in the Second Renaissance Revival style.",
+    "now": "The National Register records the historic courthouse at this property. Current condition and public access are unconfirmed.",
+    "sources": [
+      [
+        "National Register · Building description and chronology",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82001661_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "National Register · Building description and chronology",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82001661_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "National Register · Building description and chronology",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82001661_text"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-nevada-state-capitol",
+    "name": "Nevada State Capitol",
+    "place": "Carson City, Nevada",
+    "region": "West",
+    "point": [
+      39.16408,
+      -119.76629
+    ],
+    "architectureType": "capitol",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1870–1871",
+    "construction": {
+      "completion": 1871,
+      "start": 1870
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "State of Nevada",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "The archival photograph is a credited copy. Reuse clearance is unverified. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Property location · Nevada State Capitol",
+      "https://travelnevada.com/museums/nevada-state-capitol/"
+    ],
+    "reason": "Compare the dome and original east wall with the dated 1872 photograph, which precedes the later additions.",
+    "then": "Peter Cavanaugh built the sandstone capitol from Joseph Gosling’s design, completing it in 1871.",
+    "now": "The state capitol survives with early twentieth-century additions.",
+    "sources": [
+      [
+        "Property history · State of Nevada",
+        "https://travelnevada.com/museums/nevada-state-capitol/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Property history · State of Nevada",
+        "https://travelnevada.com/museums/nevada-state-capitol/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property history · State of Nevada",
+        "https://travelnevada.com/museums/nevada-state-capitol/"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "East façade and north side, September 17, 1872 · Photographer unidentified · Nevada State Museum, HABS photograph NEV,13-CARCI,4--3 · Library of Congress",
+        "https://www.loc.gov/pictures/collection/hh/item/nv0051.photos.104044p/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-east-ely-depot",
+    "name": "East Ely Railroad Depot",
+    "place": "Ely, Nevada",
+    "region": "West",
+    "point": [
+      39.25933,
+      -114.8691
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1907",
+    "construction": {
+      "completion": 1907
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Nevada State Museums",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 1100 Avenue a, Ely, Nevada, 89301",
+      "https://nvmuseums.org/venue/east-ely-railroad-depot-museum/"
+    ],
+    "reason": "Look for the banded masonry of the first story under the plaster-faced second story.",
+    "then": "Frederick Hale designed the Mission Revival depot on Avenue A in 1907. The National Register nomination records alterations in 1918.",
+    "now": "The depot is a museum. This point identifies the depot building within the former rail complex.",
+    "sources": [
+      [
+        "National Register · Building description and chronology",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/93000693_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "National Register · Building description and chronology",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/93000693_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property and visitor information · Nevada State Museums",
+        "https://nvmuseums.org/venue/east-ely-railroad-depot-museum/"
+      ],
+      [
+        "East Ely Railroad Depot Museum · Official site",
+        "https://www.elyrailroadmuseum.org/"
+      ]
+    ],
+    "aliases": [
+      "Nevada Northern Railway"
+    ]
+  },
+  {
+    "id": "landmark-tonopah-mizpah",
+    "name": "Mizpah Hotel",
+    "place": "Tonopah, Nevada",
+    "region": "West",
+    "point": [
+      38.06846,
+      -117.23073
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1907–1908",
+    "construction": {
+      "completion": 1908,
+      "start": 1907
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Mizpah Hotel",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "Original factual summary and source links. No photography reproduced.",
+    "locationSource": [
+      "Property location · 100 N Main St, Tonopah, Nevada, 89049",
+      "https://www.themizpahhotel.com/"
+    ],
+    "reason": "Compare the rough-cut stone and the height of the five-story hotel with the earlier low building.",
+    "then": "The five-story stone-and-brick hotel took shape in 1907–08 at a mining town crossroads. The nomination distinguishes it from the earlier 1905 Mizpah Grill.",
+    "now": "The hotel operates in the restored building. The pin identifies the taller building and its historic hotel address.",
+    "sources": [
+      [
+        "National Register · Building description and chronology",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78001725_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "National Register · Building description and chronology",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78001725_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property and visitor information · Mizpah Hotel",
+        "https://www.themizpahhotel.com/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-reno-nco-locomotive-shop",
+    "name": "Nevada–California–Oregon Locomotive House",
+    "place": "Reno, Nevada",
+    "region": "West",
+    "point": [
+      39.5314,
+      -119.80879
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1889",
+    "construction": {
+      "completion": 1889
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Reno Historical",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "The archival photograph is a credited copy. Reuse clearance is unverified. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "Property location · 401 E 4th St, Reno, Nevada, 89512",
+      "https://renohistorical.org/items/show/51"
+    ],
+    "reason": "Look for the arched locomotive openings in the c. 1910 photograph. The separate passenger depot has its own history.",
+    "then": "The Nevada–California–Oregon Railway built this locomotive house in 1889.",
+    "now": "The building survives in commercial use. Reno Historical documents its adaptation for a meadery in 2019.",
+    "sources": [
+      [
+        "Property history · Reno Historical",
+        "https://renohistorical.org/items/show/51"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Property history · Reno Historical",
+        "https://renohistorical.org/items/show/51"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property history · Reno Historical",
+        "https://renohistorical.org/items/show/51"
+      ]
+    ],
+    "aliases": [
+      "NCO Railway",
+      "Washoe Machine Shop"
+    ],
+    "archival": [
+      [
+        "Washoe Machine Shop, c. 1910 · Photographer unidentified · Nevada State Historic Preservation Office, via Reno Historical",
+        "https://renohistorical.org/items/show/51"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-st-augustine-ponce-de-leon",
+    "name": "Hotel Ponce de León (Flagler College)",
+    "place": "St. Augustine, Florida",
+    "region": "South",
+    "point": [
+      29.89283,
+      -81.31483
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1888",
+    "construction": {
+      "completion": 1888
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Flagler College",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "The Library of Congress lists no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "National Register property · 74 King Street",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/75002067"
+    ],
+    "reason": "Compare the east façade in the early photograph with the profile of the former hotel today.",
+    "then": "The Hotel Ponce de León opened in 1888. Flagler College describes its Spanish Renaissance design, early electrical installation and poured-in-place concrete construction.",
+    "now": "The former hotel is now part of Flagler College. It stands on the north side of King Street across from the Alcazar.",
+    "sources": [
+      [
+        "Property history · Flagler College",
+        "https://www.flagler.edu/about/our-history/hotel-ponce-de-leon-becomes-flagler-college"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Property history · Flagler College",
+        "https://www.flagler.edu/about/our-history/hotel-ponce-de-leon-becomes-flagler-college"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property history · Flagler College",
+        "https://www.flagler.edu/about/our-history/hotel-ponce-de-leon-becomes-flagler-college"
+      ]
+    ],
+    "aliases": [
+      "Hotel Ponce de Leon",
+      "Flagler College"
+    ],
+    "archival": [
+      [
+        "East façade, 1895–1910 · Detroit Publishing Co. (publisher) · Library of Congress, item 2016807226",
+        "https://www.loc.gov/item/2016807226/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-st-augustine-alcazar",
+    "name": "Hotel Alcazar (Lightner Museum)",
+    "place": "St. Augustine, Florida",
+    "region": "South",
+    "point": [
+      29.89189,
+      -81.31402
+    ],
+    "architectureType": "museum",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1888",
+    "construction": {
+      "completion": 1888
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-01",
+    "stewardship": "Lightner Museum",
+    "access": "Check current access with the steward. The point identifies the historic property approximately.",
+    "evidenceRights": "The Library of Congress lists no known restrictions on publication. Archival item linked only. No image reproduced.",
+    "locationSource": [
+      "National Register property · 75 King Street",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/71001013"
+    ],
+    "reason": "Compare the early photograph of the hotel and annex with the museum’s towered King Street frontage.",
+    "then": "Flagler commissioned the 1888 Spanish Renaissance Revival hotel. It included a large indoor pool, which appears in photographs held by the museum.",
+    "now": "The Lightner Museum occupies the former hotel on the south side of King Street. The museum opened in 1948.",
+    "sources": [
+      [
+        "Property history · Lightner Museum",
+        "https://lightnermuseum.org/about/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Property history · Lightner Museum",
+        "https://lightnermuseum.org/about/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Property history · Lightner Museum",
+        "https://lightnermuseum.org/about/"
+      ]
+    ],
+    "aliases": [
+      "Alcazar Hotel",
+      "Lightner Museum"
+    ],
+    "archival": [
+      [
+        "Alcazar and annex, c. 1903 · Detroit Publishing Co. (copyright claimant) · Library of Congress, item 2016800951",
+        "https://www.loc.gov/item/2016800951/"
+      ]
+    ]
   }
 ]
