@@ -46,3 +46,7 @@ The pack adds 30 locations and six photo citations. The [coverage ledger](COVERA
 This review starts from merged #30 at `06b22d7e84d2507e29795f7b2eef617112219db4`. It targets 30 additional documented historic structures, with priority given to states that have two sites and towns far from existing points. The collection and map workflow are the baseline. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
 
 The pack adds 30 locations and six Library of Congress photo references. The [coverage ledger](COVERAGE.md) records 210 Now locations. For device review, open Alaska and Hawaii, then search for Worcester Union Station and check its archive reference and tower history. The PR records the exact tested commit and runnable artifact.
+
+## Coverage Pack F
+
+Starts from merged #31 at `c4ff1dacc75fa3f3e068aef920e2c833610ba1ac`. The review targets 30 additional standing locations, a third standalone location in Delaware, Rhode Island, South Carolina and Utah, and architecture in geographically underrepresented towns. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
