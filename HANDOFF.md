@@ -10,3 +10,7 @@ Review artifacts use the exact review branch head. The branch is excluded from V
 
 - Run `node --test scripts/*.test.js` and `npm run build` from the project root. The published build contains the reviewed collection only. The raw catalog stays outside the runnable directory.
 - For physical iPad acceptance, select Cathedrals, zoom into a group, open a landmark, save it, and reload. Confirm the selected name stays visible and the saved item returns in Notebook. Check the Saint Louis Palace exhibit and Then/Now trail in the same session.
+
+## National Population & Map Overview pilot
+
+Codex owns `feature/national-overview` from [#22](https://github.com/Foxroar/THE-HIDDEN-ATLAS/pull/22) at `8768e542f3a87c41842dfe233ae8b227033a78c8`. The tree matches merged #26. No overlapping active branch, working changes or stash found. Follow the [population brief](https://github.com/Foxroar/FOXROAR-WORKBENCH-/issues/11#issuecomment-8269568409) and [overview criteria](https://github.com/Foxroar/FOXROAR-WORKBENCH-/issues/11#issuecomment-8269576911) with Fox’s 12–18 addition limit. Preserve the 81 Now locations, one Then location and one event. Review only, no deployment or merge.
