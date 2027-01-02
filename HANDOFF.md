@@ -58,3 +58,8 @@ For physical iPad review, open Expositions & fairs, select California Building a
 ## Coverage Pack G
 
 This review starts from merged #32 at `46dad2830a526f455ec38c469df56cd60c8e8393`. It adds independently sourced historic architecture in geographic gaps and upgrades three Pack F stewardship links. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
+
+
+Checkpoint `e8f6de2987037e343ed3e7b5c053f211e35be3b3` is on GitHub. The [coverage ledger](COVERAGE.md) records 270 Now locations across all 50 states and D.C., including four each in Alaska and Hawaii. Eight dossiers have credited Library of Congress photographs and three existing Now citations were upgraded. Existing collection identities and map code are preserved. The review PR records the exact tested SHA and runnable artifact.
+
+For physical iPad review, choose Expositions & fairs, search for Maine State Building and open the Poland Spring pin. Check the 1893 exposition, the 1895 relocation and the c. 1906 photograph. Return to U.S. overview, open Alaska and check that Palmer Central School appears once.

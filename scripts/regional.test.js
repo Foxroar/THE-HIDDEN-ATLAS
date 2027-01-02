@@ -133,8 +133,8 @@ test('the state ledger matches the reviewed layers and counts the border site on
   const now = mapSites(sites, false);
   const then = mapSites(sites, true);
   assert.ok([...now, ...then].every(site => areas.has(stateOf(site))));
-  const start = now.findIndex(site => site.id === 'landmark-dover-legislative-hall');
-  assert.equal(start, 210);
+  const start = now.findIndex(site => site.id === 'landmark-wilson-dam');
+  assert.equal(start, 240);
   const pack = now.slice(start);
   for (const [, area, current, added, lost] of rows) {
     const matches = site => stateOf(site) === area;
@@ -144,11 +144,9 @@ test('the state ledger matches the reviewed layers and counts the border site on
     if (!['D.C.', 'Nevada–Arizona'].includes(area)) assert.ok(Number(current) >= 3, area);
   }
   assert.equal(pack.length, 30);
-  assert.equal(rows.filter(row => +row[3] > 0).length, 24);
+  assert.equal(rows.filter(row => +row[3] > 0).length, 30);
   const previousCounts = Object.groupBy(now.slice(0, start), stateOf);
-  const twoSiteStates = Object.keys(previousCounts).filter(area => previousCounts[area].length === 2);
-  assert.deepEqual(twoSiteStates.sort(), ['Delaware', 'Rhode Island', 'South Carolina', 'Utah']);
-  for (const area of twoSiteStates) assert.equal(pack.filter(site => stateOf(site) === area).length, 1);
+  assert.equal(pack.filter(site => previousCounts[stateOf(site)].length === 3).length, 22);
   assert.ok(pack.every(site => site.tier === 'Landmark' && site.locationBasis === 'public property point'));
 });
 
@@ -162,7 +160,7 @@ test('state shortcuts and the contiguous overview share the filtered collection'
   assert.ok(hawaii.some(site => site.id === 'landmark-iolani-palace'));
   assert.equal(new Set([...alaska, ...hawaii, ...contiguous]).size, eligible.length);
   assert.equal(alaska.length + hawaii.length + contiguous.length, eligible.length);
-  assert.deepEqual([sites.length, eligible.length, contiguous.length, alaska.length, hawaii.length], [242, 240, 234, 3, 3]);
+  assert.deepEqual([sites.length, eligible.length, contiguous.length, alaska.length, hawaii.length], [272, 270, 262, 4, 4]);
   const filtered = mapSites(searchSites('Iolani'), false);
   assert.deepEqual(filtered.filter(site => inOverviewArea(site, 'Hawaii')), filtered);
   assert.equal(filtered.filter(site => inOverviewArea(site)).length, 0);
@@ -209,7 +207,7 @@ test('new island and Alaska sites remain in their state views and Worcester keep
 
 
 test('Pack F separates historical construction, standing use, archival items and fair events', () => {
-  const pack = mapSites(sites, false).slice(210);
+  const pack = mapSites(sites, false).slice(210, 240);
   for (const site of pack) {
     const completion = site.construction.completion;
     assert.ok(completion >= 1870 && completion <= 1939, site.id);
@@ -240,4 +238,27 @@ test('Pack F separates historical construction, standing use, archival items and
   assert.deepEqual(marquette.construction, {start: 1936, completion: 1938});
   assert.deepEqual(mapSites(sites, true).map(s => s.id), ['stl-palace-wings']);
   assert.deepEqual(sites.filter(s => s.kind === 'fair').map(s => s.id), ['stlouis']);
+});
+
+
+test('Pack G exposes standing fair venues and distinguishes relocation from reuse', () => {
+  const pack = mapSites(sites, false).slice(240);
+  assert.equal(pack.length, 30);
+  assert.equal(new Set(pack.map(site => `${site.lat},${site.lng}`)).size, pack.length);
+  for (const site of pack) {
+    assert.ok(site.construction.completion >= 1870 && site.construction.completion <= 1939, site.id);
+    assert.ok(site.then.sources.length && site.now.sources.length && site.locationSource[1].startsWith('https://'), site.id);
+    assert.ok(!site.visualExhibit && !site.fairId, site.id);
+  }
+  assert.equal(pack.filter(site => site.archival?.length).length, 8);
+  const [maine] = searchSites('Maine State Building', 'exposition');
+  assert.equal(maine.id, 'landmark-poland-spring-maine-state-building');
+  assert.equal(maine.status, 'Relocated');
+  assert.match(maine.alteration, /1895/);
+  assert.match(maine.archival[0][0], /1906.*Detroit Publishing/);
+  const [palmer] = searchSites('1936 Matanuska Valley Fair', 'exposition');
+  assert.equal(palmer.id, 'landmark-palmer-central-school');
+  assert.match(palmer.association, /reused the school/);
+  assert.ok(pack.includes(maine) && pack.includes(palmer));
+  assert.ok(!mapSites(sites, true).some(site => pack.includes(site)));
 });

@@ -7818,7 +7818,7 @@
       ],
       [
         "Standing property and current context",
-        "https://en.wikipedia.org/wiki/Logan_Tabernacle"
+        "https://newsroom.churchofjesuschrist.org/article/logan-tabernacle-rededicated-by-elder-cook-in-city-where-he-grew-up"
       ]
     ],
     "thenSources": [
@@ -7834,7 +7834,7 @@
     "nowSources": [
       [
         "Standing property and current context",
-        "https://en.wikipedia.org/wiki/Logan_Tabernacle"
+        "https://newsroom.churchofjesuschrist.org/article/logan-tabernacle-rededicated-by-elder-cook-in-city-where-he-grew-up"
       ]
     ],
     "aliases": []
@@ -8213,7 +8213,7 @@
       ],
       [
         "Standing property and current context",
-        "https://en.wikipedia.org/wiki/Radisson_Lackawanna_Station_Hotel"
+        "https://www.nps.gov/stea/planyourvisit/lackawanna-station-100th-anniversary.htm"
       ]
     ],
     "thenSources": [
@@ -8225,7 +8225,7 @@
     "nowSources": [
       [
         "Standing property and current context",
-        "https://en.wikipedia.org/wiki/Radisson_Lackawanna_Station_Hotel"
+        "https://www.nps.gov/stea/planyourvisit/lackawanna-station-100th-anniversary.htm"
       ]
     ],
     "aliases": [
@@ -8470,7 +8470,7 @@
       ],
       [
         "Standing property and current context",
-        "https://en.wikipedia.org/wiki/Lowndes_County_Courthouse_(Georgia)"
+        "https://lowndescounty.com/513/Tours-at-the-Historic-Lowndes-County-Cou"
       ]
     ],
     "thenSources": [
@@ -8482,7 +8482,7 @@
     "nowSources": [
       [
         "Standing property and current context",
-        "https://en.wikipedia.org/wiki/Lowndes_County_Courthouse_(Georgia)"
+        "https://lowndescounty.com/513/Tours-at-the-Historic-Lowndes-County-Cou"
       ]
     ],
     "aliases": []
@@ -9454,6 +9454,1738 @@
     "aliases": [
       "Fergus Falls Federal Building",
       "United States Post Office and Courthouse"
+    ]
+  },
+  {
+    "id": "landmark-wilson-dam",
+    "name": "Wilson Dam",
+    "place": "Florence and Muscle Shoals, Alabama",
+    "region": "South",
+    "point": [
+      34.80457,
+      -87.62699
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1918–1926",
+    "construction": {
+      "completion": 1926,
+      "start": 1918
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Tennessee Valley Authority",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Federal survey photograph. Library of Congress notes no known restrictions on U.S. Government survey images. Item linked only. No image reproduced.",
+    "locationSource": [
+      "HAER dam coordinates, Tennessee River at Wilson Dam Road",
+      "https://www.loc.gov/item/al1052/"
+    ],
+    "reason": "The dam spans more than 4,500 feet and links wartime industrial planning to the development of the Tennessee Valley power system.",
+    "then": "The U.S. Army Corps of Engineers began the dam in 1918. It was operational by 1925, after the war that prompted its construction. The federal engineering survey dates final completion to 1926.",
+    "now": "TVA still operates the hydroelectric dam on the Tennessee River. The map point identifies the dam itself.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.loc.gov/item/al1052/"
+      ],
+      [
+        "National Historic Landmark registration",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/66000147"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.loc.gov/item/al1052/"
+      ],
+      [
+        "National Historic Landmark registration",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/66000147"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.tva.com/energy/our-power-system/hydroelectric/wilson"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "Wilson Dam view looking southeast, 1994 · Jet Lowe, HAER · Library of Congress ALA,17-MUSHO,2–1",
+        "https://www.loc.gov/pictures/item/al1052.photos.046711p/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-palmer-central-school",
+    "name": "Palmer Central School",
+    "place": "Palmer, Alaska",
+    "region": "West",
+    "point": [
+      61.59969,
+      -149.10862
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1936",
+    "construction": {
+      "completion": 1936
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Matanuska-Susitna Borough",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Borough building, 350 East Dahlia Avenue",
+      "https://matsugov.us/facilities/dsj"
+    ],
+    "reason": "A standing public building documents the first fair before permanent fairgrounds were established.",
+    "then": "The original Central School served the Matanuska Colony. Its basement hosted exhibits during the first Matanuska Valley Fair in 1936.",
+    "now": "The original school survives with additions as the Dorothy Swanda Jones Borough Building. The fair later operated at other sites.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/91000773_text"
+      ],
+      [
+        "Fair steward account of the original school venue",
+        "https://www.alaskastatefair.org/site/2026-commemorative-artists/"
+      ],
+      [
+        "Contemporary 1936 fair program",
+        "https://palmermuseum.org/wp-content/uploads/2021/04/101_Matanuska_Valley_Pioneer_7_23_1936.pdf"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/91000773_text"
+      ],
+      [
+        "Fair steward account of the original school venue",
+        "https://www.alaskastatefair.org/site/2026-commemorative-artists/"
+      ],
+      [
+        "Contemporary 1936 fair program",
+        "https://palmermuseum.org/wp-content/uploads/2021/04/101_Matanuska_Valley_Pioneer_7_23_1936.pdf"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://matsugov.us/facilities/dsj"
+      ]
+    ],
+    "aliases": [
+      "Dorothy Swanda Jones Borough Building",
+      "1936 Matanuska Valley Fair"
+    ],
+    "association": "First Matanuska Valley Fair (1936). The fair reused the school for exhibits and later moved.",
+    "alteration": "The original school received later wings and was adapted for borough offices."
+  },
+  {
+    "id": "landmark-eureka-springs-crescent-hotel",
+    "name": "Crescent Hotel",
+    "place": "Eureka Springs, Arkansas",
+    "region": "South",
+    "point": [
+      36.40854,
+      -93.73733
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1886",
+    "construction": {
+      "completion": 1886
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Crescent Hotel & Spa",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "75 Prospect Avenue",
+      "https://npgallery.nps.gov/GetAsset/NRHP/15000991_text"
+    ],
+    "reason": "Its hillside massing makes the architecture of the Ozarks resort era visible from across town.",
+    "then": "Isaac S. Taylor designed the five-story hotel at the summit of a hill above Eureka Springs. The 1886 building used local limestone.",
+    "now": "The building operates as a hotel again after periods as a school and hospital. Later changes include alterations to the balconies and annex.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/15000991_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/15000991_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://crescent-hotel.com/"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "View of the Crescent Hotel, 2020 · Carol M. Highsmith · Library of Congress item 2020741535",
+        "https://www.loc.gov/item/2020741535/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-winsted-soldiers-monument",
+    "name": "Winchester Soldiers’ Monument",
+    "place": "Winsted, Connecticut",
+    "region": "East",
+    "point": [
+      41.92455,
+      -73.07281
+    ],
+    "architectureType": "park",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1889–1890",
+    "construction": {
+      "completion": 1890,
+      "start": 1889
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Soldiers’ Monument Commission",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Crown Street, Winchester Soldiers’ Monument",
+      "https://npgallery.nps.gov/GetAsset/NRHP/84001105_text"
+    ],
+    "reason": "The tower turns civic commemoration into a small, castle-like structure overlooking a former industrial town.",
+    "then": "Robert W. Hill designed the pinkish granite tower erected above Winsted in 1889–90 as a Civil War memorial.",
+    "now": "The tower remains in its original hilltop setting. The monument commission maintains the site.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/84001105_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/84001105_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.soldiersmonumentwinsted.org/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-kalaupapa-lighthouse",
+    "name": "Kalaupapa Lighthouse",
+    "place": "Kalaupapa, Hawaii",
+    "region": "West",
+    "point": [
+      21.20961,
+      -156.96969
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1909",
+    "construction": {
+      "completion": 1909
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Kalaupapa National Historical Park",
+    "access": "Kalaupapa access is restricted. See National Park Service guidance before planning any visit.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Lighthouse tower, tip of the Kalaupapa Peninsula",
+      "https://www.lighthousefriends.com/light.asp?ID=137"
+    ],
+    "reason": "The 120-foot tower provided a primary light on the rugged north coast of Molokaʻi.",
+    "then": "The Molokaʻi light was first lit September 1, 1909. Its concrete tower carried a second-order clamshell Fresnel lens.",
+    "now": "The tower still stands on the Kalaupapa Peninsula. Entry to Kalaupapa is restricted. Check National Park Service guidance.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.nps.gov/kala/learn/historyculture/lighthouse.htm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.nps.gov/kala/learn/historyculture/lighthouse.htm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.lighthousefriends.com/light.asp?ID=137"
+      ],
+      [
+        "National Park Service visitor restrictions",
+        "https://www.nps.gov/kala/planyourvisit/conditions.htm"
+      ]
+    ],
+    "aliases": [
+      "Molokai Light",
+      "Kalaupapa Light Station"
+    ]
+  },
+  {
+    "id": "landmark-pocatello-isu-administration",
+    "name": "Idaho State University Administration Building",
+    "place": "Pocatello, Idaho",
+    "region": "West",
+    "point": [
+      42.86189,
+      -112.43362
+    ],
+    "architectureType": "school",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1939",
+    "construction": {
+      "completion": 1939
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Idaho State University",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Idaho State University campus, Building 10",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/93000994"
+    ],
+    "reason": "Its brick and concrete Art Deco design includes a ballroom and stage originally used by students.",
+    "then": "Frank G. Paradice designed the 1939 Art Deco student union for the university’s predecessor.",
+    "now": "The old student union now houses the university’s administration, including the Office of the President.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/93000994_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/93000994_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.isu.edu/administration/"
+      ]
+    ],
+    "aliases": [
+      "Old Student Union"
+    ],
+    "alteration": "Built as the student union and subsequently converted to offices."
+  },
+  {
+    "id": "landmark-mason-city-park-inn",
+    "name": "Historic Park Inn Hotel",
+    "place": "Mason City, Iowa",
+    "region": "Midwest",
+    "point": [
+      43.15153,
+      -93.20167
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1910",
+    "construction": {
+      "completion": 1910
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Wright on the Park",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "15 West State Street",
+      "https://www.loc.gov/item/ia0020/"
+    ],
+    "reason": "The long horizontal lines and coordinated bank and hotel make this a rare surviving Wright commercial complex.",
+    "then": "Frank Lloyd Wright designed the Prairie School hotel next to the City National Bank as a unified street composition.",
+    "now": "Wright on the Park restored the hotel and adjoining bank. The hotel now receives guests.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/72000470_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/72000470_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://wrightonthepark.org/"
+      ]
+    ],
+    "aliases": [
+      "Frank Lloyd Wright Park Inn",
+      "City National Bank and Hotel"
+    ]
+  },
+  {
+    "id": "landmark-paducah-market-house",
+    "name": "William Clark Market House",
+    "place": "Paducah, Kentucky",
+    "region": "South",
+    "point": [
+      37.08681,
+      -88.5951
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1905",
+    "construction": {
+      "completion": 1905
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Market House Theatre and Market House Museum",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Market House Square",
+      "https://npgallery.nps.gov/GetAsset/NRHP/73002255_text"
+    ],
+    "reason": "The narrow masonry hall records the footprint and function of a city market in a river town.",
+    "then": "Paducah built the standing market in 1905 on a site that had housed earlier market buildings. It used a long brick hall with a stepped gable.",
+    "now": "The market building survives with cultural uses, including Market House Theatre.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/73002255_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/73002255_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://markethousetheatre.org/"
+      ]
+    ],
+    "aliases": [
+      "General William Clark Market House",
+      "Market House Theatre"
+    ]
+  },
+  {
+    "id": "landmark-poland-spring-maine-state-building",
+    "name": "Maine State Building",
+    "place": "Poland Spring, Maine",
+    "region": "East",
+    "point": [
+      44.02729,
+      -70.36173
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1893",
+    "construction": {
+      "completion": 1893
+    },
+    "era": "Historic",
+    "status": "Relocated",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Poland Spring Preservation Society",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "Maine State Building, Poland Spring museum complex",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/74000148"
+    ],
+    "reason": "A surviving state pavilion can be visited at its later Maine site, far from the original Chicago fairgrounds.",
+    "then": "Charles Sumner Frost designed the Maine pavilion for the 1893 World’s Columbian Exposition in Chicago.",
+    "now": "The pavilion was dismantled and reassembled in Poland Spring, where it opened in 1895 as a library and arts building. The preservation society operates it as a museum.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/74000148_text"
+      ],
+      [
+        "Poland Spring Preservation Society pavilion history",
+        "https://polandspringps.org/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/74000148_text"
+      ],
+      [
+        "Poland Spring Preservation Society pavilion history",
+        "https://polandspringps.org/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://polandspringps.org/"
+      ]
+    ],
+    "aliases": [
+      "Maine pavilion 1893",
+      "Poland Spring Preservation Society"
+    ],
+    "association": "World’s Columbian Exposition (1893), Chicago. The marker is at the rebuilt pavilion in Maine.",
+    "alteration": "Dismantled after the Chicago fair and reassembled in Poland Spring by 1895.",
+    "archival": [
+      [
+        "Maine State Building in Poland Spring, c. 1906 · Detroit Publishing Co. · Library of Congress item 2016805956",
+        "https://www.loc.gov/item/2016805956/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-west-springfield-massachusetts-exposition",
+    "name": "Massachusetts State Exposition Building",
+    "place": "West Springfield, Massachusetts",
+    "region": "East",
+    "point": [
+      42.09016,
+      -72.62146
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1918",
+    "construction": {
+      "completion": 1918
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Massachusetts Department of Agricultural Resources",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Massachusetts pavilion, Avenue of States, 1305 Memorial Avenue",
+      "https://www.mass.gov/locations/massachusetts-state-exposition-building"
+    ],
+    "reason": "A replica built for a permanent regional fair preserves the story of the exposition and its state displays.",
+    "then": "James H. Ritchie designed a replica of Boston’s Old State House for the Eastern States Exposition. It was built in 1918 and dedicated in 1919.",
+    "now": "The building stands on the Avenue of States and continues to house Massachusetts exhibits during the fair.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.mass.gov/locations/massachusetts-state-exposition-building"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.mass.gov/locations/massachusetts-state-exposition-building"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.thebige.com/p/thingstodo/avenue"
+      ]
+    ],
+    "aliases": [
+      "The Big E",
+      "Massachusetts pavilion",
+      "Eastern States Exposition"
+    ],
+    "association": "Eastern States Exposition (The Big E), Avenue of States."
+  },
+  {
+    "id": "landmark-claremont-city-hall-opera-house",
+    "name": "Claremont City Hall and Opera House",
+    "place": "Claremont, New Hampshire",
+    "region": "East",
+    "point": [
+      43.37247,
+      -72.33701
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1895–1897",
+    "construction": {
+      "completion": 1897,
+      "start": 1895
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "City of Claremont and Claremont Opera House",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "58 Opera House Square",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/73000176"
+    ],
+    "reason": "A single Renaissance Revival building combined municipal government and live performance in a mill town.",
+    "then": "Charles A. Rich designed the building to unite town government and an opera house. It was dedicated in June 1897.",
+    "now": "City Hall still houses the opera house. The venue presents performances in the restored auditorium.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/73000176_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/73000176_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://cohnh.org/history/"
+      ]
+    ],
+    "aliases": [
+      "Claremont Opera House"
+    ]
+  },
+  {
+    "id": "landmark-atlantic-city-boardwalk-hall",
+    "name": "Atlantic City Convention Hall",
+    "place": "Atlantic City, New Jersey",
+    "region": "East",
+    "point": [
+      39.3545,
+      -74.43768
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1926–1929",
+    "construction": {
+      "completion": 1929,
+      "start": 1926
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Jim Whelan Boardwalk Hall",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Federal survey photograph. Library of Congress notes no known restrictions on U.S. Government survey images. Item linked only. No image reproduced.",
+    "locationSource": [
+      "2301 Boardwalk",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/87000814"
+    ],
+    "reason": "The large-span hall survives as the venue for an industrial and agricultural exposition documented by New Jersey’s state archives.",
+    "then": "Lockwood, Greene & Co. designed the hall around a broad unobstructed auditorium. It was dedicated in 1929 and hosted the national American Fair the following summer.",
+    "now": "The hall remains on the Boardwalk, now named Jim Whelan Boardwalk Hall. It continues to host public events.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/87000814_text"
+      ],
+      [
+        "New Jersey State Archives · American Fair Exhibit Commission",
+        "https://www.nj.gov/state/archives/guides/szamf001.pdf"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/87000814_text"
+      ],
+      [
+        "New Jersey State Archives · American Fair Exhibit Commission",
+        "https://www.nj.gov/state/archives/guides/szamf001.pdf"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.boardwalkhall.com/arena-information/history"
+      ]
+    ],
+    "aliases": [
+      "Jim Whelan Boardwalk Hall",
+      "American Fair"
+    ],
+    "association": "American Fair of 1930 and 1931. Convention Hall opened before the fair.",
+    "archival": [
+      [
+        "Convention Hall east side from the Boardwalk, 1992 · Jack E. Boucher, HABS · Library of Congress NJ,1-ATCI,18–1",
+        "https://www.loc.gov/pictures/item/nj1427.photos.038293p/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-silver-city-murray-hotel",
+    "name": "Murray Hotel",
+    "place": "Silver City, New Mexico",
+    "region": "West",
+    "point": [
+      32.76997,
+      -108.27725
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1938",
+    "construction": {
+      "completion": 1938
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Murray Hotel",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "200 West Broadway Street",
+      "https://npgallery.nps.gov/GetAsset/NRHP/13000767_text"
+    ],
+    "reason": "A Depression-era hotel brought streamlined design to the mining region of southwestern New Mexico.",
+    "then": "Percy McGhee designed the 1938 hotel in the International style with Moderne details. The building was expanded in 1949.",
+    "now": "The hotel operates again after rehabilitation at its West Broadway address.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/13000767_text"
+      ],
+      [
+        "Murray Hotel operator history",
+        "https://www.murray-hotel.com/about"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/13000767_text"
+      ],
+      [
+        "Murray Hotel operator history",
+        "https://www.murray-hotel.com/about"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.murray-hotel.com/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-durham-duke-university-chapel",
+    "name": "Duke University Chapel",
+    "place": "Durham, North Carolina",
+    "region": "South",
+    "point": [
+      36.00188,
+      -78.94024
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1930–1932",
+    "construction": {
+      "completion": 1932,
+      "start": 1930
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Duke University",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "401 Chapel Drive",
+      "https://chapel.duke.edu/about-chapel/"
+    ],
+    "reason": "The cathedral-scale university chapel links its tall tower and stone Gothic design to the layout of the campus.",
+    "then": "Julian Abele designed the Gothic Revival chapel. Its cornerstone was laid in 1930, it saw first use in 1932 and it was dedicated in 1935.",
+    "now": "The chapel remains at the center of Duke’s West Campus. The university maintains it for worship, public programs and music.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://chapel.duke.edu/about-chapel/history-architecture/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://chapel.duke.edu/about-chapel/history-architecture/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://chapel.duke.edu/about-chapel/"
+      ]
+    ],
+    "aliases": [
+      "Duke Chapel",
+      "Julian Abele"
+    ],
+    "archival": [
+      [
+        "View from the altar toward the Benjamin N. Duke Memorial Organ, 2017 · Carol M. Highsmith · Library of Congress item 2017880723",
+        "https://www.loc.gov/item/2017880723/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-dickinson-stark-county-courthouse",
+    "name": "Stark County Courthouse",
+    "place": "Dickinson, North Dakota",
+    "region": "Midwest",
+    "point": [
+      46.88224,
+      -102.78436
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1936–1937",
+    "construction": {
+      "completion": 1937,
+      "start": 1936
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Stark County",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "51 Third Street East",
+      "https://www.ndcourts.gov/court-locations/stark-county"
+    ],
+    "reason": "The monumental courthouse anchors civic architecture in western North Dakota.",
+    "then": "William F. Kurke designed the courthouse as part of a 1930s building program. It was dedicated with a war memorial in June 1937.",
+    "now": "The state court directory places the Stark County court at the historic courthouse address.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/85002991_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/85002991_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.ndcourts.gov/court-locations/stark-county"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-cincinnati-music-hall",
+    "name": "Cincinnati Music Hall",
+    "place": "Cincinnati, Ohio",
+    "region": "Midwest",
+    "point": [
+      39.10934,
+      -84.51871
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1878",
+    "construction": {
+      "completion": 1878
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Cincinnati Arts Association",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "1241 Elm Street",
+      "https://www.cincinnatiarts.org/music-hall"
+    ],
+    "reason": "The surviving hall combined industrial exhibitions with large-scale concerts and hosted Cincinnati’s 1888 Centennial Exposition.",
+    "then": "Samuel Hannaford designed the Gothic Revival Music Hall. The 1878 central hall and its exposition wings served Cincinnati’s industrial fairs.",
+    "now": "The building continues as a performing arts venue in Over-the-Rhine after rehabilitation. It retains its brick facade and prominent rose window.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/70000496_text"
+      ],
+      [
+        "University of Cincinnati exhibition poster archive",
+        "https://libapps.libraries.uc.edu/sites/s/OMI-Expo-posters/page/expo-1879-1888"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/70000496_text"
+      ],
+      [
+        "University of Cincinnati exhibition poster archive",
+        "https://libapps.libraries.uc.edu/sites/s/OMI-Expo-posters/page/expo-1879-1888"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.cincinnatiarts.org/music-hall"
+      ]
+    ],
+    "aliases": [
+      "1888 Cincinnati Centennial Exposition",
+      "Samuel Hannaford"
+    ],
+    "association": "Cincinnati Industrial Expositions and the 1888 Centennial Exposition of the Ohio Valley and Central States.",
+    "archival": [
+      [
+        "Cincinnati Music Hall, 1900–1906 (catalog range) · Detroit Publishing Co. · Library of Congress item 2016803760",
+        "https://www.loc.gov/item/2016803760/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-pawtucket-city-hall",
+    "name": "Pawtucket City Hall",
+    "place": "Pawtucket, Rhode Island",
+    "region": "East",
+    "point": [
+      41.87896,
+      -71.38211
+    ],
+    "architectureType": "municipal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1933–1936",
+    "construction": {
+      "completion": 1936,
+      "start": 1933
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "City of Pawtucket",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "137 Roosevelt Avenue",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/83003838"
+    ],
+    "reason": "The tower and public works history distinguish the building from the nearby state and federal collection in Providence.",
+    "then": "Public Works Administration funds helped Pawtucket erect its City Hall during the Depression. The building has a prominent tower above its municipal offices.",
+    "now": "The city lists City Hall at its original Roosevelt Avenue address.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/83003838_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/83003838_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://pawtucketri.gov/contact-us/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-aiken-simons-federal-courthouse",
+    "name": "Charles E. Simons Jr. Federal Courthouse",
+    "place": "Aiken, South Carolina",
+    "region": "South",
+    "point": [
+      33.55887,
+      -81.72278
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1936–1937",
+    "construction": {
+      "completion": 1937,
+      "start": 1936
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Federal courthouse",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "223 Park Avenue SW",
+      "https://npgallery.nps.gov/GetAsset/NRHP/03001288_text"
+    ],
+    "reason": "It pairs the scale of a federal courthouse with New Deal public art in a smaller city.",
+    "then": "The symmetrical brick courthouse was constructed under the federal public buildings program. The federal court occupied it in 1937. Stefan Hirsch painted its courtroom mural in 1938.",
+    "now": "The courthouse stands on Park Avenue and carries the name of Judge Charles E. Simons Jr.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/03001288_text"
+      ],
+      [
+        "South Carolina historic property record",
+        "https://www.nationalregister.sc.gov/aiken/S10817702035/index.htm"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/03001288_text"
+      ],
+      [
+        "South Carolina historic property record",
+        "https://www.nationalregister.sc.gov/aiken/S10817702035/index.htm"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.nationalregister.sc.gov/aiken/S10817702035/index.htm"
+      ]
+    ],
+    "aliases": [
+      "Aiken U.S. Courthouse"
+    ]
+  },
+  {
+    "id": "landmark-brigham-city-tabernacle",
+    "name": "Brigham City Tabernacle",
+    "place": "Brigham City, Utah",
+    "region": "West",
+    "point": [
+      41.50543,
+      -112.01504
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1897",
+    "construction": {
+      "completion": 1897
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "The Church of Jesus Christ of Latter-day Saints",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "251 South Main Street",
+      "https://npgallery.nps.gov/GetAsset/NRHP/71000840_text"
+    ],
+    "reason": "Its surviving walls and rebuilt tower tell the story of the 1896 fire and rapid reconstruction.",
+    "then": "A fire left the original tabernacle’s four walls standing in 1896. Rebuilders retained those walls, added buttresses and a more elaborate tower, and dedicated the result in 1897.",
+    "now": "The rebuilt tabernacle still stands on South Main Street, across from the much later temple.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/71000840_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/71000840_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.visitutah.com/places-to-go/cities-and-towns/brigham-city"
+      ]
+    ],
+    "aliases": [
+      "Box Elder Stake Tabernacle"
+    ],
+    "alteration": "After the 1896 fire, builders retained the stone walls and added a new tower and buttresses."
+  },
+  {
+    "id": "landmark-burlington-fletcher-free-library-carnegie",
+    "name": "Fletcher Free Library Carnegie Building",
+    "place": "Burlington, Vermont",
+    "region": "East",
+    "point": [
+      44.47691,
+      -73.2105
+    ],
+    "architectureType": "library",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1902–1904",
+    "construction": {
+      "completion": 1904,
+      "start": 1902
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Fletcher Free Library",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Carnegie wing, College Street",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/76000138"
+    ],
+    "reason": "The original building shows a turn-of-the-century solution to making a growing civic library accessible.",
+    "then": "The Carnegie library opened in 1904. Architect Walter R. B. Willcox designed it for Burlington’s expanding public library.",
+    "now": "The Carnegie building remains part of the library’s College Street complex. A later wing expanded the facility.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/76000138_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/76000138_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://fletcherfree.org/history"
+      ]
+    ],
+    "aliases": [
+      "Burlington Carnegie Library"
+    ]
+  },
+  {
+    "id": "landmark-laramie-territorial-prison",
+    "name": "Wyoming Territorial Prison",
+    "place": "Laramie, Wyoming",
+    "region": "West",
+    "point": [
+      41.31239,
+      -105.60935
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1872",
+    "construction": {
+      "completion": 1872
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Wyoming Territorial Prison State Historic Site",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "Territorial Prison building, Snowy Range Road",
+      "https://npgallery.nps.gov/GetAsset/NRHP/78002815_text"
+    ],
+    "reason": "One building records the transition from territorial to state administration and preserves both phases of prison construction.",
+    "then": "The original north wing was built as a territorial prison in 1872. The central section and south wing followed in 1889.",
+    "now": "The stone building survives as a state historic site. It served as the state penitentiary after Wyoming became a state and later passed to the university.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/78002815_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/78002815_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.wyomingterritorialprison.com/"
+      ]
+    ],
+    "aliases": [
+      "Wyoming Territorial Penitentiary"
+    ],
+    "alteration": "Central and south additions date to 1889. The point covers the standing prison building.",
+    "archival": [
+      [
+        "Wyoming Territorial Prison state historic site, July 15, 2015 · Carol M. Highsmith · Library of Congress item 2015633173",
+        "https://www.loc.gov/item/2015633173/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-buffalo-new-york-state-building",
+    "name": "New York State Building (Buffalo History Museum)",
+    "place": "Buffalo, New York",
+    "region": "East",
+    "point": [
+      42.93561,
+      -78.87634
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1901",
+    "construction": {
+      "completion": 1901
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "The Buffalo History Museum",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "1 Museum Court",
+      "https://buffalohistory.org/visit-information/"
+    ],
+    "reason": "The permanent state pavilion survived an exposition whose temporary exhibition buildings mostly disappeared.",
+    "then": "George Cary designed the marble New York State Building for the 1901 Pan-American Exposition.",
+    "now": "The pavilion still stands at Delaware Park and houses The Buffalo History Museum.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://buffalohistory.org/about-us/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://buffalohistory.org/about-us/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://buffalohistory.org/visit-information/"
+      ]
+    ],
+    "aliases": [
+      "Buffalo History Museum",
+      "Pan-American Exposition"
+    ],
+    "association": "Pan-American Exposition (1901), Buffalo.",
+    "archival": [
+      [
+        "New York State Building at the Pan-American Exposition grounds, 1901–1910 (catalog range) · Detroit Publishing Co. · Library of Congress item 2016811671",
+        "https://www.loc.gov/item/2016811671/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-astoria-clatsop-county-courthouse",
+    "name": "Clatsop County Courthouse",
+    "place": "Astoria, Oregon",
+    "region": "West",
+    "point": [
+      46.18875,
+      -123.8352
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1908",
+    "construction": {
+      "completion": 1908
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Clatsop County and Oregon Judicial Department",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "749 Commercial Street",
+      "https://npgallery.nps.gov/GetAsset/NRHP/84002954_text"
+    ],
+    "reason": "The county courthouse occupies a prominent civic block above the Columbia River waterfront.",
+    "then": "The courthouse opened in 1908. Its dressed stone base supports a symmetrical courthouse block and classical entrance.",
+    "now": "Oregon’s court directory still lists the building as the site of the circuit court.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/84002954_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/84002954_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.courts.oregon.gov/courts/clatsop/Pages/default.aspx"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-lewisburg-carnegie-hall",
+    "name": "Carnegie Hall",
+    "place": "Lewisburg, West Virginia",
+    "region": "South",
+    "point": [
+      37.80174,
+      -80.44889
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1902",
+    "construction": {
+      "completion": 1902
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Carnegie Hall, Inc.",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "611 Church Street",
+      "https://www.carnegiehallwv.org/"
+    ],
+    "reason": "It is a standing Carnegie-funded performance hall in the Greenbrier Valley.",
+    "then": "Andrew Carnegie and the community funded the 1902 hall after a fire at the Lewisburg Female Institute. It provided an auditorium for the school.",
+    "now": "The hall survives as a performance venue and arts center on Church Street.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.carnegiehallwv.org/about"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.carnegiehallwv.org/about"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.carnegiehallwv.org/"
+      ]
+    ],
+    "aliases": [
+      "Lewisburg Carnegie Hall",
+      "Greenbrier College auditorium"
+    ]
+  },
+  {
+    "id": "landmark-aberdeen-post-office-courthouse",
+    "name": "Aberdeen U.S. Post Office and Courthouse",
+    "place": "Aberdeen, South Dakota",
+    "region": "Midwest",
+    "point": [
+      45.4609,
+      -98.4858
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1936–1937",
+    "construction": {
+      "completion": 1937,
+      "start": 1936
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "U.S. District Court for the District of South Dakota",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "102 Fourth Avenue SE",
+      "https://www.sdd.uscourts.gov/content/aberdeen"
+    ],
+    "reason": "Its Depression-era federal design added a major civic building to northeastern South Dakota.",
+    "then": "The federal government broke ground in 1936 and completed the building in 1937 to consolidate postal and federal court facilities.",
+    "now": "The district court still lists its Aberdeen location in the building on Fourth Avenue Southeast.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/06000931_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/06000931_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.sdd.uscourts.gov/content/aberdeen"
+      ]
+    ],
+    "aliases": [
+      "Aberdeen Federal Building"
+    ]
+  },
+  {
+    "id": "landmark-mcalester-carl-albert-federal-building",
+    "name": "Carl Albert Federal Building and U.S. Courthouse",
+    "place": "McAlester, Oklahoma",
+    "region": "South",
+    "point": [
+      34.93244,
+      -95.76523
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1913–1914",
+    "construction": {
+      "completion": 1914,
+      "start": 1913
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "U.S. District Court for the Eastern District of Oklahoma",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "301 East Carl Albert Parkway",
+      "https://www.oked.uscourts.gov/court-info/court-locations/mcalester"
+    ],
+    "reason": "The historic courthouse serves the former railroad and mining center of southeastern Oklahoma.",
+    "then": "The building was constructed in 1913–14 to house the post office and federal courts. Its rectangular masonry form and classical exterior mark that federal building program.",
+    "now": "The federal court lists the building at the same site on Carl Albert Parkway.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/00000242_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/00000242_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.oked.uscourts.gov/court-info/court-locations/mcalester"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-hutchinson-fox-theatre",
+    "name": "Hutchinson Fox Theatre",
+    "place": "Hutchinson, Kansas",
+    "region": "Midwest",
+    "point": [
+      38.05371,
+      -97.93095
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1930–1931",
+    "construction": {
+      "completion": 1931,
+      "start": 1930
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Hutchinson’s Historic Fox Theatre",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "18 East First Avenue",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/89001391"
+    ],
+    "reason": "A purpose-built movie palace shows how Art Deco reached the central Kansas rail towns.",
+    "then": "The Fox opened in June 1931 with a vertical marquee and an Art Deco interior. Its opening was marked by street celebrations.",
+    "now": "The restored theatre operates as a venue in downtown Hutchinson.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/89001391_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/89001391_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.hutchinsonfox.com/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-superior-douglas-county-courthouse",
+    "name": "Douglas County Courthouse",
+    "place": "Superior, Wisconsin",
+    "region": "Midwest",
+    "point": [
+      46.72104,
+      -92.09711
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1918–1919",
+    "construction": {
+      "completion": 1919,
+      "start": 1918
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Douglas County",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "1313 Belknap Street",
+      "https://npgallery.nps.gov/GetAsset/NRHP/82000664_text"
+    ],
+    "reason": "A prominent civic anchor in northwestern Wisconsin fills a gap near the head of Lake Superior.",
+    "then": "Douglas County opened the courthouse in 1919 after a design competition. Its rusticated base and deeply set entrance give it a monumental front.",
+    "now": "The county still uses the courthouse on Belknap Street.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/82000664_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/82000664_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.douglascountywi.gov/Facilities"
+      ]
+    ],
+    "aliases": [
+      "Superior County Courthouse"
+    ]
+  },
+  {
+    "id": "landmark-lewistown-federal-building",
+    "name": "Lewistown Federal Building and Post Office",
+    "place": "Lewistown, Montana",
+    "region": "West",
+    "point": [
+      47.0662,
+      -109.42734
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1931",
+    "construction": {
+      "completion": 1931
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "U.S. Postal Service",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "204 Third Avenue North",
+      "https://npgallery.nps.gov/GetAsset/NRHP/86000684_text"
+    ],
+    "reason": "The one-story federal building gives central Montana a different scale of federal architecture from the large urban courthouses.",
+    "then": "The federal government built the post office in 1931 with James A. Wetmore as supervising architect. Its masonry front includes a foliated cornice.",
+    "now": "The post office remains at 204 Third Avenue North.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/86000684_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/86000684_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.postallocations.com/mt/lewistown/lewistown"
+      ]
+    ],
+    "aliases": [
+      "Lewistown Main Post Office"
+    ]
+  },
+  {
+    "id": "landmark-shreveport-cathedral-john-berchmans",
+    "name": "Cathedral of St. John Berchmans",
+    "place": "Shreveport, Louisiana",
+    "region": "South",
+    "point": [
+      32.4977,
+      -93.7503
+    ],
+    "architectureType": "cathedral",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1929",
+    "construction": {
+      "completion": 1929
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Cathedral of St. John Berchmans",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "939 Jordan Street",
+      "https://sjbcathedral.org/"
+    ],
+    "reason": "The Gothic church charts both the growth of a Jesuit parish and the establishment of a new diocese in northwest Louisiana.",
+    "then": "The Jesuit parish established in 1902 moved to the present site, where its permanent church was completed in 1928 and consecrated in January 1929. The building later became the cathedral of the Diocese of Shreveport.",
+    "now": "The cathedral remains an active place of worship on Jordan Street.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://sjbcathedral.org/parish-history/"
+      ],
+      [
+        "Dates of construction, consecration and diocese formation",
+        "https://en.wikipedia.org/wiki/Cathedral_of_St._John_Berchmans_(Shreveport,_Louisiana)"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://sjbcathedral.org/parish-history/"
+      ],
+      [
+        "Dates of construction, consecration and diocese formation",
+        "https://en.wikipedia.org/wiki/Cathedral_of_St._John_Berchmans_(Shreveport,_Louisiana)"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://sjbcathedral.org/"
+      ]
+    ],
+    "aliases": [
+      "St. John Berchmans Cathedral"
     ]
   }
 ]

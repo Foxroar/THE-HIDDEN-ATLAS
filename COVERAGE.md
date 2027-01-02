@@ -1,69 +1,78 @@
 # National coverage ledger
 
-Coverage Pack F adds 30 standing historic structures across 24 states. The collection now holds 242 records, with 240 Now locations, one Then-only location and one searchable fair event. The contiguous overview frames 234 locations. Alaska and Hawaii each have three locations in their state views.
+Coverage Pack G adds 30 standing historic structures across 30 states. The collection now holds 272 records, with 270 Now locations, one Then-only location and one searchable fair event. The contiguous overview frames 262 locations. Alaska and Hawaii each have four locations in their state views.
 
 ## Review ledger
 
-All 50 states have at least three standalone locations. The single shared Hoover Dam record still has its own Nevada–Arizona row. The Added column records Pack F. Census regions describe coverage independently of the original collection search tags.
+All 50 states have at least three standalone locations. The single shared Hoover Dam record still has its own Nevada–Arizona row. The Added column records Pack G. Census regions describe coverage independently of the original collection search tags.
 
 | State or area | Census region | Now | Added | Then |
 |---|---|---:|---:|---:|
-| Alabama | South | 3 | 0 | 0 |
-| Alaska | West | 3 | 0 | 0 |
-| Arizona | West | 6 | 1 | 0 |
-| Arkansas | South | 3 | 0 | 0 |
-| California | West | 6 | 1 | 0 |
-| Colorado | West | 4 | 1 | 0 |
-| Connecticut | Northeast | 3 | 0 | 0 |
+| Alabama | South | 4 | 1 | 0 |
+| Alaska | West | 4 | 1 | 0 |
+| Arizona | West | 6 | 0 | 0 |
+| Arkansas | South | 4 | 1 | 0 |
+| California | West | 6 | 0 | 0 |
+| Colorado | West | 4 | 0 | 0 |
+| Connecticut | Northeast | 4 | 1 | 0 |
 | D.C. | South | 3 | 0 | 0 |
-| Delaware | South | 3 | 1 | 0 |
+| Delaware | South | 3 | 0 | 0 |
 | Florida | South | 5 | 0 | 0 |
-| Georgia | South | 5 | 2 | 0 |
-| Hawaii | West | 3 | 0 | 0 |
-| Idaho | West | 3 | 0 | 0 |
+| Georgia | South | 5 | 0 | 0 |
+| Hawaii | West | 4 | 1 | 0 |
+| Idaho | West | 4 | 1 | 0 |
 | Illinois | Midwest | 42 | 0 | 0 |
 | Indiana | Midwest | 3 | 0 | 0 |
-| Iowa | Midwest | 3 | 0 | 0 |
-| Kansas | Midwest | 7 | 1 | 0 |
-| Kentucky | South | 3 | 0 | 0 |
-| Louisiana | South | 4 | 1 | 0 |
-| Maine | Northeast | 3 | 0 | 0 |
+| Iowa | Midwest | 4 | 1 | 0 |
+| Kansas | Midwest | 8 | 1 | 0 |
+| Kentucky | South | 4 | 1 | 0 |
+| Louisiana | South | 5 | 1 | 0 |
+| Maine | Northeast | 4 | 1 | 0 |
 | Maryland | South | 3 | 0 | 0 |
-| Massachusetts | Northeast | 3 | 0 | 0 |
-| Michigan | Midwest | 5 | 2 | 0 |
-| Minnesota | Midwest | 5 | 2 | 0 |
-| Mississippi | South | 4 | 1 | 0 |
-| Missouri | Midwest | 12 | 1 | 1 |
-| Montana | West | 4 | 1 | 0 |
+| Massachusetts | Northeast | 4 | 1 | 0 |
+| Michigan | Midwest | 5 | 0 | 0 |
+| Minnesota | Midwest | 5 | 0 | 0 |
+| Mississippi | South | 4 | 0 | 0 |
+| Missouri | Midwest | 12 | 0 | 1 |
+| Montana | West | 5 | 1 | 0 |
 | Nebraska | Midwest | 3 | 0 | 0 |
 | Nevada | West | 5 | 0 | 0 |
 | Nevada–Arizona | West | 1 | 0 | 0 |
-| New Hampshire | Northeast | 3 | 0 | 0 |
-| New Jersey | Northeast | 3 | 0 | 0 |
-| New Mexico | West | 3 | 0 | 0 |
-| New York | Northeast | 7 | 2 | 0 |
-| North Carolina | South | 3 | 0 | 0 |
-| North Dakota | Midwest | 3 | 0 | 0 |
-| Ohio | Midwest | 3 | 0 | 0 |
-| Oklahoma | South | 4 | 1 | 0 |
-| Oregon | West | 4 | 1 | 0 |
-| Pennsylvania | Northeast | 5 | 2 | 0 |
-| Rhode Island | Northeast | 3 | 1 | 0 |
-| South Carolina | South | 3 | 1 | 0 |
-| South Dakota | Midwest | 4 | 1 | 0 |
+| New Hampshire | Northeast | 4 | 1 | 0 |
+| New Jersey | Northeast | 4 | 1 | 0 |
+| New Mexico | West | 4 | 1 | 0 |
+| New York | Northeast | 8 | 1 | 0 |
+| North Carolina | South | 4 | 1 | 0 |
+| North Dakota | Midwest | 4 | 1 | 0 |
+| Ohio | Midwest | 4 | 1 | 0 |
+| Oklahoma | South | 5 | 1 | 0 |
+| Oregon | West | 5 | 1 | 0 |
+| Pennsylvania | Northeast | 5 | 0 | 0 |
+| Rhode Island | Northeast | 4 | 1 | 0 |
+| South Carolina | South | 4 | 1 | 0 |
+| South Dakota | Midwest | 5 | 1 | 0 |
 | Tennessee | South | 3 | 0 | 0 |
-| Texas | South | 5 | 2 | 0 |
-| Utah | West | 3 | 1 | 0 |
-| Vermont | Northeast | 3 | 0 | 0 |
-| Virginia | South | 4 | 1 | 0 |
-| Washington | West | 4 | 1 | 0 |
-| West Virginia | South | 4 | 1 | 0 |
-| Wisconsin | Midwest | 3 | 0 | 0 |
-| Wyoming | West | 3 | 0 | 0 |
+| Texas | South | 5 | 0 | 0 |
+| Utah | West | 4 | 1 | 0 |
+| Vermont | Northeast | 4 | 1 | 0 |
+| Virginia | South | 4 | 0 | 0 |
+| Washington | West | 4 | 0 | 0 |
+| West Virginia | South | 5 | 1 | 0 |
+| Wisconsin | Midwest | 4 | 1 | 0 |
+| Wyoming | West | 4 | 1 | 0 |
 
 ## Architectural types
 
-Pack F adds six capitols, five courthouses, five stations, three cathedral-scale churches, three fair buildings, two federal buildings, one fort structure, one engineering structure, one park building, one hall, one municipal building and one hotel. Across Now there are 54 federal buildings, 26 capitols, 26 stations, 21 engineering structures, 20 cultural halls, 15 other structures, 13 municipal buildings, 11 courthouses, ten cathedrals, ten museums, ten park buildings, eight fair buildings, eight schools, five libraries and three fortifications.
+Pack G adds six exposition-related buildings, four federal buildings, four halls, four other structures, three courthouses, three cathedral-scale structures, two engineering landmarks, one library, one municipal building, one park building and one school building. Across Now there are 58 federal buildings, 26 capitols, 26 stations, 24 halls, 23 engineering structures, 19 other structures, 14 municipal buildings, 14 courthouses, 14 exposition-related properties, 13 cathedral-scale structures, 11 park buildings, ten museums, nine school buildings, six libraries and three fortifications.
+
+## Pack G evidence and limits
+
+- Twenty-two states gain a fourth standalone landmark. Regional totals are 70 South, 99 Midwest, 41 Northeast and 60 West. The West includes the single shared Hoover Dam record.
+- Nineteen additions are at least 55 km from the closest Pack F pin. The longest new gaps filled include Silver City, Aberdeen and Paducah. In areas with existing pins, distinct properties include Buffalo’s 1901 fair pavilion, Cincinnati Music Hall and the Massachusetts state pavilion in West Springfield. Approximate property points were compared with public addresses, named building locations or survey coordinates. Nearby catalog listings were checked for aliases, overlapping districts and similarly named properties.
+- Five standing exposition structures and one reused fair venue join the collection. The Maine pavilion moved from Chicago to Poland Spring. Palmer Central School hosted the 1936 fair before dedicated fairgrounds opened. Atlantic City Convention Hall opened in 1929 and hosted the American Fair starting in 1930. The West Springfield pavilion is a fairground replica of Boston’s Old State House. The historic Chicago and St. Louis fair identities are unchanged.
+- Every new property has a construction, opening or dedication date in 1870–1939. The Wilson Dam dossier records TVA’s 1925 milestone and the federal engineering survey’s 1926 completion date. Brigham City Tabernacle’s 1897 date reflects the surviving rebuild after the 1896 fire. Kalaupapa’s lighthouse is a restricted-access historic property.
+- Eight Library of Congress photograph records carry item-level credits and rights notes, including two federal survey photos, three early Detroit Publishing negatives and three later documentary views. The build links to archive records. Current-source citations were also upgraded for Logan Tabernacle, Lackawanna Railroad Station and Lowndes County Courthouse.
+- Jamestown’s preserved pavilions are on restricted grounds. The Meadow River Lumber Building was deferred because its presence could not be confirmed against the current fair map.
 
 ## Pack F evidence and limits
 
