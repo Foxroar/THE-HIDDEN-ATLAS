@@ -9732,7 +9732,7 @@
       "https://www.lighthousefriends.com/light.asp?ID=137"
     ],
     "reason": "The 120-foot tower provided a primary light on the rugged north coast of Molokaʻi.",
-    "then": "The Molokaʻi light was first lit September 1, 1909. Its concrete tower carried a second-order clamshell Fresnel lens.",
+    "then": "The Molokaʻi light was first lit in 1909. Its concrete tower carried a second-order clamshell Fresnel lens.",
     "now": "The tower still stands on the Kalaupapa Peninsula. Entry to Kalaupapa is restricted. Check National Park Service guidance.",
     "sources": [
       [
@@ -11187,5 +11187,1726 @@
     "aliases": [
       "St. John Berchmans Cathedral"
     ]
+  },
+  {
+    "id": "landmark-seaford-old-post-office",
+    "name": "Old Seaford Post Office",
+    "place": "Seaford, Delaware",
+    "region": "South",
+    "point": [
+      38.64025,
+      -75.61302
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1935",
+    "construction": {
+      "completion": 1935
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Seaford Historical Society",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "203 High Street, Seaford",
+      "https://www.seafordhistoricalsociety.com/visit/seaford-museum/"
+    ],
+    "reason": "A small New Deal-era federal building now tells the history of western Sussex County.",
+    "then": "The federal government acquired the site in 1934 and dedicated Seaford’s first publicly owned post office the following September.",
+    "now": "The building was expanded in 1960 and later adapted as the Seaford Museum, which opened here in 2003.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://archives.delaware.gov/delaware-historical-markers/old-seaford-post-office/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://archives.delaware.gov/delaware-historical-markers/old-seaford-post-office/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.seafordhistoricalsociety.com/visit/seaford-museum/"
+      ]
+    ],
+    "aliases": [
+      "Seaford Museum"
+    ]
+  },
+  {
+    "id": "landmark-terre-haute-vigo-county-courthouse",
+    "name": "Vigo County Courthouse",
+    "place": "Terre Haute, Indiana",
+    "region": "Midwest",
+    "point": [
+      39.46594,
+      -87.41467
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1888",
+    "construction": {
+      "completion": 1888
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Vigo County",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "33 South Third Street",
+      "https://www.vigocounty.in.gov/locations/"
+    ],
+    "reason": "The dome and monumental massing made the courthouse a recognizable landmark in the Wabash Valley.",
+    "then": "Completed in 1888, the courthouse brought county offices and a prominent domed civic building to the riverfront edge of Terre Haute’s downtown.",
+    "now": "It remains the historic county courthouse on Third Street.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/83000160_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/83000160_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.vigocounty.in.gov/locations/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-indianapolis-state-fair-exposition-hall",
+    "name": "Indiana State Fair Exposition Hall",
+    "place": "Indianapolis, Indiana",
+    "region": "Midwest",
+    "point": [
+      39.82614,
+      -86.13783
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1919",
+    "construction": {
+      "completion": 1919
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Indiana State Fairgrounds and Event Center",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Exposition Hall footprint, Indiana State Fairgrounds",
+      "https://www.indianastatefair.com/p/fairgrounds/plan-your-event1/venues/exposition-hall"
+    ],
+    "reason": "A standing exhibition hall records the state fair’s transition from temporary stands to permanent trade and display facilities.",
+    "then": "Indiana’s Historical Bureau dates the surviving Exposition Building to 1919. It was built at the permanent State Fair site on East 38th Street.",
+    "now": "The fairgrounds operate it as Exposition Hall, with a large show floor and meeting space.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.in.gov/history/files/7004.pdf"
+      ],
+      [
+        "Current floor plan",
+        "https://cdn.saffire.com/files.ashx?t=fg&rid=IndianaStateFair&f=2022_ExpoHall.pdf"
+      ],
+      [
+        "Building footprint",
+        "https://www.openstreetmap.org/way/264030279"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.in.gov/history/files/7004.pdf"
+      ],
+      [
+        "Current floor plan",
+        "https://cdn.saffire.com/files.ashx?t=fg&rid=IndianaStateFair&f=2022_ExpoHall.pdf"
+      ],
+      [
+        "Building footprint",
+        "https://www.openstreetmap.org/way/264030279"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.indianastatefair.com/p/fairgrounds/plan-your-event1/venues/exposition-hall"
+      ]
+    ],
+    "aliases": [
+      "Indiana State Fair Exposition Building"
+    ],
+    "association": "Indiana State Fair, grounds established 1892. The standing exhibition hall dates to 1919."
+  },
+  {
+    "id": "landmark-thomas-point-shoal-lighthouse",
+    "name": "Thomas Point Shoal Lighthouse",
+    "place": "Chesapeake Bay, Maryland",
+    "region": "South",
+    "point": [
+      38.89909,
+      -76.43582
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1875",
+    "construction": {
+      "completion": 1875
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Thomas Point Shoal Lighthouse partnership",
+    "access": "Offshore site. See the lighthouse steward for any permitted tours and current conditions.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Light station at the mouth of the South River",
+      "https://www.nps.gov/places/thomas-point-shoal-lighthouse.htm"
+    ],
+    "reason": "It is the last screw-pile lighthouse in Chesapeake Bay at its original site.",
+    "then": "The 1875 lighthouse used a wood cottage on screw piles to mark a shallow shoal near the mouth of the South River.",
+    "now": "The station still stands offshore. The lighthouse partnership arranges boat visits when conditions permit.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/75000864_text"
+      ],
+      [
+        "Historic American Engineering Record survey",
+        "https://www.loc.gov/item/md1697/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/75000864_text"
+      ],
+      [
+        "Historic American Engineering Record survey",
+        "https://www.loc.gov/item/md1697/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.nps.gov/places/thomas-point-shoal-lighthouse.htm"
+      ]
+    ],
+    "aliases": [
+      "Thomas Point Shoals Light Station"
+    ]
+  },
+  {
+    "id": "landmark-alliance-box-butte-county-courthouse",
+    "name": "Box Butte County Courthouse",
+    "place": "Alliance, Nebraska",
+    "region": "Midwest",
+    "point": [
+      42.09976,
+      -102.8698
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1913–1914",
+    "construction": {
+      "completion": 1914,
+      "start": 1913
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Box Butte County",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Box Butte Avenue between Fifth and Sixth streets",
+      "https://npgallery.nps.gov/GetAsset/NRHP/89002212_text"
+    ],
+    "reason": "A monumental courthouse fills a coverage gap in the western Nebraska Panhandle.",
+    "then": "Alliance became the county seat after a series of contested elections. The county built this courthouse in 1913–14 as its permanent seat.",
+    "now": "Box Butte County still lists offices at the historic courthouse on Box Butte Avenue.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/89002212_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/89002212_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://boxbuttecountyne.gov/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-knoxville-tennessee-theatre",
+    "name": "Tennessee Theatre",
+    "place": "Knoxville, Tennessee",
+    "region": "South",
+    "point": [
+      35.96418,
+      -83.91743
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1928",
+    "construction": {
+      "completion": 1928
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Historic Tennessee Theatre Foundation",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "604 South Gay Street",
+      "https://www.tennesseetheatre.com/"
+    ],
+    "reason": "Its richly decorated movie-palace interior gives eastern Tennessee a building of a different type from the other three Tennessee landmarks.",
+    "then": "The theatre opened within the Burwell Building complex in 1928, with a Moorish-style auditorium designed for film presentation.",
+    "now": "The restored auditorium continues as a performing arts venue on Gay Street.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/82003979_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/82003979_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.tennesseetheatre.com/about-us"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-shreveport-louisiana-state-exhibit-museum",
+    "name": "Louisiana State Exhibit Building",
+    "place": "Shreveport, Louisiana",
+    "region": "South",
+    "point": [
+      32.48009,
+      -93.78507
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1939",
+    "construction": {
+      "completion": 1939
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Louisiana State Exhibit Museum",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "3015 Greenwood Road",
+      "https://laexhibitmuseum.org/"
+    ],
+    "reason": "One of the state fairground’s permanent New Deal buildings used a circular plan to organize exhibits around a central court.",
+    "then": "The state constructed the circular exhibition building in 1937–38 and dates its completion to 1939. Dioramas and murals displayed Louisiana industry, agriculture and history.",
+    "now": "The original rotunda, exhibits and architectural materials remain part of the operating museum.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/91000071_text"
+      ],
+      [
+        "Museum construction and design history",
+        "https://laexhibitmuseum.org/museum-history/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/91000071_text"
+      ],
+      [
+        "Museum construction and design history",
+        "https://laexhibitmuseum.org/museum-history/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://laexhibitmuseum.org/"
+      ]
+    ],
+    "aliases": [
+      "Louisiana State Exhibit Museum"
+    ],
+    "association": "Louisiana State Fair grounds, Shreveport. The exhibit building was built during the New Deal.",
+    "archival": [
+      [
+        "Louisiana State Exhibit Museum exterior, 2020 · Carol M. Highsmith · Library of Congress item 2020743731",
+        "https://www.loc.gov/item/2020743731/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-huron-dairy-building",
+    "name": "South Dakota State Fair Dairy Building",
+    "place": "Huron, South Dakota",
+    "region": "Midwest",
+    "point": [
+      44.363,
+      -98.2301
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1913",
+    "construction": {
+      "completion": 1913
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Dakotaland Museum",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Dakotaland Museum, 930 Third Street SW",
+      "https://www.openstreetmap.org/?mlat=44.363&mlon=-98.2301#map=19/44.363/-98.2301"
+    ],
+    "reason": "It is an early surviving permanent exhibition building from the fair’s Huron grounds.",
+    "then": "Local architect George Issenhuth designed the 1913 exhibition hall for dairy displays at the South Dakota State Fair.",
+    "now": "The Dairy Building survives with a later east annex and houses the Dakotaland Museum.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/90001642_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/90001642_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.thedakotalandmuseum.org/"
+      ]
+    ],
+    "aliases": [
+      "Dakotaland Museum"
+    ],
+    "association": "South Dakota State Fair, Huron."
+  },
+  {
+    "id": "landmark-vinland-fair-exhibit-building",
+    "name": "Vinland Fair Exhibit Building",
+    "place": "Vinland, Kansas",
+    "region": "Midwest",
+    "point": [
+      38.84267,
+      -95.16663
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1927",
+    "construction": {
+      "completion": 1927
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Vinland Fair Association",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "1736 North 700 Road, National Register property point",
+      "https://npgallery.nps.gov/GetAsset/NRHP/03001466_text"
+    ],
+    "reason": "The modest exhibition hall shows how rural associations built permanent venues for local fairs.",
+    "then": "Vinland Grange members built the exhibition hall in 1927 after acquiring permanent grounds. The building housed agricultural and household displays.",
+    "now": "The fair association identifies the historic building on its active fairgrounds near Baldwin City.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/03001466_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/03001466_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://vinlandfair.com/about-the-vinland-fair/history/"
+      ]
+    ],
+    "aliases": [],
+    "association": "Vinland Fair, Douglas County, Kansas."
+  },
+  {
+    "id": "landmark-marshfield-round-barn",
+    "name": "Central Wisconsin State Fair Round Barn",
+    "place": "Marshfield, Wisconsin",
+    "region": "Midwest",
+    "point": [
+      44.65231,
+      -90.17442
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1915–1916",
+    "construction": {
+      "completion": 1916,
+      "start": 1915
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Central Wisconsin State Fair",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Round Barn, 513 East 17th Street fairgrounds",
+      "https://npgallery.nps.gov/GetAsset/NRHP/97000269_text"
+    ],
+    "reason": "Its ring plan served both animal handling and public exhibition.",
+    "then": "The fair built a round show barn in 1915–16. Stalls circled a central judging arena, and a second floor followed in 1917.",
+    "now": "The fair still uses the barn for livestock shows. The original circular form remains legible on the grounds.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/97000269_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/97000269_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.centralwisconsinstatefair.com/p/other/worlds-largest-round-barn"
+      ]
+    ],
+    "aliases": [
+      "Marshfield Round Barn"
+    ],
+    "association": "Central Wisconsin State Fair, Marshfield."
+  },
+  {
+    "id": "landmark-milwaukee-auditorium",
+    "name": "Milwaukee Auditorium",
+    "place": "Milwaukee, Wisconsin",
+    "region": "Midwest",
+    "point": [
+      43.04189,
+      -87.91776
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1909",
+    "construction": {
+      "completion": 1909
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Wisconsin Center District",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "500 West Kilbourn Avenue",
+      "https://www.wisconsinhistory.org/record/property/HI73319/500-w-kilbourn-ave"
+    ],
+    "reason": "It preserves the purpose and location of the industrial exposition venue through a distinct successor building.",
+    "then": "Milwaukee built the auditorium after its 1881 Industrial Exposition Building burned in 1905. The 1909 successor accommodated civic gatherings and exhibitions.",
+    "now": "The building continues as the Miller High Life Theatre after major interior adaptation.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.wisconsinhistory.org/record/property/HI73319/500-w-kilbourn-ave"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.wisconsinhistory.org/record/property/HI73319/500-w-kilbourn-ave"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://wcd.org/place/miller-high-life-theatre/"
+      ]
+    ],
+    "aliases": [
+      "Miller High Life Theatre",
+      "Milwaukee Industrial Exposition"
+    ],
+    "association": "Successor to the Milwaukee Industrial Exposition Building destroyed by fire in 1905."
+  },
+  {
+    "id": "landmark-philadelphia-john-morton-memorial",
+    "name": "John Morton Memorial Building",
+    "place": "Philadelphia, Pennsylvania",
+    "region": "East",
+    "point": [
+      39.90594,
+      -75.18104
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1928",
+    "construction": {
+      "completion": 1928
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "American Swedish Historical Museum",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "1900 Pattison Avenue",
+      "https://www.openstreetmap.org/relation/4141515"
+    ],
+    "reason": "The building links the 1926 exposition grounds with a museum that continued after the fair closed.",
+    "then": "The cornerstone was laid during the 1926 Sesquicentennial. The museum opened to the public in 1928, with interiors and galleries completed for its 1938 grand opening.",
+    "now": "The standing building houses the American Swedish Historical Museum in FDR Park.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.americanswedish.org/about"
+      ],
+      [
+        "History of the 1926 Sesquicentennial",
+        "https://philadelphiaencyclopedia.org/essays/sesquicentennial-international-exposition/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.americanswedish.org/about"
+      ],
+      [
+        "History of the 1926 Sesquicentennial",
+        "https://philadelphiaencyclopedia.org/essays/sesquicentennial-international-exposition/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.americanswedish.org/visit"
+      ]
+    ],
+    "aliases": [
+      "American Swedish Historical Museum",
+      "1926 Sesquicentennial"
+    ],
+    "association": "The building’s cornerstone was laid during Philadelphia’s Sesquicentennial International Exposition (1926)."
+  },
+  {
+    "id": "landmark-des-moines-state-fair-pioneer-hall",
+    "name": "Iowa State Fair Pioneer Hall",
+    "place": "Des Moines, Iowa",
+    "region": "Midwest",
+    "point": [
+      41.59561,
+      -93.54749
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1886",
+    "construction": {
+      "completion": 1886
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Iowa State Fair",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Pioneer Hall footprint, Iowa State Fairgrounds",
+      "https://www.openstreetmap.org/way/46980592"
+    ],
+    "reason": "A first-generation fair building survives at the permanent site of the Iowa State Fair and Exposition.",
+    "then": "Pioneer Hall dates to 1886, when the Iowa State Fair dedicated its permanent Des Moines grounds.",
+    "now": "The hall still stands next to the fair’s historical museum complex. It is shown on the current fairgrounds map.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.iowastatefair.org/media/"
+      ],
+      [
+        "Iowa State Fair grounds map",
+        "https://www.iowastatefair.org/visit/fairgrounds-map"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.iowastatefair.org/media/"
+      ],
+      [
+        "Iowa State Fair grounds map",
+        "https://www.iowastatefair.org/visit/fairgrounds-map"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.iowastatefair.org/about/history-museum"
+      ]
+    ],
+    "aliases": [],
+    "association": "Iowa State Fair and Exposition, Des Moines."
+  },
+  {
+    "id": "landmark-seattle-cunningham-hall",
+    "name": "Cunningham Hall",
+    "place": "Seattle, Washington",
+    "region": "West",
+    "point": [
+      47.65721,
+      -122.31111
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1909",
+    "construction": {
+      "completion": 1909
+    },
+    "era": "Historic",
+    "status": "Relocated",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "University of Washington",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Cunningham Hall footprint, 4101 George Washington Lane NE",
+      "https://www.openstreetmap.org/way/54675151"
+    ],
+    "reason": "A surviving fair pavilion became a lasting center for women’s advocacy and education.",
+    "then": "The Woman’s Building opened for the 1909 Alaska-Yukon-Pacific Exposition to showcase women’s art and host women visiting the fair.",
+    "now": "The university preserved and relocated the hall next to Parrington Hall in 2009. Its current occupant is the Alene Moris Women’s Center.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.washington.edu/womenscenter/about-us/"
+      ],
+      [
+        "University record of the 2009 relocation",
+        "https://www.washington.edu/news/2009/10/01/alls-well-that-ends-well-cunningham-hall-finds-its-new-home/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.washington.edu/womenscenter/about-us/"
+      ],
+      [
+        "University record of the 2009 relocation",
+        "https://www.washington.edu/news/2009/10/01/alls-well-that-ends-well-cunningham-hall-finds-its-new-home/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.washington.edu/womenscenter/about-us/contact/"
+      ]
+    ],
+    "aliases": [
+      "Woman’s Building",
+      "Alaska Yukon Pacific Exposition",
+      "Women’s Center"
+    ],
+    "association": "Alaska-Yukon-Pacific Exposition (1909), Seattle.",
+    "alteration": "The original 1909 Woman’s Building was moved to its present campus location in 2009."
+  },
+  {
+    "id": "landmark-williston-james-memorial-library",
+    "name": "James Memorial Library",
+    "place": "Williston, North Dakota",
+    "region": "Midwest",
+    "point": [
+      48.15012,
+      -103.62443
+    ],
+    "architectureType": "library",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1911",
+    "construction": {
+      "completion": 1911
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "James Memorial Art Center",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "621 First Avenue West",
+      "https://npgallery.nps.gov/GetAsset/NRHP/79001777_text"
+    ],
+    "reason": "The historic library extends coverage to northwestern North Dakota.",
+    "then": "Williston’s James Memorial Library opened in 1911 as a civic library and gathering place.",
+    "now": "The restored original library building houses galleries and programs of the James Memorial Art Center.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/79001777_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/79001777_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://visitwilliston.com/listing/james-memorial-art-center/"
+      ]
+    ],
+    "aliases": [
+      "James Memorial Art Center"
+    ]
+  },
+  {
+    "id": "landmark-cody-irma-hotel",
+    "name": "Irma Hotel",
+    "place": "Cody, Wyoming",
+    "region": "West",
+    "point": [
+      44.52579,
+      -109.06446
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1902",
+    "construction": {
+      "completion": 1902
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Irma Hotel",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "1192 Sheridan Avenue",
+      "https://npgallery.nps.gov/GetAsset/NRHP/73001936_text"
+    ],
+    "reason": "The hotel paired lodging, dining and gathering spaces at an early gateway to Yellowstone.",
+    "then": "William F. Cody opened the hotel in November 1902 and named it for his daughter Irma.",
+    "now": "The historic hotel remains in operation on Sheridan Avenue, with a later annex and the early barroom still part of the site.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/73001936_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/73001936_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.irmahotel.com/"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "Irma Hotel from Sheridan Avenue, 2004 · John Margolies · Library of Congress item 2017702998",
+        "https://www.loc.gov/item/2017702998/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-marfa-presidio-county-courthouse",
+    "name": "Presidio County Courthouse",
+    "place": "Marfa, Texas",
+    "region": "South",
+    "point": [
+      30.31324,
+      -104.022
+    ],
+    "architectureType": "courthouse",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1886",
+    "construction": {
+      "completion": 1886
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Presidio County",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "300 North Highland Avenue, courthouse square",
+      "https://www.co.presidio.tx.us/"
+    ],
+    "reason": "The tall courthouse marks a remote regional seat in the high desert.",
+    "then": "The 1886 courthouse was erected after the county seat moved to Marfa. Its prominent central tower gives the county seat a landmark visible across town.",
+    "now": "Presidio County maintains the courthouse and lists its lawn and rooms as civic facilities.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://atlas.thc.texas.gov/Details/5377004117"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://atlas.thc.texas.gov/Details/5377004117"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.co.presidio.tx.us/"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "Presidio County Courthouse, 2014 · Carol M. Highsmith · Library of Congress item 2014631200",
+        "https://www.loc.gov/item/2014631200/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-fort-worth-will-rogers-auditorium",
+    "name": "Will Rogers Auditorium",
+    "place": "Fort Worth, Texas",
+    "region": "South",
+    "point": [
+      32.7461,
+      -97.36684
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1936",
+    "construction": {
+      "completion": 1936
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "City of Fort Worth",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Auditorium footprint, 3401 West Lancaster Avenue",
+      "https://www.openstreetmap.org/way/178613282"
+    ],
+    "reason": "The auditorium preserves a permanent building from Fort Worth’s centennial program.",
+    "then": "Fort Worth constructed the Art Deco auditorium as part of the Will Rogers Memorial Center during its 1936 celebration of the Texas centennial.",
+    "now": "The historic auditorium still hosts events at the city’s memorial center. The marker identifies the auditorium in the larger complex.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.loc.gov/item/2013650764/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.loc.gov/item/2013650764/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.fortworthtexas.gov/departments/public-events/will-rogers-memorial-center"
+      ]
+    ],
+    "aliases": [
+      "Fort Worth Texas Centennial",
+      "Will Rogers Theatre"
+    ],
+    "association": "Built as part of Fort Worth’s permanent memorial center during the 1936 Texas centennial celebration."
+  },
+  {
+    "id": "landmark-douglas-gadsden-hotel",
+    "name": "Gadsden Hotel",
+    "place": "Douglas, Arizona",
+    "region": "West",
+    "point": [
+      31.34511,
+      -109.55476
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1929",
+    "construction": {
+      "completion": 1929
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Gadsden Hotel",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "1046 North G Avenue",
+      "https://npgallery.nps.gov/GetAsset/NRHP/76000371_text"
+    ],
+    "reason": "A grand hotel survives from a distinctive period of commercial travel in this border city.",
+    "then": "Fire destroyed the first Gadsden Hotel in February 1928. The rebuilt hotel reopened in 1929 with a marble lobby stair and large stained-glass window.",
+    "now": "The rebuilt hotel is still in use on G Avenue.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/76000371_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/76000371_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://thegadsdenhotel.com/"
+      ]
+    ],
+    "aliases": [],
+    "alteration": "The original 1907 hotel burned in 1928. The surviving hotel reopened in 1929.",
+    "archival": [
+      [
+        "Exterior of the Gadsden Hotel, 2018 · Carol M. Highsmith · Library of Congress item 2018703131",
+        "https://www.loc.gov/item/2018703131/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-durango-strater-hotel",
+    "name": "Strater Hotel",
+    "place": "Durango, Colorado",
+    "region": "West",
+    "point": [
+      37.2711,
+      -107.88193
+    ],
+    "architectureType": "other",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1887–1888",
+    "construction": {
+      "completion": 1888,
+      "start": 1887
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Strater Hotel",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "699 Main Avenue",
+      "https://strater.com/"
+    ],
+    "reason": "The hotel anchors the original commercial district in southwestern Colorado.",
+    "then": "Henry Strater began the hotel in 1887. The Library of Congress dates its opening to 1888. Its Victorian brick exterior became a fixture of the mining and railroad town.",
+    "now": "The historic building remains in hotel use and hosts gatherings in its public rooms.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.loc.gov/item/2015632605/"
+      ],
+      [
+        "Historic hotel operator",
+        "https://strater.com/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.loc.gov/item/2015632605/"
+      ],
+      [
+        "Historic hotel operator",
+        "https://strater.com/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://strater.com/"
+      ]
+    ],
+    "aliases": [],
+    "archival": [
+      [
+        "Strater Hotel on Main Avenue, 2015 · Carol M. Highsmith · Library of Congress item 2015632605",
+        "https://www.loc.gov/item/2015632605/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-crater-lake-lodge",
+    "name": "Crater Lake Lodge",
+    "place": "Crater Lake, Oregon",
+    "region": "West",
+    "point": [
+      42.90984,
+      -122.14093
+    ],
+    "architectureType": "park",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1915",
+    "construction": {
+      "completion": 1915
+    },
+    "era": "Historic",
+    "status": "Rebuilt",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Crater Lake National Park",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "Rim Village, Crater Lake Lodge",
+      "https://www.nps.gov/crla/planyourvisit/lodging.htm"
+    ],
+    "reason": "The building illustrates how a historic park lodge can survive through substantial reconstruction.",
+    "then": "The original lodge opened in 1915 on the edge of the caldera. The topography dictated both its siting and the views from its rustic public rooms.",
+    "now": "The lodge operates seasonally after a major reconstruction completed in 1995. The point identifies the lodge on the caldera rim.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.nps.gov/places/crater-lake-lodge.htm"
+      ],
+      [
+        "Rim Village National Register nomination, including the reconstruction",
+        "https://npgallery.nps.gov/GetAsset/NRHP/97001155_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.nps.gov/places/crater-lake-lodge.htm"
+      ],
+      [
+        "Rim Village National Register nomination, including the reconstruction",
+        "https://npgallery.nps.gov/GetAsset/NRHP/97001155_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://explorecraterlake.com/stay-at-crater-lake/crater-lake-lodge/"
+      ]
+    ],
+    "aliases": [
+      "Rim Village Lodge"
+    ],
+    "alteration": "The 1915 lodge was substantially reconstructed in the 1990s and reopened in 1995."
+  },
+  {
+    "id": "landmark-eureka-theater",
+    "name": "Eureka Theater",
+    "place": "Eureka, California",
+    "region": "West",
+    "point": [
+      40.8007,
+      -124.1662
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1939",
+    "construction": {
+      "completion": 1939
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Eureka Theater",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "612 F Street",
+      "https://npgallery.nps.gov/GetAsset/NRHP/09001199_text"
+    ],
+    "reason": "A coastal movie palace fills a geographic gap in far northern California.",
+    "then": "William B. David designed the theatre for the late-1930s movie market. The 1939 building used streamlined forms and neon on its street front.",
+    "now": "The theatre remains on F Street, where its preservation group works on restoration and hosts events.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/09001199_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/09001199_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://theeurekatheater.org/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-raton-shuler-theater",
+    "name": "Shuler Theater",
+    "place": "Raton, New Mexico",
+    "region": "West",
+    "point": [
+      36.90297,
+      -104.43924
+    ],
+    "architectureType": "hall",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1915",
+    "construction": {
+      "completion": 1915
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Shuler Restoration Commission",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "131 North Second Street",
+      "https://shulertheater.com/"
+    ],
+    "reason": "An early municipal performance space widens coverage in northeastern New Mexico.",
+    "then": "The theatre opened April 27, 1915, with a Victorian musical comedy. It brought a dedicated public stage to the railroad town below Raton Pass.",
+    "now": "The restored theatre remains a live performance venue run by the Shuler Restoration Commission.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://shulertheater.com/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://shulertheater.com/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://shulertheater.com/"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-wallace-northern-pacific-depot",
+    "name": "Wallace Northern Pacific Depot",
+    "place": "Wallace, Idaho",
+    "region": "West",
+    "point": [
+      47.47324,
+      -115.92357
+    ],
+    "architectureType": "station",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1901",
+    "construction": {
+      "completion": 1901
+    },
+    "era": "Historic",
+    "status": "Relocated",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Northern Pacific Depot Railroad Museum",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "219 Sixth Street, relocated depot",
+      "https://visitnorthidaho.com/activity/northern-pacific-depot-railroad-museum/"
+    ],
+    "reason": "Its brick and concrete construction distinguishes it from the many wood depots built in mining towns.",
+    "then": "The Northern Pacific built the depot in 1901 as passenger and freight traffic grew in the Coeur d’Alene mining district.",
+    "now": "The depot was moved to Sixth Street and operates as the Northern Pacific Depot Railroad Museum.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/76000681_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/76000681_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://npdepot.org/"
+      ]
+    ],
+    "aliases": [],
+    "alteration": "Moved to Sixth Street to preserve the depot during construction of Interstate 90."
+  },
+  {
+    "id": "landmark-ponca-city-marland-mansion",
+    "name": "Marland Mansion",
+    "place": "Ponca City, Oklahoma",
+    "region": "South",
+    "point": [
+      36.71698,
+      -97.06065
+    ],
+    "architectureType": "museum",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1928",
+    "construction": {
+      "completion": 1928
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "City of Ponca City",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "901 Monument Road",
+      "https://npgallery.nps.gov/AssetDetail/NRIS/73001561"
+    ],
+    "reason": "The mansion adds a distinct example of oil-boom architecture outside Oklahoma’s major cities.",
+    "then": "John Duncan Forsyth designed the mansion for oil executive E. W. Marland. The building was completed in 1928 and drew on Italian Renaissance forms.",
+    "now": "The former estate is operated as a public museum by the city.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/73001561_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/73001561_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.marlandmansion.com/"
+      ]
+    ],
+    "aliases": [
+      "E. W. Marland Mansion"
+    ]
+  },
+  {
+    "id": "landmark-new-bern-us-post-office-courthouse",
+    "name": "New Bern U.S. Post Office and Courthouse",
+    "place": "New Bern, North Carolina",
+    "region": "South",
+    "point": [
+      35.10927,
+      -77.03976
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1933–1935",
+    "construction": {
+      "completion": 1935,
+      "start": 1933
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "General Services Administration",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "413 Middle Street",
+      "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-new-bern-nc"
+    ],
+    "reason": "A coordinated federal building and New Deal artwork mark New Bern’s civic center.",
+    "then": "Robert F. Smallwood designed the Georgian Revival federal building. It opened in 1935 and received courtroom murals in 1938.",
+    "now": "The large federal building remains on Middle Street. The 1897 post office at Pollock and Craven is a separate property.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-new-bern-nc"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-new-bern-nc"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/us-post-office-and-courthouse-new-bern-nc"
+      ]
+    ],
+    "aliases": []
+  },
+  {
+    "id": "landmark-dothan-federal-building-courthouse",
+    "name": "Dothan Federal Building and U.S. Courthouse",
+    "place": "Dothan, Alabama",
+    "region": "South",
+    "point": [
+      31.22545,
+      -85.39255
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1911",
+    "construction": {
+      "completion": 1911
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "U.S. District Court for the Middle District of Alabama",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "100 West Troy Street",
+      "https://www.almd.uscourts.gov/jurors/arriving-courthouse"
+    ],
+    "reason": "A monumental federal building extends coverage to Alabama’s Wiregrass region.",
+    "then": "The city’s early federal building was completed in 1911 after successive appropriations for the site and construction.",
+    "now": "The district court continues to use the building on West Troy Street.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/74000412_text"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/74000412_text"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.almd.uscourts.gov/jurors/arriving-courthouse"
+      ]
+    ],
+    "aliases": [
+      "Dothan U.S. Courthouse"
+    ]
+  },
+  {
+    "id": "landmark-texarkana-us-post-office-courthouse",
+    "name": "Texarkana U.S. Post Office and Courthouse",
+    "place": "Texarkana, Texas",
+    "region": "South",
+    "point": [
+      33.42521,
+      -94.04309
+    ],
+    "architectureType": "federal",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1933",
+    "construction": {
+      "completion": 1933
+    },
+    "era": "Historic",
+    "status": "Standing",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "U.S. District Court for the Eastern District of Texas",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Library of Congress item lists no known restrictions on publication. Item linked only. No image reproduced.",
+    "locationSource": [
+      "500 North State Line Avenue, Texas mailing address",
+      "https://www.txed.uscourts.gov/?q=location/texarkana"
+    ],
+    "reason": "A single federal building makes the boundary between the two Texarkanas visible in the city’s civic architecture.",
+    "then": "The 1933 building replaced an earlier federal building on State Line Avenue. The new building spans the Arkansas–Texas boundary.",
+    "now": "The district court still lists the historic building. The map uses one marker at the court’s Texas mailing address for the building that serves both sides of the state line.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/00000245_text"
+      ],
+      [
+        "Library of Congress documentation of the state line",
+        "https://www.loc.gov/item/2014630234/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://npgallery.nps.gov/GetAsset/NRHP/00000245_text"
+      ],
+      [
+        "Library of Congress documentation of the state line",
+        "https://www.loc.gov/item/2014630234/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.txed.uscourts.gov/?q=location/texarkana"
+      ]
+    ],
+    "aliases": [
+      "Texarkana Federal Building",
+      "Arkansas Texas state line post office"
+    ],
+    "archival": [
+      [
+        "Texarkana federal building straddling State Line Avenue, 2014 · Carol M. Highsmith · Library of Congress item 2014630234",
+        "https://www.loc.gov/item/2014630234/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-block-island-southeast-light",
+    "name": "Block Island Southeast Light",
+    "place": "New Shoreham, Rhode Island",
+    "region": "East",
+    "point": [
+      41.15337,
+      -71.55252
+    ],
+    "architectureType": "engineering",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "year": "1873",
+    "construction": {
+      "completion": 1873
+    },
+    "era": "Historic",
+    "status": "Relocated",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "Southeast Lighthouse Foundation",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Federal survey photograph. Library of Congress notes no known restrictions on U.S. Government survey images. Item linked only. No image reproduced.",
+    "locationSource": [
+      "122 Mohegan Trail, relocated tower",
+      "https://www.loc.gov/item/ri0392/"
+    ],
+    "reason": "The move preserved a major brick lighthouse on an eroding island bluff.",
+    "then": "The lighthouse was built on the Mohegan Bluffs in 1873. Its octagonal brick tower is attached to a substantial keeper’s dwelling.",
+    "now": "The light was moved inland in 1993 to protect it from erosion. The foundation maintains the lighthouse at the new location.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://www.loc.gov/item/ri0392/"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://www.loc.gov/item/ri0392/"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://southeastlighthouse.org/"
+      ]
+    ],
+    "aliases": [
+      "Block Island Southeast Lighthouse"
+    ],
+    "alteration": "Moved inland in 1993 to protect the brick tower and keeper’s house from erosion.",
+    "archival": [
+      [
+        "Lantern of Southeast Light before the move, 1988 · Martin Stupich, HAER · Library of Congress RI,5-NESH,1–11",
+        "https://www.loc.gov/pictures/item/ri0392.photos.146659p/"
+      ]
+    ]
+  },
+  {
+    "id": "landmark-cleveland-public-auditorium",
+    "name": "Cleveland Public Auditorium",
+    "place": "Cleveland, Ohio",
+    "region": "Midwest",
+    "point": [
+      41.50388,
+      -81.69321
+    ],
+    "architectureType": "fair",
+    "tier": "Landmark",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "year": "1922",
+    "construction": {
+      "completion": 1922
+    },
+    "era": "Historic",
+    "status": "Altered",
+    "statusAsOf": "2027-01-02",
+    "stewardship": "City of Cleveland",
+    "access": "Approximate public property point. Check current access with the steward.",
+    "evidenceRights": "Original factual summary and source links. No imagery reproduced.",
+    "locationSource": [
+      "500 Lakeside Avenue East",
+      "https://www.openstreetmap.org/way/131556737"
+    ],
+    "reason": "The standing auditorium demonstrates how the exposition reused permanent civic architecture alongside its temporary lakefront buildings.",
+    "then": "Public Auditorium opened in 1922 and later served the 1936–37 Great Lakes Exposition. Fair organizers adapted the second floor for a period-themed attraction.",
+    "now": "The original civic auditorium still stands on Lakeside Avenue as a venue.",
+    "sources": [
+      [
+        "Design and historical chronology",
+        "https://case.edu/ech/articles/p/public-auditorium"
+      ],
+      [
+        "Great Lakes Exposition venue history",
+        "https://case.edu/ech/articles/g/great-lakes-exposition"
+      ]
+    ],
+    "thenSources": [
+      [
+        "Design and historical chronology",
+        "https://case.edu/ech/articles/p/public-auditorium"
+      ],
+      [
+        "Great Lakes Exposition venue history",
+        "https://case.edu/ech/articles/g/great-lakes-exposition"
+      ]
+    ],
+    "nowSources": [
+      [
+        "Standing property and current context",
+        "https://www.thisiscleveland.com/locations/cleveland-public-auditorium"
+      ]
+    ],
+    "aliases": [
+      "Cleveland Public Hall",
+      "Great Lakes Exposition"
+    ],
+    "association": "Reused venue for Cleveland’s Great Lakes Exposition (1936–37)."
   }
 ]

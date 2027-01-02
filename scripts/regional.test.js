@@ -133,20 +133,23 @@ test('the state ledger matches the reviewed layers and counts the border site on
   const now = mapSites(sites, false);
   const then = mapSites(sites, true);
   assert.ok([...now, ...then].every(site => areas.has(stateOf(site))));
-  const start = now.findIndex(site => site.id === 'landmark-wilson-dam');
-  assert.equal(start, 240);
+  const start = now.findIndex(site => site.id === 'landmark-seaford-old-post-office');
+  assert.equal(start, 270);
   const pack = now.slice(start);
   for (const [, area, current, added, lost] of rows) {
     const matches = site => stateOf(site) === area;
     assert.equal(now.filter(matches).length, Number(current), area);
     assert.equal(then.filter(matches).length, Number(lost), area);
     assert.equal(pack.filter(matches).length, Number(added), area);
-    if (!['D.C.', 'Nevada–Arizona'].includes(area)) assert.ok(Number(current) >= 3, area);
+    if (!['D.C.', 'Nevada–Arizona'].includes(area)) assert.ok(Number(current) >= 4, area);
   }
   assert.equal(pack.length, 30);
-  assert.equal(rows.filter(row => +row[3] > 0).length, 30);
+  assert.equal(rows.filter(row => +row[3] > 0).length, 26);
   const previousCounts = Object.groupBy(now.slice(0, start), stateOf);
-  assert.equal(pack.filter(site => previousCounts[stateOf(site)].length === 3).length, 22);
+  for (const area of ['Delaware', 'Indiana', 'Maryland', 'Nebraska', 'Tennessee']) {
+    assert.equal(previousCounts[area].length, 3, area);
+    assert.ok(pack.some(site => stateOf(site) === area), area);
+  }
   assert.ok(pack.every(site => site.tier === 'Landmark' && site.locationBasis === 'public property point'));
 });
 
@@ -160,7 +163,7 @@ test('state shortcuts and the contiguous overview share the filtered collection'
   assert.ok(hawaii.some(site => site.id === 'landmark-iolani-palace'));
   assert.equal(new Set([...alaska, ...hawaii, ...contiguous]).size, eligible.length);
   assert.equal(alaska.length + hawaii.length + contiguous.length, eligible.length);
-  assert.deepEqual([sites.length, eligible.length, contiguous.length, alaska.length, hawaii.length], [272, 270, 262, 4, 4]);
+  assert.deepEqual([sites.length, eligible.length, contiguous.length, alaska.length, hawaii.length], [302, 300, 292, 4, 4]);
   const filtered = mapSites(searchSites('Iolani'), false);
   assert.deepEqual(filtered.filter(site => inOverviewArea(site, 'Hawaii')), filtered);
   assert.equal(filtered.filter(site => inOverviewArea(site)).length, 0);
@@ -242,7 +245,7 @@ test('Pack F separates historical construction, standing use, archival items and
 
 
 test('Pack G exposes standing fair venues and distinguishes relocation from reuse', () => {
-  const pack = mapSites(sites, false).slice(240);
+  const pack = mapSites(sites, false).slice(240, 270);
   assert.equal(pack.length, 30);
   assert.equal(new Set(pack.map(site => `${site.lat},${site.lng}`)).size, pack.length);
   for (const site of pack) {
@@ -261,4 +264,31 @@ test('Pack G exposes standing fair venues and distinguishes relocation from reus
   assert.match(palmer.association, /reused the school/);
   assert.ok(pack.includes(maine) && pack.includes(palmer));
   assert.ok(!mapSites(sites, true).some(site => pack.includes(site)));
+});
+
+
+test('Pack H separates standing exposition buildings from reused halls, relocations and the Then layer', () => {
+  const pack = mapSites(sites, false).slice(270);
+  assert.equal(pack.length, 30);
+  for (const site of pack) {
+    assert.ok(site.construction.completion >= 1870 && site.construction.completion <= 1939, site.id);
+    assert.ok(site.then.sources.length && site.now.sources.length && site.locationSource[1].startsWith('https://'), site.id);
+    assert.ok(!site.visualExhibit && !site.fairId, site.id);
+  }
+  assert.equal(pack.filter(site => site.cat === 'exposition').length, 11);
+  assert.equal(pack.filter(site => site.archival?.length).length, 7);
+  const [cunningham] = searchSites('Cunningham Hall', 'exposition');
+  assert.equal(cunningham.id, 'landmark-seattle-cunningham-hall');
+  assert.equal(cunningham.status, 'Relocated');
+  assert.match(cunningham.association, /1909/);
+  const [cleveland] = searchSites('Great Lakes Exposition', 'exposition');
+  assert.equal(cleveland.id, 'landmark-cleveland-public-auditorium');
+  assert.equal(cleveland.year, '1922');
+  assert.match(cleveland.association, /1936–37/);
+  const [texarkana] = searchSites('Texarkana U.S. Post Office');
+  assert.equal(texarkana.id, 'landmark-texarkana-us-post-office-courthouse');
+  assert.match(texarkana.then.text, /Arkansas–Texas boundary/);
+  assert.equal(mapSites(searchSites('Texarkana U.S. Post Office'), false).length, 1);
+  assert.ok(pack.includes(cunningham) && pack.includes(cleveland) && pack.includes(texarkana));
+  assert.deepEqual(mapSites(sites, true).map(site => site.id), ['stl-palace-wings']);
 });
