@@ -54,3 +54,12 @@ Starts from merged #31 at `c4ff1dacc75fa3f3e068aef920e2c833610ba1ac`. The review
 Recovery checkpoint `c465da82df64a4858f5fadc5ae4490ebc973dea0` precedes the data changes. The [coverage ledger](COVERAGE.md) records 240 Now locations and seven credited Library of Congress photo links. The original 212 records are preserved. Each new dossier lists its construction or opening, public property point and evidence for standing use. The review PR records the exact tested commit and runnable artifact.
 
 For physical iPad review, open Expositions & fairs, select California Building and Tower, and check that the linked stereograph is dated 1914 while the building dossier marks the 1915 exposition. Return to U.S. overview and confirm the selected category remains active.
+
+## Coverage Pack G
+
+This review starts from merged #32 at `46dad2830a526f455ec38c469df56cd60c8e8393`. It adds independently sourced historic architecture in geographic gaps and upgrades three Pack F stewardship links. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
+
+
+Checkpoint `e8f6de2987037e343ed3e7b5c053f211e35be3b3` is on GitHub. The [coverage ledger](COVERAGE.md) records 270 Now locations across all 50 states and D.C., including four each in Alaska and Hawaii. Eight dossiers have credited Library of Congress photographs and three existing Now citations were upgraded. Existing collection identities and map code are preserved. The review PR records the exact tested SHA and runnable artifact.
+
+For physical iPad review, choose Expositions & fairs, search for Maine State Building and open the Poland Spring pin. Check the 1893 exposition, the 1895 relocation and the c. 1906 photograph. Return to U.S. overview, open Alaska and check that Palmer Central School appears once.
