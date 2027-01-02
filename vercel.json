@@ -1,5 +1,5 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "public",
-  "git": { "deploymentEnabled": { "feature/phase-1-architecture": false, "feature/national-overview": false, "feature/coverage-pack-b": false, "feature/coverage-pack-c": false, "feature/coverage-pack-d": false, "feature/coverage-pack-e": false, "feature/coverage-pack-f": false, "feature/coverage-pack-g": false } }
+  "git": { "deploymentEnabled": { "feature/phase-1-architecture": false, "feature/national-overview": false, "feature/coverage-pack-b": false, "feature/coverage-pack-c": false, "feature/coverage-pack-d": false, "feature/coverage-pack-e": false, "feature/coverage-pack-f": false, "feature/coverage-pack-g": false, "feature/coverage-pack-h": false } }
 }

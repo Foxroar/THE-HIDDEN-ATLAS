@@ -63,3 +63,7 @@ This review starts from merged #32 at `46dad2830a526f455ec38c469df56cd60c8e8393`
 Checkpoint `e8f6de2987037e343ed3e7b5c053f211e35be3b3` is on GitHub. The [coverage ledger](COVERAGE.md) records 270 Now locations across all 50 states and D.C., including four each in Alaska and Hawaii. Eight dossiers have credited Library of Congress photographs and three existing Now citations were upgraded. Existing collection identities and map code are preserved. The review PR records the exact tested SHA and runnable artifact.
 
 For physical iPad review, choose Expositions & fairs, search for Maine State Building and open the Poland Spring pin. Check the 1893 exposition, the 1895 relocation and the c. 1906 photograph. Return to U.S. overview, open Alaska and check that Palmer Central School appears once.
+
+## Coverage Pack H
+
+The review starts from merged #33 at `87a0ac0a9282d4196843e8b2ccfd99260c4c9be8`. It targets 300 standing landmarks, emphasizing verified exposition architecture and geographic gaps. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
