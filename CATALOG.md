@@ -6,6 +6,22 @@ The visitor map, search, and Surprise me use the reviewed records in `collection
 
 Review each candidate against the three public collections. Record the evidence for its original use and present condition, link exposition structures to their fair, and label structures Standing, Altered, Relocated, Rebuilt, Demolished, or Unverified. An unresolved structure needs a specific sourced question about its date, builder, or original use. Missing dates, façade details, and imported tags are insufficient. Ordinary churches and private homes require a documented collection tie. Omit all street addresses and exact coordinates for private homes from the reviewed data, including free-text claims and aliases. A private home with a documented tie can appear as a dossier without a pin. Demolished pins appear when visitors switch to the Then layer. Their dossiers are also available from linked fair records.
 
+## Regional discovery pilot
+
+Run `python3 scripts/scout-regions.py > candidates.csv` to rank name matches inside the snapshot’s spatial index. The three bounding boxes yield 296 research leads (90 Chicago, 93 St. Louis, 113 Kansas City). The queue contains false positives such as service stations. Candidate rows never feed a visitor endpoint.
+
+The hand-reviewed [manifest](regional/review.json) adds 55 distinct structures to the original 14 default pins. Chicago contributes 40, St. Louis 9 and Kansas City 6 including the Linn County corridor. Each card has a public property point, stable source identifier, construction or opening evidence, and architectural use. The public build rounds pilot coordinates to four decimal places. A point identifies the property, including the centre of an identified public complex, and conveys no access permission. The build rejects malformed approvals and duplicates. The operator reviews identity before cross-referencing two inventories. Chicago and Kansas City Union Station retain separate IDs. St. Louis Union Station and its train shed count as one location in this pilot.
+
+All 55 have evidence of identity and period. Only the two Kansas City museum/station cards make affirmative claims about later condition. The remaining 53 are marked Unverified pending a present-condition source. This pilot reviews pre-1970 fabric. A register listing, marker coordinate or an institution’s founding date cannot supply construction evidence. Private residences, withheld archaeological points, speculative identifications and later replacement buildings stay outside this manifest.
+
+Chicago’s public landmark inventory supplies the municipal record ID, construction period, architect credit, designation and property point. Secondary historical accounts for the two Missouri corridors are linked on the cards alongside the archival record. The St. Louis Public Radio project supplied historical notes only. No coordinates were taken from its art installations. These are factual transcriptions and brief editorial summaries. The pilot does not republish source images or the underlying external tables.
+
+- [Chicago landmark inventory](https://data.cityofchicago.org/resource/tdab-kixi.json) and [frozen inventory extract](https://github.com/liliana-ilut/chicago-landmarks/blob/e5f2511f628d532d3d0a6038b8927e8b91feded0/.ipynb_checkpoints/chicago_landmarks-checkpoint.csv)
+- National Register nomination identifiers and supplemental NPS public boundary centres cross-checked with [National Register Open Data by Gobig2026, CC BY 4.0](https://github.com/Gobig2026/national-register-open-data). Pilot points are rounded and selection is editorial.
+- [St. Louis Public Radio historical notes](https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv)
+
+The static build indexes only eligible map records by zoom. The active bounds, subject, notebook and Then selection are applied to the same IDs used for cluster counts and drill-down. Coincident locations can be selected individually from the cluster. The SVG fallback provides the same member list when Leaflet is unavailable.
+
 ## Fairs research queue
 
 The St. Louis dossier is the first published milestone. These candidates remain research leads until their structures, present condition, and location are documented.

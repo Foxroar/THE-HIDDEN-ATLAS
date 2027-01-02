@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "chicago-landmark-12",
+    "name": "Machinery Hall at Illinois Institute of Technology",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "school",
+    "year": "1901",
+    "then": "The city’s landmark inventory dates the start of construction to 1901. Its architect credit reads “Patton, Fisher & Miller”.",
+    "now": "Chicago recorded landmark designation in 2004. Current physical condition is unverified.",
+    "point": [
+      41.8352,
+      -87.6292
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 12",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+12"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic school architecture"
+  },
+  {
+    "id": "chicago-landmark-13",
+    "name": "Main Building at Illinois Institute of Technology",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "school",
+    "year": "1891",
+    "then": "The city’s landmark inventory dates the start of construction to 1891. Its architect credit reads “Patton & Fisher”.",
+    "now": "Chicago recorded landmark designation in 2004. Current physical condition is unverified.",
+    "point": [
+      41.8337,
+      -87.6292
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 13",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+13"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic school architecture"
+  },
+  {
+    "id": "nrhp-11000031",
+    "name": "Carl Schurz High School",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "school",
+    "year": "1910",
+    "then": "The city’s landmark inventory dates the start of construction to 1910. Its architect credit reads “Dwight H. Perkins”.",
+    "now": "Chicago recorded landmark designation in 1979. Current physical condition is unverified.",
+    "point": [
+      41.9473,
+      -87.7356
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-180",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-180"
+      ],
+      [
+        "National Register · 11000031",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/11000031"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic school architecture"
+  },
+  {
+    "id": "chicago-landmark-296",
+    "name": "Robert Lindblom Technical High School building",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "school",
+    "year": "1917",
+    "then": "The city’s landmark inventory dates the start of construction to 1917. Its architect credit reads “Arthur F. Hussander”.",
+    "now": "Chicago recorded landmark designation in 2010. Current physical condition is unverified.",
+    "point": [
+      41.7821,
+      -87.6722
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-296",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-296"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic school architecture"
+  },
+  {
+    "id": "chicago-landmark-22",
+    "name": "Wendell Phillips High School",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "school",
+    "year": "1904",
+    "then": "The city’s landmark inventory dates the start of construction to 1904. Its architect credit reads “William Bryce Mundie”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.8248,
+      -87.6198
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 22",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+22"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic school architecture"
+  },
+  {
+    "id": "nrhp-01001049",
+    "name": "Crown Hall",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "school",
+    "year": "1950",
+    "then": "The city’s landmark inventory dates the start of construction to 1950. Its architect credit reads “Ludwig Mies van der Rohe”.",
+    "now": "Chicago recorded landmark designation in 1997. Current physical condition is unverified.",
+    "point": [
+      41.8332,
+      -87.6273
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 29",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+29"
+      ],
+      [
+        "National Register · 01001049",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/01001049"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic school architecture"
+  },
+  {
+    "id": "nrhp-80001348",
+    "name": "Mundelein College Skyscraper Building",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "school",
+    "year": "1930",
+    "then": "The city’s landmark inventory dates the start of construction to 1930. Its architect credit reads “Joseph W McCarthy”.",
+    "now": "Chicago recorded landmark designation in 2006. Current physical condition is unverified.",
+    "point": [
+      41.9987,
+      -87.6566
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 36",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+36"
+      ],
+      [
+        "National Register · 80001348",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/80001348"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic school architecture"
+  },
+  {
+    "id": "chicago-landmark-71",
+    "name": "City Hall-County Building",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "municipal building",
+    "year": "1905",
+    "then": "The city’s landmark inventory dates the start of construction to 1905. Its architect credit reads “Holabird and Roche”.",
+    "now": "Chicago recorded landmark designation in 1982. Current physical condition is unverified.",
+    "point": [
+      41.8838,
+      -87.6317
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 71",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+71"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "chicago-landmark-234",
+    "name": "Engine Company 5, Truck 2",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "municipal building",
+    "year": "1928",
+    "then": "The city’s landmark inventory dates the start of construction to 1928. Its architect credit reads “Alfred S. Alschulter”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.8772,
+      -87.6443
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-234",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-234"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "chicago-landmark-237",
+    "name": "Engine Company 65, Truck 52",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "municipal building",
+    "year": "1929",
+    "then": "The city’s landmark inventory dates the start of construction to 1929. Its architect credit reads “Paul Gerhardt, Jr.”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.8037,
+      -87.7354
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-237",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-237"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "chicago-landmark-238",
+    "name": "Engine Company 84, Truck 51",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "municipal building",
+    "year": "1929",
+    "then": "The city’s landmark inventory dates the start of construction to 1929. Its architect credit reads “Paul Gerhardt, Jr.”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.7813,
+      -87.6464
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-238",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-238"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "chicago-landmark-231",
+    "name": "Engine Company 78",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "municipal building",
+    "year": "1915",
+    "then": "The city’s landmark inventory dates the start of construction to 1915. Its architect credit reads “Charles W. Kallal”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.9493,
+      -87.6566
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-231",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-231"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "chicago-landmark-233",
+    "name": "Engine Company 45, Truck 15",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "municipal building",
+    "year": "1928",
+    "then": "The city’s landmark inventory dates the start of construction to 1928. Its architect credit reads “Argyle E. Robinson”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.8112,
+      -87.607
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-233",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-233"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "chicago-landmark-232",
+    "name": "Engine Company 61",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "municipal building",
+    "year": "1927",
+    "then": "The city’s landmark inventory dates the start of construction to 1927. Its architect credit reads “Charles W. Kallal”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.7967,
+      -87.6237
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-232",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-232"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "chicago-landmark-235",
+    "name": "Engine Company 59, Truck 47",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "municipal building",
+    "year": "1928",
+    "then": "The city’s landmark inventory dates the start of construction to 1928. Its architect credit reads “Argyle E. Robinson”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.9857,
+      -87.664
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-235",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-235"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "chicago-landmark-236",
+    "name": "Engine Company 129, Truck 50",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "municipal building",
+    "year": "1928",
+    "then": "The city’s landmark inventory dates the start of construction to 1928. Its architect credit reads “Argyle E. Robinson”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.746,
+      -87.6637
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-236",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-236"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "chicago-landmark-33",
+    "name": "Calumet Park Fieldhouse",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "public park building",
+    "year": "1922",
+    "then": "The city’s landmark inventory dates the start of construction to 1922. Its architect credit reads “South Park Commission Architects”.",
+    "now": "Chicago recorded landmark designation in 2006. Current physical condition is unverified.",
+    "point": [
+      41.7177,
+      -87.5306
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 33",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+33"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic public park building architecture"
+  },
+  {
+    "id": "nrhp-86003154",
+    "name": "South Pond Refectory and Comfort Station",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "public park building",
+    "year": "1908",
+    "then": "The city’s landmark inventory dates the start of construction to 1908. Its architect credit reads “S Pond:Perkins&Hamilton Comfort:Joseph L Silsbee”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.9191,
+      -87.634
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-189",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-189"
+      ],
+      [
+        "National Register · 86003154",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/86003154"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic public park building architecture"
+  },
+  {
+    "id": "chicago-landmark-15",
+    "name": "Lion House - Lincoln Park Zoo",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "public park building",
+    "year": "1912",
+    "then": "The city’s landmark inventory dates the start of construction to 1912. Its architect credit reads “Perkins, Fellows & Hamilton”.",
+    "now": "Chicago recorded landmark designation in 2005. Current physical condition is unverified.",
+    "point": [
+      41.9213,
+      -87.6333
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 15",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+15"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic public park building architecture"
+  },
+  {
+    "id": "chicago-landmark-116",
+    "name": "Humboldt Park Boathouse Pavilion",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "public park building",
+    "year": "1907",
+    "then": "The city’s landmark inventory dates the start of construction to 1907. Its architect credit reads “Richard E. Schmidt,Garden & Martin w/ Jens Jenson”.",
+    "now": "Chicago recorded landmark designation in 1996. Current physical condition is unverified.",
+    "point": [
+      41.9056,
+      -87.7008
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-116",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-116"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic public park building architecture"
+  },
+  {
+    "id": "nrhp-74000755",
+    "name": "Shedd Park Fieldhouse",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "public park building",
+    "year": "1916",
+    "then": "The city’s landmark inventory dates the start of construction to 1916. Its architect credit reads “William Drummond”.",
+    "now": "Chicago recorded landmark designation in 2004. Current physical condition is unverified.",
+    "point": [
+      41.8502,
+      -87.7171
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 05",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+05"
+      ],
+      [
+        "National Register · 74000755",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/74000755"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic public park building architecture"
+  },
+  {
+    "id": "nrhp-81000217",
+    "name": "Pulaski Park Fieldhouse",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "public park building",
+    "year": "1912",
+    "then": "The city’s landmark inventory dates the start of construction to 1912. Its architect credit reads “William Carbys Zimmerman”.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.9065,
+      -87.6633
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-168",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-168"
+      ],
+      [
+        "National Register · 81000217",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/81000217"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic public park building architecture"
+  },
+  {
+    "id": "chicago-landmark-222",
+    "name": "63rd Street Bathing Pavilion",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "public park building",
+    "year": "1919",
+    "then": "The city’s landmark inventory dates the start of construction to 1919. Its architect credit reads “South Park Commission Architects”.",
+    "now": "Chicago recorded landmark designation in 2004. Current physical condition is unverified.",
+    "point": [
+      41.7814,
+      -87.5737
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-222",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-222"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic public park building architecture"
+  },
+  {
+    "id": "chicago-landmark-120",
+    "name": "Indian Boundary Park Fieldhouse",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "public park building",
+    "year": "1929",
+    "then": "The city’s landmark inventory dates the start of construction to 1929. Its architect credit reads “Clarence Hatzfeld”.",
+    "now": "Chicago recorded landmark designation in 2005. Current physical condition is unverified.",
+    "point": [
+      42.0089,
+      -87.6926
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-120",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-120"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic public park building architecture"
+  },
+  {
+    "id": "chicago-landmark-96",
+    "name": "Former Chicago Historical Society Building",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "museum",
+    "year": "1892",
+    "then": "The city’s landmark inventory dates the start of construction to 1892. Its architect credit reads “Henry Ives Cobb”.",
+    "now": "Chicago recorded landmark designation in 1997. Current physical condition is unverified.",
+    "point": [
+      41.8935,
+      -87.6301
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 96",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+96"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic museum architecture"
+  },
+  {
+    "id": "nrhp-72001565",
+    "name": "Museum of Science and Industry",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "museum",
+    "year": "1891",
+    "then": "The city’s landmark inventory dates the start of construction to 1891. Its architect credit reads “Charles B. Atwood”.",
+    "now": "Chicago recorded landmark designation in 1995. Current physical condition is unverified.",
+    "point": [
+      41.7905,
+      -87.5829
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 27",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+27"
+      ],
+      [
+        "National Register · 72001565",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/72001565"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic museum architecture"
+  },
+  {
+    "id": "nrhp-72000449",
+    "name": "Chicago Public Library/Cultural Center",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "library",
+    "year": "1897",
+    "then": "The city’s landmark inventory dates the start of construction to 1897. Its architect credit reads “Shepley, Rutan and Coolidge”.",
+    "now": "Chicago recorded landmark designation in 1976. Current physical condition is unverified.",
+    "point": [
+      41.8839,
+      -87.625
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 68",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+68"
+      ],
+      [
+        "National Register · 72000449",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/72000449"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic library architecture"
+  },
+  {
+    "id": "chicago-landmark-297",
+    "name": "Blackstone Library",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "library",
+    "year": "1904",
+    "then": "The city’s landmark inventory dates the start of construction to 1904. Its architect credit reads “Solon Spencer Beman”.",
+    "now": "Chicago recorded landmark designation in 2011. Current physical condition is unverified.",
+    "point": [
+      41.8058,
+      -87.5903
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-297",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-297"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic library architecture"
+  },
+  {
+    "id": "chicago-landmark-288",
+    "name": "George Cleveland Hall Branch Library",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "library",
+    "year": "1931",
+    "then": "The city’s landmark inventory dates the start of construction to 1931. Its architect credit reads “Charles Hodgdon”.",
+    "now": "Chicago recorded landmark designation in 2010. Current physical condition is unverified.",
+    "point": [
+      41.8071,
+      -87.6223
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-288",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-288"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic library architecture"
+  },
+  {
+    "id": "nrhp-76000688",
+    "name": "Dearborn Street Station",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "station",
+    "year": "1885",
+    "then": "The city’s landmark inventory dates the start of construction to 1885. Its architect credit reads “Cyrus L. W. Eidlitz”.",
+    "now": "Chicago recorded landmark designation in 1982. Current physical condition is unverified.",
+    "point": [
+      41.8717,
+      -87.6291
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 79",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+79"
+      ],
+      [
+        "National Register · 76000688",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/76000688"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic station architecture"
+  },
+  {
+    "id": "chicago-landmark-99",
+    "name": "Garfield Boulevard \"L\" Station and Overpass",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "station",
+    "year": "1892",
+    "then": "The city’s landmark inventory dates the start of construction to 1892. Its architect credit reads “Myron Church”.",
+    "now": "Chicago recorded landmark designation in 2001. Current physical condition is unverified.",
+    "point": [
+      41.7937,
+      -87.6183
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 99",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+99"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic station architecture"
+  },
+  {
+    "id": "chicago-landmark-200",
+    "name": "Union Station",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "station",
+    "year": "1913",
+    "then": "The city’s landmark inventory dates the start of construction to 1913. Its architect credit reads “Graham, Anderson, Probst & White”.",
+    "now": "Chicago recorded landmark designation in 2002. Current physical condition is unverified.",
+    "point": [
+      41.8787,
+      -87.6404
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-200",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-200"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic station architecture"
+  },
+  {
+    "id": "chicago-landmark-76",
+    "name": "Cortland Street Drawbridge",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "engineering",
+    "year": "1902",
+    "then": "The city’s landmark inventory dates the start of construction to 1902. Its architect credit reads “John Ernst Ericson. Bridgehse reconst. 1982”.",
+    "now": "Chicago recorded landmark designation in 1991. Current physical condition is unverified.",
+    "point": [
+      41.9169,
+      -87.6643
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 76",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+76"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "chicago-landmark-220",
+    "name": "Michigan Avenue Bridge and Wacker Dr Esplanade",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "engineering",
+    "year": "1920",
+    "then": "The city’s landmark inventory dates the start of construction to 1920. Its architect credit reads “Bridge & Bridge Hses:1920:E. Bennett”.",
+    "now": "Chicago recorded landmark designation in 1991. Current physical condition is unverified.",
+    "point": [
+      41.8886,
+      -87.6248
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-220",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-220"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "nrhp-84000986",
+    "name": "Chicago Harbor Lighthouse",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "engineering",
+    "year": "1893",
+    "then": "The city’s landmark inventory dates the start of construction to 1893.",
+    "now": "Chicago recorded landmark designation in 2003. Current physical condition is unverified.",
+    "point": [
+      41.8893,
+      -87.5904
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 19",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+19"
+      ],
+      [
+        "National Register · 84000986",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/84000986"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "chicago-landmark-150",
+    "name": "Navy Pier (Headhouse and East End Building)",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "engineering",
+    "year": "1916",
+    "then": "The city’s landmark inventory dates the start of construction to 1916. Its architect credit reads “Charles Summer Frost”.",
+    "now": "Chicago recorded landmark designation in 1977. Current physical condition is unverified.",
+    "point": [
+      41.8917,
+      -87.6047
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-150",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-150"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "chicago-landmark-16",
+    "name": "Chicago & North Western Railway Powerhouse",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "engineering",
+    "year": "1909",
+    "then": "The city’s landmark inventory dates the start of construction to 1909. Its architect credit reads “Frost & Granger”.",
+    "now": "Chicago recorded landmark designation in 2006. Current physical condition is unverified.",
+    "point": [
+      41.8862,
+      -87.6409
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 16",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+16"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "chicago-landmark-133",
+    "name": "LaSalle Street Cable Car Powerhouse",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "engineering",
+    "year": "1887",
+    "then": "The city’s landmark inventory dates the start of construction to 1887. Its architect credit reads “North Chicago Street Railroad Co.”.",
+    "now": "Chicago recorded landmark designation in 2001. Current physical condition is unverified.",
+    "point": [
+      41.891,
+      -87.633
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L-133",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-133"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "chicago-landmark-58",
+    "name": "Clarence Buckingham Memorial Fountain and Garden",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "engineering",
+    "year": "1927",
+    "then": "The city’s landmark inventory dates the start of construction to 1927. Its architect credit reads “Bennett, Parsons & Frost with Jacques Lambert”.",
+    "now": "Chicago recorded landmark designation in 2000. Current physical condition is unverified.",
+    "point": [
+      41.8758,
+      -87.619
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 58",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+58"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "nrhp-84000281",
+    "name": "Courthouse Place",
+    "place": "Chicago, Illinois",
+    "region": "Chicago",
+    "use": "courthouse",
+    "year": "1893",
+    "then": "The city’s landmark inventory dates the start of construction to 1893. Its architect credit reads “Otto H. Matz”.",
+    "now": "Chicago recorded landmark designation in 1993. Current physical condition is unverified.",
+    "point": [
+      41.8903,
+      -87.6301
+    ],
+    "sources": [
+      [
+        "City of Chicago · landmark L- 77",
+        "https://data.cityofchicago.org/resource/tdab-kixi.json?id=L-+77"
+      ],
+      [
+        "National Register · 84000281",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/84000281"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic courthouse architecture"
+  },
+  {
+    "id": "nrhp-66000946",
+    "name": "Eads Bridge",
+    "place": "St. Louis, Missouri",
+    "region": "St. Louis",
+    "use": "engineering",
+    "year": "Opened 1874",
+    "then": "Eads Bridge opened over the Mississippi River in 1874.",
+    "now": "The National Register identifies this property in St. Louis. Its present physical condition is unverified.",
+    "point": [
+      38.6283,
+      -90.1715
+    ],
+    "sources": [
+      [
+        "National Register nomination · 66000946",
+        "https://catalog.archives.gov/id/28891650"
+      ],
+      [
+        "St. Louis Public Radio · local history inventory",
+        "https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "nrhp-70000888",
+    "name": "St. Louis Union Station",
+    "place": "St. Louis, Missouri",
+    "region": "St. Louis",
+    "use": "station",
+    "year": "Opened 1894",
+    "then": "Union Station opened as a passenger rail terminal in 1894.",
+    "now": "The National Register identifies this property in St. Louis. Its present physical condition is unverified.",
+    "point": [
+      38.6284,
+      -90.2084
+    ],
+    "sources": [
+      [
+        "National Register nomination · 70000888",
+        "https://catalog.archives.gov/id/63820903"
+      ],
+      [
+        "St. Louis Public Radio · local history inventory",
+        "https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "reason": "Documented historic station architecture"
+  },
+  {
+    "id": "nrhp-85001476",
+    "name": "Kirkwood Missouri Pacific Depot",
+    "place": "Kirkwood, Missouri",
+    "region": "St. Louis",
+    "use": "station",
+    "year": "1893",
+    "then": "The Missouri Pacific Railroad built the Kirkwood depot in 1893.",
+    "now": "The National Register identifies this property in Kirkwood. Its present physical condition is unverified.",
+    "point": [
+      38.5818,
+      -90.4082
+    ],
+    "sources": [
+      [
+        "National Register nomination · 85001476",
+        "https://catalog.archives.gov/id/63820404"
+      ],
+      [
+        "St. Louis Public Radio · local history inventory",
+        "https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic station architecture"
+  },
+  {
+    "id": "nrhp-72001555",
+    "name": "Compton Hill Water Tower",
+    "place": "St. Louis, Missouri",
+    "region": "St. Louis",
+    "use": "engineering",
+    "year": "1898",
+    "then": "The Compton Hill tower enclosed a waterworks standpipe built in 1898.",
+    "now": "The National Register identifies this property in St. Louis. Its present physical condition is unverified.",
+    "point": [
+      38.6142,
+      -90.2387
+    ],
+    "sources": [
+      [
+        "National Register nomination · 72001555",
+        "https://catalog.archives.gov/id/63820815"
+      ],
+      [
+        "St. Louis Public Radio · local history inventory",
+        "https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "nrhp-86001008",
+    "name": "Jersey County Courthouse",
+    "place": "Jerseyville, Illinois",
+    "region": "St. Louis",
+    "use": "courthouse",
+    "year": "1893",
+    "then": "Jersey County built its courthouse in 1893.",
+    "now": "The National Register identifies this property in Jerseyville. Its present physical condition is unverified.",
+    "point": [
+      39.1189,
+      -90.3291
+    ],
+    "sources": [
+      [
+        "National Register nomination · 86001008",
+        "https://catalog.archives.gov/id/28893057"
+      ],
+      [
+        "St. Louis Public Radio · local history inventory",
+        "https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic courthouse architecture"
+  },
+  {
+    "id": "nrhp-95000991",
+    "name": "Greenville Public Library",
+    "place": "Greenville, Illinois",
+    "region": "St. Louis",
+    "use": "library",
+    "year": "1905",
+    "then": "Greenville’s Carnegie public library was completed in 1905.",
+    "now": "The National Register identifies this property in Greenville. Its present physical condition is unverified.",
+    "point": [
+      38.8918,
+      -89.4159
+    ],
+    "sources": [
+      [
+        "National Register nomination · 95000991",
+        "https://catalog.archives.gov/id/28890723"
+      ],
+      [
+        "St. Louis Public Radio · local history inventory",
+        "https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic library architecture"
+  },
+  {
+    "id": "nrhp-00000147",
+    "name": "Jewel Box",
+    "place": "St. Louis, Missouri",
+    "region": "St. Louis",
+    "use": "public park building",
+    "year": "Opened 1936",
+    "then": "The Jewel Box opened in Forest Park in 1936.",
+    "now": "The National Register identifies this property in St. Louis. Its present physical condition is unverified.",
+    "point": [
+      38.6359,
+      -90.2792
+    ],
+    "sources": [
+      [
+        "National Register nomination · 00000147",
+        "https://catalog.archives.gov/id/63820471"
+      ],
+      [
+        "St. Louis Public Radio · local history inventory",
+        "https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "reason": "Documented historic public park building architecture"
+  },
+  {
+    "id": "nrhp-00000016",
+    "name": "Kiel Opera House",
+    "place": "St. Louis, Missouri",
+    "region": "St. Louis",
+    "use": "cultural hall",
+    "year": "Opened 1934",
+    "then": "The Kiel Opera House opened as a performance hall in 1934.",
+    "now": "The National Register identifies this property in St. Louis. Its present physical condition is unverified.",
+    "point": [
+      38.6294,
+      -90.2023
+    ],
+    "sources": [
+      [
+        "National Register nomination · 00000016",
+        "https://catalog.archives.gov/id/63821109"
+      ],
+      [
+        "St. Louis Public Radio · local history inventory",
+        "https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "reason": "Documented historic cultural hall architecture"
+  },
+  {
+    "id": "nrhp-79003206",
+    "name": "The Lyceum",
+    "place": "Manchester, Missouri",
+    "region": "St. Louis",
+    "use": "municipal building",
+    "year": "1894",
+    "then": "The Manchester Lyceum was built in 1894. The local inventory records its later use as city hall.",
+    "now": "The National Register identifies this property in Manchester. Its present physical condition is unverified.",
+    "point": [
+      38.5926,
+      -90.5104
+    ],
+    "sources": [
+      [
+        "National Register nomination · 79003206",
+        "https://catalog.archives.gov/id/63820402"
+      ],
+      [
+        "St. Louis Public Radio · local history inventory",
+        "https://github.com/stlpublicradio/dailygraphics-archive-2014/blob/a354b58428615845adbd991a01067ae024f28275/stl-250-cakes-map/cakes.csv"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "nrhp-00001148",
+    "name": "Liberty Memorial",
+    "place": "Kansas City, Missouri",
+    "region": "Kansas City",
+    "use": "museum",
+    "year": "Opened 1926",
+    "then": "The Liberty Memorial museum opened in 1926. Congress designated it the national World War I museum in 2004.",
+    "now": "The expanded museum reopened in 2006. It interprets World War I at the memorial.",
+    "point": [
+      39.0803,
+      -94.586
+    ],
+    "sources": [
+      [
+        "National Register nomination · 00001148",
+        "https://catalog.archives.gov/id/63819276"
+      ],
+      [
+        "Historical account · Liberty Memorial",
+        "https://en.wikipedia.org/wiki/Liberty_Memorial"
+      ],
+      [
+        "National WWI Museum and Memorial · history",
+        "https://www.theworldwar.org/about-us"
+      ]
+    ],
+    "status": "Altered",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "reason": "Documented historic museum architecture"
+  },
+  {
+    "id": "nrhp-72000719",
+    "name": "Union Station",
+    "place": "Kansas City, Missouri",
+    "region": "Kansas City",
+    "use": "station",
+    "year": "Opened 1914",
+    "then": "Kansas City’s Union Station opened to rail passengers in 1914.",
+    "now": "Union Station Kansas City operates the restored station as a civic and cultural venue.",
+    "point": [
+      39.0852,
+      -94.5855
+    ],
+    "sources": [
+      [
+        "National Register nomination · 72000719",
+        "https://catalog.archives.gov/id/63819327"
+      ],
+      [
+        "Union Station Kansas City · building history",
+        "https://unionstation.org/about/"
+      ]
+    ],
+    "status": "Altered",
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "opening",
+    "reason": "Documented historic station architecture"
+  },
+  {
+    "id": "nrhp-74000842",
+    "name": "Linn County Courthouse",
+    "place": "Mound City, Kansas",
+    "region": "Kansas City",
+    "use": "courthouse",
+    "year": "1885",
+    "then": "George Ropes designed this red-brick county courthouse with a limestone foundation. It was built in 1885.",
+    "now": "The National Register identifies this property in Mound City. Its present physical condition is unverified.",
+    "point": [
+      38.1421,
+      -94.8105
+    ],
+    "sources": [
+      [
+        "National Register nomination · 74000842",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/74000842"
+      ],
+      [
+        "Historical account · Linn County Courthouse (Mound City, Kansas)",
+        "https://en.wikipedia.org/wiki/Linn_County_Courthouse_%28Mound_City%2C_Kansas%29"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic courthouse architecture"
+  },
+  {
+    "id": "nrhp-78001285",
+    "name": "Old Linn County Jail",
+    "place": "Mound City, Kansas",
+    "region": "Kansas City",
+    "use": "municipal building",
+    "year": "1867–68",
+    "then": "Built as the county jail in 1867–68, this building became Mound City’s city hall in 1903.",
+    "now": "The National Register identifies this property in Mound City. Its present physical condition is unverified.",
+    "point": [
+      38.1429,
+      -94.8105
+    ],
+    "sources": [
+      [
+        "National Register nomination · 78001285",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/78001285"
+      ],
+      [
+        "Historical account · Old Linn County Jail",
+        "https://en.wikipedia.org/wiki/Old_Linn_County_Jail"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic municipal building architecture"
+  },
+  {
+    "id": "nrhp-85001430",
+    "name": "Landers Creek Bridge",
+    "place": "Goodrich, Kansas",
+    "region": "Kansas City",
+    "use": "engineering",
+    "year": "1917",
+    "then": "Built in 1917, the five-arch Landers Creek crossing combined stone arch blocks with concrete piers.",
+    "now": "The National Register identifies this property in Goodrich. Its present physical condition is unverified.",
+    "point": [
+      38.2806,
+      -94.9918
+    ],
+    "sources": [
+      [
+        "National Register nomination · 85001430",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/85001430"
+      ],
+      [
+        "Historical account · Landers Creek Bridge",
+        "https://en.wikipedia.org/wiki/Landers_Creek_Bridge"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic engineering architecture"
+  },
+  {
+    "id": "nrhp-08000610",
+    "name": "Prescott Rural High School",
+    "place": "Prescott, Kansas",
+    "region": "Kansas City",
+    "use": "school",
+    "year": "1924",
+    "then": "Ray L. Gamble designed Prescott’s rural high school, built in 1924 and expanded around 1950 and 1961.",
+    "now": "The National Register identifies this property in Prescott. Its present physical condition is unverified.",
+    "point": [
+      38.0646,
+      -94.7001
+    ],
+    "sources": [
+      [
+        "National Register nomination · 08000610",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/08000610"
+      ],
+      [
+        "Historical account · Prescott Rural High School",
+        "https://en.wikipedia.org/wiki/Prescott_Rural_High_School"
+      ]
+    ],
+    "approved": true,
+    "locationBasis": "public property point",
+    "dateBasis": "construction",
+    "reason": "Documented historic school architecture"
+  }
+]
