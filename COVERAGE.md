@@ -1,69 +1,77 @@
 # National coverage ledger
 
-Coverage Pack G adds 30 standing historic structures across 30 states. The collection now holds 272 records, with 270 Now locations, one Then-only location and one searchable fair event. The contiguous overview frames 262 locations. Alaska and Hawaii each have four locations in their state views.
+Coverage Pack H adds 30 standing historic structures across 26 states. The collection now holds 302 records, with 300 Now locations, one Then-only location and one searchable fair event. The contiguous overview frames 292 locations. Alaska and Hawaii each have four locations in their state views.
 
 ## Review ledger
 
-All 50 states have at least three standalone locations. The single shared Hoover Dam record still has its own Nevada–Arizona row. The Added column records Pack G. Census regions describe coverage independently of the original collection search tags.
+All 50 states have at least four standalone locations. D.C. has three. Hoover Dam retains its Nevada–Arizona row. The Texarkana post office and courthouse spans two states and is counted once under its current Texas court mailing address. The Added column records Pack H. Census regions describe coverage independently of the original collection search tags.
 
 | State or area | Census region | Now | Added | Then |
 |---|---|---:|---:|---:|
-| Alabama | South | 4 | 1 | 0 |
-| Alaska | West | 4 | 1 | 0 |
-| Arizona | West | 6 | 0 | 0 |
-| Arkansas | South | 4 | 1 | 0 |
-| California | West | 6 | 0 | 0 |
-| Colorado | West | 4 | 0 | 0 |
-| Connecticut | Northeast | 4 | 1 | 0 |
+| Alabama | South | 5 | 1 | 0 |
+| Alaska | West | 4 | 0 | 0 |
+| Arizona | West | 7 | 1 | 0 |
+| Arkansas | South | 4 | 0 | 0 |
+| California | West | 7 | 1 | 0 |
+| Colorado | West | 5 | 1 | 0 |
+| Connecticut | Northeast | 4 | 0 | 0 |
 | D.C. | South | 3 | 0 | 0 |
-| Delaware | South | 3 | 0 | 0 |
+| Delaware | South | 4 | 1 | 0 |
 | Florida | South | 5 | 0 | 0 |
 | Georgia | South | 5 | 0 | 0 |
-| Hawaii | West | 4 | 1 | 0 |
-| Idaho | West | 4 | 1 | 0 |
+| Hawaii | West | 4 | 0 | 0 |
+| Idaho | West | 5 | 1 | 0 |
 | Illinois | Midwest | 42 | 0 | 0 |
-| Indiana | Midwest | 3 | 0 | 0 |
-| Iowa | Midwest | 4 | 1 | 0 |
-| Kansas | Midwest | 8 | 1 | 0 |
-| Kentucky | South | 4 | 1 | 0 |
-| Louisiana | South | 5 | 1 | 0 |
-| Maine | Northeast | 4 | 1 | 0 |
-| Maryland | South | 3 | 0 | 0 |
-| Massachusetts | Northeast | 4 | 1 | 0 |
+| Indiana | Midwest | 5 | 2 | 0 |
+| Iowa | Midwest | 5 | 1 | 0 |
+| Kansas | Midwest | 9 | 1 | 0 |
+| Kentucky | South | 4 | 0 | 0 |
+| Louisiana | South | 6 | 1 | 0 |
+| Maine | Northeast | 4 | 0 | 0 |
+| Maryland | South | 4 | 1 | 0 |
+| Massachusetts | Northeast | 4 | 0 | 0 |
 | Michigan | Midwest | 5 | 0 | 0 |
 | Minnesota | Midwest | 5 | 0 | 0 |
 | Mississippi | South | 4 | 0 | 0 |
 | Missouri | Midwest | 12 | 0 | 1 |
-| Montana | West | 5 | 1 | 0 |
-| Nebraska | Midwest | 3 | 0 | 0 |
+| Montana | West | 5 | 0 | 0 |
+| Nebraska | Midwest | 4 | 1 | 0 |
 | Nevada | West | 5 | 0 | 0 |
 | Nevada–Arizona | West | 1 | 0 | 0 |
-| New Hampshire | Northeast | 4 | 1 | 0 |
-| New Jersey | Northeast | 4 | 1 | 0 |
-| New Mexico | West | 4 | 1 | 0 |
-| New York | Northeast | 8 | 1 | 0 |
-| North Carolina | South | 4 | 1 | 0 |
-| North Dakota | Midwest | 4 | 1 | 0 |
-| Ohio | Midwest | 4 | 1 | 0 |
-| Oklahoma | South | 5 | 1 | 0 |
-| Oregon | West | 5 | 1 | 0 |
-| Pennsylvania | Northeast | 5 | 0 | 0 |
-| Rhode Island | Northeast | 4 | 1 | 0 |
-| South Carolina | South | 4 | 1 | 0 |
-| South Dakota | Midwest | 5 | 1 | 0 |
-| Tennessee | South | 3 | 0 | 0 |
-| Texas | South | 5 | 0 | 0 |
-| Utah | West | 4 | 1 | 0 |
-| Vermont | Northeast | 4 | 1 | 0 |
+| New Hampshire | Northeast | 4 | 0 | 0 |
+| New Jersey | Northeast | 4 | 0 | 0 |
+| New Mexico | West | 5 | 1 | 0 |
+| New York | Northeast | 8 | 0 | 0 |
+| North Carolina | South | 5 | 1 | 0 |
+| North Dakota | Midwest | 5 | 1 | 0 |
+| Ohio | Midwest | 5 | 1 | 0 |
+| Oklahoma | South | 6 | 1 | 0 |
+| Oregon | West | 6 | 1 | 0 |
+| Pennsylvania | Northeast | 6 | 1 | 0 |
+| Rhode Island | Northeast | 5 | 1 | 0 |
+| South Carolina | South | 4 | 0 | 0 |
+| South Dakota | Midwest | 6 | 1 | 0 |
+| Tennessee | South | 4 | 1 | 0 |
+| Texas | South | 8 | 3 | 0 |
+| Utah | West | 4 | 0 | 0 |
+| Vermont | Northeast | 4 | 0 | 0 |
 | Virginia | South | 4 | 0 | 0 |
-| Washington | West | 4 | 0 | 0 |
-| West Virginia | South | 5 | 1 | 0 |
-| Wisconsin | Midwest | 4 | 1 | 0 |
-| Wyoming | West | 4 | 1 | 0 |
+| Washington | West | 5 | 1 | 0 |
+| West Virginia | South | 5 | 0 | 0 |
+| Wisconsin | Midwest | 6 | 2 | 0 |
+| Wyoming | West | 5 | 1 | 0 |
 
 ## Architectural types
 
-Pack G adds six exposition-related buildings, four federal buildings, four halls, four other structures, three courthouses, three cathedral-scale structures, two engineering landmarks, one library, one municipal building, one park building and one school building. Across Now there are 58 federal buildings, 26 capitols, 26 stations, 24 halls, 23 engineering structures, 19 other structures, 14 municipal buildings, 14 courthouses, 14 exposition-related properties, 13 cathedral-scale structures, 11 park buildings, ten museums, nine school buildings, six libraries and three fortifications.
+Pack H adds 11 exposition-related buildings, four federal buildings, three courthouses, three halls, three other structures, two engineering landmarks, one library, one museum, one park building and one station. Across Now there are 62 federal buildings, 27 halls, 27 stations, 26 capitols, 25 engineering structures, 25 exposition-related properties, 22 other structures, 17 courthouses, 14 municipal buildings, 13 cathedral-scale structures, 12 park buildings, 11 museums, nine school buildings, seven libraries and three fortifications.
+
+## Pack H evidence and limits
+
+- Old Seaford Post Office, Vigo County Courthouse, Thomas Point Shoal Lighthouse, Box Butte County Courthouse and Tennessee Theatre give Delaware, Indiana, Maryland, Nebraska and Tennessee their fourth distinct locations. Indiana gains a fifth with Exposition Hall. Regional totals are 80 South, 109 Midwest, 43 Northeast and 68 West, including Hoover Dam once in the West.
+- Eighteen additions are at least 55 km from the nearest Pack G location. The largest newly covered gaps include Marfa, Durango, Eureka and Alliance. A building or public property point was checked against named footprints, public addresses and nearby catalog records. Mitchell Corn Palace and East Ely Railroad Depot already had approved records and were excluded as duplicates.
+- Eleven exposition-related dossiers distinguish original fair buildings, structures associated with an exposition, and later or reused buildings. Cunningham Hall stands at its relocated site. Milwaukee’s 1909 Auditorium succeeded the hall that burned in 1905. The American Swedish Historical Museum’s cornerstone was laid at the 1926 exposition, with first public opening in 1928 and grand opening in 1938. Cleveland Public Auditorium opened in 1922 and was reused in 1936–37.
+- Seven credited Library of Congress photograph links carry item-specific rights notes. The links include a pre-relocation 1988 engineering survey photo at Block Island Southeast Light and a later documentary photograph of the 1939 Louisiana State Exhibit Building.
+- Knoxville’s 1910 bandstand was deferred pending a building-level point. Tennessee Theatre adds the verified Knoxville location. The Molokaʻi lighthouse chronology retains the verified year 1909. The suggested Lewistown USPS release returned HTTP 404, and a stronger source for the Shreveport cathedral’s construction and consecration dates was unavailable. Both existing citations remain in place.
 
 ## Pack G evidence and limits
 

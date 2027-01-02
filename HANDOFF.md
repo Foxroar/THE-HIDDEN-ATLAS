@@ -67,3 +67,7 @@ For physical iPad review, choose Expositions & fairs, search for Maine State Bui
 ## Coverage Pack H
 
 The review starts from merged #33 at `87a0ac0a9282d4196843e8b2ccfd99260c4c9be8`. It targets 300 standing landmarks, emphasizing verified exposition architecture and geographic gaps. Figment handles the qualifying merge. Vercel Git deployment is disabled for this branch.
+
+Checkpoint `50c5211cafd7a87a83f9273d131442217d68eba9` is on GitHub. The [coverage ledger](COVERAGE.md) records 300 Now locations, a fourth standalone landmark in each priority state and seven credited Library of Congress photographs. The review PR records the tested commit and runnable artifact.
+
+For physical iPad review, select Expositions & fairs, search for Cunningham Hall, and open the relocated building’s dossier. Return to U.S. overview with the filter active. Clear the filter, open Then, and confirm the demolished St. Louis wings are still its only location.
